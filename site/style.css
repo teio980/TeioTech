@@ -319,3 +319,6 @@ select:hover { border-color: var(--line-strong); }
   .tbtn[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
 }
 @media (max-width: 560px) { .meta .sep { display: none; } .meta { gap: 4px 10px; } }
+/* GitHub 仓库按钮 */
+.gh-btn svg { width: 19px; height: 19px; fill: currentColor; stroke: none; }
+@media (max-width: 380px) { .brand-text { display: none; } }

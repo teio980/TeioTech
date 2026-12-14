@@ -27,7 +27,7 @@
       search: "Search stories…", empty: "No stories match your filters",
       sourceStatus: "Source status", failed: "failed", n: (n) => `${n}`,
       footer: "Updated every 3 hours · Chinese translations are machine-generated · Click a story to read the original",
-      themeTitle: "Toggle dark mode", prev: "Previous day", next: "Next day", date: "Choose date", source: "Source",
+      themeTitle: "Toggle dark mode", ghTitle: "View source on GitHub", prev: "Previous day", next: "Next day", date: "Choose date", source: "Source",
       toTop: "Back to top", langGroup: "Language",
       today: "Today", yesterday: "Yesterday",
       dayTitle: (d) => d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "Asia/Shanghai" }),
@@ -47,7 +47,7 @@
       search: "搜索新闻…", empty: "没有符合条件的新闻",
       sourceStatus: "来源状态", failed: "抓取失败", n: (n) => `${n} 条`,
       footer: "每 3 小时自动更新 · 中文为机器翻译，仅供参考 · 点击新闻阅读原文",
-      themeTitle: "切换深浅色", prev: "前一天", next: "后一天", date: "选择日期", source: "来源",
+      themeTitle: "切换深浅色", ghTitle: "在 GitHub 查看源代码", prev: "前一天", next: "后一天", date: "选择日期", source: "来源",
       toTop: "回到顶部", langGroup: "语言",
       today: "今天", yesterday: "昨天",
       dayTitle: (d) => d.toLocaleDateString("zh-CN", { month: "long", day: "numeric", weekday: "long", timeZone: "Asia/Shanghai" }),
@@ -144,7 +144,7 @@
     $("navCatsTitle").textContent = L.categories;
     $("navSrcTitle").textContent = L.sources;
     $("stripTitle").textContent = L.trending;
-    const attrs = { themeBtn: L.themeTitle, prevDay: L.prev, nextDay: L.next, dateSel: L.date, sourceSel: L.source, toTop: L.toTop, langSeg: L.langGroup };
+    const attrs = { themeBtn: L.themeTitle, ghBtn: L.ghTitle, prevDay: L.prev, nextDay: L.next, dateSel: L.date, sourceSel: L.source, toTop: L.toTop, langSeg: L.langGroup };
     for (const [id, label] of Object.entries(attrs)) { $(id).setAttribute("aria-label", label); $(id).title = label; }
     document.querySelectorAll("#langSeg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === state.lang));
   }
