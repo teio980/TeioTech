@@ -1,0 +1,159 @@
+{
+ "updated": "2026-12-14T13:42:17+08:00",
+ "dates": [
+  {
+   "date": "2026-12-14",
+   "count": 209
+  },
+  {
+   "date": "2026-12-13",
+   "count": 165
+  },
+  {
+   "date": "2026-12-12",
+   "count": 76
+  }
+ ],
+ "sources": {
+  "The Verge": {
+   "count": 10,
+   "error": null
+  },
+  "TechCrunch": {
+   "count": 20,
+   "error": null
+  },
+  "Ars Technica": {
+   "count": 20,
+   "error": null
+  },
+  "Engadget": {
+   "count": 20,
+   "error": null
+  },
+  "Wired": {
+   "count": 40,
+   "error": null
+  },
+  "The Register": {
+   "count": 40,
+   "error": null
+  },
+  "MIT Tech Review": {
+   "count": 10,
+   "error": null
+  },
+  "VentureBeat": {
+   "count": 7,
+   "error": null
+  },
+  "The Next Web": {
+   "count": 10,
+   "error": null
+  },
+  "9to5Mac": {
+   "count": 40,
+   "error": null
+  },
+  "MacRumors": {
+   "count": 20,
+   "error": null
+  },
+  "9to5Google": {
+   "count": 40,
+   "error": null
+  },
+  "Android Authority": {
+   "count": 40,
+   "error": null
+  },
+  "GSMArena": {
+   "count": 20,
+   "error": null
+  },
+  "XDA": {
+   "count": 10,
+   "error": null
+  },
+  "Tom's Hardware": {
+   "count": 40,
+   "error": null
+  },
+  "Notebookcheck": {
+   "count": 30,
+   "error": null
+  },
+  "ServeTheHome": {
+   "count": 6,
+   "error": null
+  },
+  "Liliputing": {
+   "count": 20,
+   "error": null
+  },
+  "Electrek": {
+   "count": 40,
+   "error": null
+  },
+  "IT之家": {
+   "count": 40,
+   "error": null
+  },
+  "少数派": {
+   "count": 10,
+   "error": null
+  },
+  "爱范儿": {
+   "count": 20,
+   "error": null
+  },
+  "cnBeta": {
+   "count": 40,
+   "error": null
+  },
+  "钛媒体": {
+   "count": 15,
+   "error": null
+  },
+  "极客公园": {
+   "count": 30,
+   "error": null
+  },
+  "雷锋网": {
+   "count": 20,
+   "error": null
+  },
+  "量子位": {
+   "count": 10,
+   "error": null
+  },
+  "InfoQ中文": {
+   "count": 20,
+   "error": null
+  },
+  "Solidot": {
+   "count": 19,
+   "error": null
+  },
+  "机核": {
+   "count": 20,
+   "error": null
+  },
+  "Hacker News": {
+   "count": 29,
+   "error": null
+  },
+  "GitHub Trending": {
+   "count": 12,
+   "error": null
+  },
+  "Product Hunt": {
+   "count": 20,
+   "error": null
+  },
+  "Lobsters": {
+   "count": 20,
+   "error": null
+  }
+ }
+}
