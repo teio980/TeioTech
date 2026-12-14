@@ -21,11 +21,11 @@
   <circle class="dot" r="6"><animateMotion dur="4s" repeatCount="indefinite" path="M180 100H820" keyPoints="0;1" keyTimes="0;1"/><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.05;.9;1"/></circle>
 
   <g class="n"><rect class="box" x="10" y="40" width="180" height="120" rx="16"/>
-    <text class="ic" x="100" y="88">📡</text><text class="t" x="100" y="122">抓取</text><text class="s" x="100" y="145">35 个来源</text></g>
+    <text class="ic" x="100" y="88">📡</text><text class="t" x="100" y="122">Fetch</text><text class="s" x="100" y="145">35 sources</text></g>
   <g class="n n2"><rect class="box" x="260" y="40" width="180" height="120" rx="16"/>
-    <text class="ic" x="350" y="88">🌐</text><text class="t" x="350" y="122">翻译</text><text class="s" x="350" y="145">英文 → 中文</text></g>
+    <text class="ic" x="350" y="88">🌐</text><text class="t" x="350" y="122">Translate</text><text class="s" x="350" y="145">English → Chinese</text></g>
   <g class="n n3"><rect class="box" x="510" y="40" width="180" height="120" rx="16"/>
-    <text class="ic" x="600" y="88">🏷️</text><text class="t" x="600" y="122">分类</text><text class="s" x="600" y="145">AI / 手机 / 游戏…</text></g>
+    <text class="ic" x="600" y="88">🏷️</text><text class="t" x="600" y="122">Classify</text><text class="s" x="600" y="145">AI · Phones · Gaming…</text></g>
   <g class="n n4"><rect class="box" x="760" y="40" width="230" height="120" rx="16"/>
-    <text class="ic" x="875" y="88">🚀</text><text class="t" x="875" y="122">GitHub Pages</text><text class="s" x="875" y="145">每 3 小时自动发布</text></g>
+    <text class="ic" x="875" y="88">🚀</text><text class="t" x="875" y="122">GitHub Pages</text><text class="s" x="875" y="145">Auto-published every 3h</text></g>
 </svg>

@@ -62,8 +62,8 @@
     <g class="fade d1">
       <text x="204" y="140" font-size="58" font-weight="800" fill="url(#title)" letter-spacing="-1">TeioTech</text>
     </g>
-    <text class="fade d2" x="206" y="180" font-size="26" font-weight="600" fill="#c9d4ee">每日科技数码新闻 · Daily Tech News</text>
-    <text class="fade d3" x="206" y="216" font-size="18" fill="#8090b0">35 个中英文来源 · 每 3 小时自动更新 · 一键中英切换</text>
+    <text class="fade d2" x="206" y="180" font-size="26" font-weight="600" fill="#c9d4ee">Your daily tech &amp; gadget news</text>
+    <text class="fade d3" x="206" y="216" font-size="18" fill="#8090b0">35 sources · updated every 3 hours · one-click Chinese translation</text>
 
     <!-- live badge -->
     <circle class="ring" cx="1062" cy="70" r="6" fill="none" stroke="#22c55e" stroke-width="2"/>
@@ -74,14 +74,14 @@
     <rect x="0" y="262" width="1200" height="48" fill="#ffffff" fill-opacity="0.04"/>
     <line x1="0" y1="262" x2="1200" y2="262" stroke="#ffffff" stroke-opacity="0.08"/>
     <g clip-path="url(#tick)">
-      <g class="ticker" font-size="17" font-weight="600">
+      <g class="ticker" font-size="16" font-weight="600">
         <g id="row">
-          <text y="292"><tspan x="40" fill="#6b9bff">AI</tspan><tspan x="200" fill="#f472b6">苹果</tspan><tspan x="350" fill="#34d399">手机</tspan><tspan x="500" fill="#fbbf24">电脑硬件</tspan><tspan x="680" fill="#a78bfa">游戏</tspan><tspan x="830" fill="#38bdf8">汽车出行</tspan><tspan x="1010" fill="#fb923c">开发者</tspan></text>
-          <text y="292" fill="#3a4766"><tspan x="140">•</tspan><tspan x="295">•</tspan><tspan x="445">•</tspan><tspan x="625">•</tspan><tspan x="775">•</tspan><tspan x="955">•</tspan><tspan x="1135">•</tspan></text>
+          <text y="292" text-anchor="middle"><tspan x="86" fill="#6b9bff">AI</tspan><tspan x="257" fill="#f472b6">Apple</tspan><tspan x="429" fill="#34d399">Phones</tspan><tspan x="600" fill="#fbbf24">PC &amp; Hardware</tspan><tspan x="771" fill="#a78bfa">Gaming</tspan><tspan x="943" fill="#38bdf8">EVs &amp; Mobility</tspan><tspan x="1114" fill="#fb923c">Developers</tspan></text>
+          <text y="292" text-anchor="middle" fill="#3a4766"><tspan x="171">•</tspan><tspan x="343">•</tspan><tspan x="514">•</tspan><tspan x="686">•</tspan><tspan x="857">•</tspan><tspan x="1029">•</tspan><tspan x="1200">•</tspan></text>
         </g>
         <g transform="translate(1200 0)">
-          <text y="292"><tspan x="40" fill="#f87171">安全</tspan><tspan x="200" fill="#22d3ee">科学航天</tspan><tspan x="380" fill="#facc15">互联网</tspan><tspan x="540" fill="#4ade80">新产品</tspan><tspan x="700" fill="#6b9bff">Hacker News</tspan><tspan x="880" fill="#c9d4ee">GitHub Trending</tspan></text>
-          <text y="292" fill="#3a4766"><tspan x="140">•</tspan><tspan x="325">•</tspan><tspan x="485">•</tspan><tspan x="645">•</tspan><tspan x="825">•</tspan><tspan x="1135">•</tspan></text>
+          <text y="292" text-anchor="middle"><tspan x="86" fill="#f87171">Security</tspan><tspan x="257" fill="#22d3ee">Science &amp; Space</tspan><tspan x="429" fill="#facc15">Internet</tspan><tspan x="600" fill="#4ade80">New Products</tspan><tspan x="771" fill="#6b9bff">Hacker News</tspan><tspan x="943" fill="#c9d4ee">GitHub Trending</tspan><tspan x="1114" fill="#f472b6">The Verge</tspan></text>
+          <text y="292" text-anchor="middle" fill="#3a4766"><tspan x="171">•</tspan><tspan x="343">•</tspan><tspan x="514">•</tspan><tspan x="686">•</tspan><tspan x="857">•</tspan><tspan x="1029">•</tspan><tspan x="1200">•</tspan></text>
         </g>
         <use href="#row" transform="translate(2400 0)"/>
       </g>
