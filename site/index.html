@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeioTech Daily</title>
+<meta name="description" content="Daily tech &amp; gadget news, with one-click Chinese translation">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>T</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <span class="logo">T</span>
+      <div>
+        <h1>TeioTech</h1>
+        <p class="updated" id="updated"></p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn lang" id="langBtn" aria-pressed="false">中文</button>
+      <button class="btn icon" id="themeBtn">◐</button>
+    </div>
+  </div>
+  <div class="wrap datebar">
+    <button class="btn icon" id="prevDay">‹</button>
+    <select id="dateSel"></select>
+    <button class="btn icon" id="nextDay">›</button>
+    <input id="search" type="search" autocomplete="off">
+    <select id="sourceSel"></select>
+  </div>
+  <nav class="wrap cats" id="cats" aria-label="Categories"></nav>
+</header>
+
+<main class="wrap">
+  <p class="summary-line" id="summaryLine"></p>
+  <ol class="list" id="list"></ol>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<footer class="wrap foot">
+  <details>
+    <summary id="statusSummary"></summary>
+    <ul id="sourceStatus"></ul>
+  </details>
+  <p id="footNote"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
