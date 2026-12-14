@@ -699,6 +699,19 @@
    "category": "开发者"
   },
   {
+   "id": "7eb29a8246f2",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/kite-14",
+   "title": "Kite",
+   "summary": "A calm, private, sidebar-first browser for Mac Discussion | Link",
+   "published": "2026-12-12T08:28:57+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "风筝",
+   "summary_zh": "一款平静、私密、侧边栏优先的 Mac 浏览器关联",
+   "category": "新产品"
+  },
+  {
    "id": "f7bc131bccf7",
    "source": "少数派",
    "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
@@ -985,5 +998,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-14T13:59:19+08:00"
+ "updated": "2026-12-14T14:05:01+08:00"
 }
