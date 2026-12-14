@@ -673,6 +673,19 @@
    "category": "新产品"
   },
   {
+   "id": "4906505f582f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/chargerless-ray",
+   "title": "Chargerless Ray",
+   "summary": "A 7g health tracker that charges from sunlight Discussion | Link",
+   "published": "2026-12-12T08:51:49+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "无充电器射线",
+   "summary_zh": "阳光充电的 7g 健康追踪器 讨论 |链接",
+   "category": "汽车出行"
+  },
+  {
    "id": "718adc424ab3",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
@@ -998,5 +1011,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-14T14:17:36+08:00"
+ "updated": "2026-12-14T14:45:44+08:00"
 }
