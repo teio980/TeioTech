@@ -384,6 +384,34 @@
     const dates = state.index.dates.map((d) => d.date);
     if (!dates.length) { $("dayMeta").textContent = t().noData; return; }
     await loadDate(dates.includes(wanted) ? wanted : dates[0]);
+    setInterval(refresh, 60_000);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+  }
+
+  // ---------- 自动刷新：每分钟检查一次新数据，顺便更新“X 分钟前” ----------
+  let refreshing = false;
+  async function refresh() {
+    if (refreshing || document.hidden || !state.index) return;
+    refreshing = true;
+    try {
+      const idx = await getJSON("data/index.json");
+      if (idx.updated !== state.index.updated) {
+        const wasLatest = state.date === state.index.dates[0]?.date;
+        state.index = idx;
+        renderIndex();
+        const date = wasLatest && idx.dates[0] ? idx.dates[0].date : state.date;
+        state.date = date;
+        $("dateSel").value = date;
+        state.items = (await getJSON(`data/${date}.json`)).items || [];
+        render();
+      } else {
+        renderDayHead();
+      }
+    } catch (e) {
+      /* 网络错误时静默，下次再试 */
+    } finally {
+      refreshing = false;
+    }
   }
 
   init();
