@@ -8,7 +8,7 @@
 
 [![Auto update](https://img.shields.io/github/actions/workflow/status/teio980/TeioTech/update.yml?label=auto%20update&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/teio980/TeioTech/actions)
 ![Sources](https://img.shields.io/badge/sources-35-6b9bff?style=flat-square)
-![Refresh](https://img.shields.io/badge/refresh-every_3h-22c55e?style=flat-square)
+![Refresh](https://img.shields.io/badge/refresh-every_5min-22c55e?style=flat-square)
 ![Translation](https://img.shields.io/badge/translation-free_·_no_API_key-f59e0b?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square&logo=python&logoColor=white)
 
@@ -35,7 +35,7 @@ Collected, translated and sorted automatically.
 | 🌗 **Dark / light mode** | Tap **◐** in the top-right corner |
 | 🩺 **Check which sources failed today** | Scroll to the bottom and expand the source status |
 
-> Days follow Beijing time (UTC+8). A fresh batch of stories arrives every 3 hours.
+> Days follow Beijing time (UTC+8). New stories are checked for every 5 minutes.
 
 <br>
 
@@ -57,7 +57,7 @@ Three steps, a few minutes:
 2. In your fork, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**
 3. Open the **Actions** tab, pick **"Fetch news & deploy"**, then click **Run workflow**
 
-When it finishes, visit `https://<your-username>.github.io/TeioTech/`. From then on it updates itself every 3 hours.
+When it finishes, visit `https://<your-username>.github.io/TeioTech/`. From then on it updates itself every 5 minutes.
 
 <br>
 
@@ -108,7 +108,7 @@ To drop a source, just delete its line.
 <br>
 
 ```yaml
-- cron: "0 */3 * * *"   # every 3 hours; "0 */1 * * *" = every hour
+- cron: "*/5 * * * *"   # every 5 minutes (GitHub's minimum); "0 */1 * * *" = every hour
 ```
 
 </details>
