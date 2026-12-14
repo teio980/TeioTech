@@ -1,0 +1,48 @@
+# 新闻来源清单
+# type: rss | hn | github_trending
+# lang: en | zh（仅作提示，实际以文本检测为准）
+# category: 可选，来源默认分类（关键词未命中时使用）
+# limit: 可选，每次运行最多取多少条（默认 40）
+
+# ---------- 英文科技媒体 ----------
+- {name: The Verge, type: rss, lang: en, url: "https://www.theverge.com/rss/index.xml"}
+- {name: TechCrunch, type: rss, lang: en, url: "https://techcrunch.com/feed/"}
+- {name: Ars Technica, type: rss, lang: en, url: "https://feeds.arstechnica.com/arstechnica/index"}
+- {name: Engadget, type: rss, lang: en, url: "https://www.engadget.com/rss.xml"}
+- {name: Wired, type: rss, lang: en, url: "https://www.wired.com/feed/rss"}
+- {name: The Register, type: rss, lang: en, url: "https://www.theregister.com/headlines.atom"}
+- {name: MIT Tech Review, type: rss, lang: en, url: "https://www.technologyreview.com/feed/"}
+- {name: VentureBeat, type: rss, lang: en, url: "https://venturebeat.com/feed/"}
+- {name: The Next Web, type: rss, lang: en, url: "https://thenextweb.com/feed"}
+
+# ---------- 数码 / 硬件 / 评测 ----------
+- {name: 9to5Mac, type: rss, lang: en, url: "https://9to5mac.com/feed/", category: 苹果}
+- {name: MacRumors, type: rss, lang: en, url: "https://feeds.macrumors.com/MacRumors-All", category: 苹果}
+- {name: 9to5Google, type: rss, lang: en, url: "https://9to5google.com/feed/"}
+- {name: Android Authority, type: rss, lang: en, url: "https://www.androidauthority.com/feed/", category: 手机}
+- {name: GSMArena, type: rss, lang: en, url: "https://www.gsmarena.com/rss-news-reviews.php3", category: 手机}
+- {name: XDA, type: rss, lang: en, url: "https://www.xda-developers.com/feed/"}
+- {name: Tom's Hardware, type: rss, lang: en, url: "https://www.tomshardware.com/feeds/all", category: 电脑硬件}
+- {name: Notebookcheck, type: rss, lang: en, url: "https://www.notebookcheck.net/News.152.100.html", category: 电脑硬件, limit: 30}
+- {name: ServeTheHome, type: rss, lang: en, url: "https://www.servethehome.com/feed/", category: 电脑硬件}
+- {name: Liliputing, type: rss, lang: en, url: "https://liliputing.com/feed", category: 电脑硬件}
+- {name: Electrek, type: rss, lang: en, url: "https://electrek.co/feed/", category: 汽车出行}
+
+# ---------- 中文科技媒体 ----------
+- {name: IT之家, type: rss, lang: zh, url: "https://www.ithome.com/rss/"}
+- {name: 少数派, type: rss, lang: zh, url: "https://sspai.com/feed"}
+- {name: 爱范儿, type: rss, lang: zh, url: "https://www.ifanr.com/feed"}
+- {name: cnBeta, type: rss, lang: zh, url: "https://www.cnbeta.com.tw/backend.php"}
+- {name: 钛媒体, type: rss, lang: zh, url: "https://www.tmtpost.com/rss.xml", category: 互联网}
+- {name: 极客公园, type: rss, lang: zh, url: "https://www.geekpark.net/rss"}
+- {name: 雷锋网, type: rss, lang: zh, url: "https://www.leiphone.com/feed"}
+- {name: 量子位, type: rss, lang: zh, url: "https://www.qbitai.com/feed", category: AI}
+- {name: InfoQ中文, type: rss, lang: zh, url: "https://www.infoq.cn/feed", category: 开发者}
+- {name: Solidot, type: rss, lang: zh, url: "https://www.solidot.org/index.rss"}
+- {name: 机核, type: rss, lang: zh, url: "https://www.gcores.com/rss", category: 游戏}
+
+# ---------- 社区热榜 ----------
+- {name: Hacker News, type: hn, lang: en, url: "https://hacker-news.firebaseio.com/v0", limit: 30}
+- {name: GitHub Trending, type: github_trending, lang: en, url: "https://github.com/trending?since=daily", category: 开发者}
+- {name: Product Hunt, type: rss, lang: en, url: "https://www.producthunt.com/feed", category: 新产品, limit: 20}
+- {name: Lobsters, type: rss, lang: en, url: "https://lobste.rs/rss", category: 开发者, limit: 20}
