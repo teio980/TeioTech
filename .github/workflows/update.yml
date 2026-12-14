@@ -1,4 +1,4 @@
-name: 抓取新闻并部署
+name: Fetch news & deploy
 
 on:
   schedule:
