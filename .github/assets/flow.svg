@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; text-anchor: middle; }
+    .box { fill: #f4f7ff; stroke: #c7d5fb; }
+    .t { fill: #16181d; font-size: 20px; font-weight: 700; }
+    .s { fill: #667085; font-size: 14px; }
+    .ic { font-size: 30px; }
+    .wire { stroke: #c7d5fb; stroke-width: 3; stroke-dasharray: 6 8; fill: none; animation: flow 1s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -14; } }
+    .dot { fill: #2563eb; }
+    .n { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .n2 { animation-delay: 1s; } .n3 { animation-delay: 2s; } .n4 { animation-delay: 3s; }
+    @keyframes pulse { 0%,20%,100% { transform: none; } 10% { transform: translateY(-6px); } }
+    @media (prefers-color-scheme: dark) {
+      .box { fill: #171a21; stroke: #2b3a5c; }
+      .t { fill: #e6e8ec; } .s { fill: #9aa3b2; }
+      .wire { stroke: #2b3a5c; } .dot { fill: #6b9bff; }
+    }
+  </style>
+  <path class="wire" d="M190 100H250 M440 100H500 M690 100H750"/>
+  <circle class="dot" r="6"><animateMotion dur="4s" repeatCount="indefinite" path="M180 100H820" keyPoints="0;1" keyTimes="0;1"/><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.05;.9;1"/></circle>
+
+  <g class="n"><rect class="box" x="10" y="40" width="180" height="120" rx="16"/>
+    <text class="ic" x="100" y="88">📡</text><text class="t" x="100" y="122">抓取</text><text class="s" x="100" y="145">35 个来源</text></g>
+  <g class="n n2"><rect class="box" x="260" y="40" width="180" height="120" rx="16"/>
+    <text class="ic" x="350" y="88">🌐</text><text class="t" x="350" y="122">翻译</text><text class="s" x="350" y="145">英文 → 中文</text></g>
+  <g class="n n3"><rect class="box" x="510" y="40" width="180" height="120" rx="16"/>
+    <text class="ic" x="600" y="88">🏷️</text><text class="t" x="600" y="122">分类</text><text class="s" x="600" y="145">AI / 手机 / 游戏…</text></g>
+  <g class="n n4"><rect class="box" x="760" y="40" width="230" height="120" rx="16"/>
+    <text class="ic" x="875" y="88">🚀</text><text class="t" x="875" y="122">GitHub Pages</text><text class="s" x="875" y="145">每 3 小时自动发布</text></g>
+</svg>

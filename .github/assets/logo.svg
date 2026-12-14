@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .seg { animation: feed 2.4s ease-in-out infinite; }
+    .s2 { animation-delay: .2s; } .s3 { animation-delay: .4s; }
+    @keyframes feed { 0%,100% { transform: none; } 30% { transform: translateY(2px); } }
+    .live { animation: live 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes live { 0%,100% { transform: scale(1); } 50% { transform: scale(.8); } }
+  </style>
+  <rect width="64" height="64" rx="16" fill="url(#tt-bg)"/>
+  <rect x="10" y="13" width="31" height="10" rx="5" fill="#fff"/>
+  <circle class="live" cx="49.5" cy="18" r="5" fill="#fde047"/>
+  <rect class="seg" x="21" y="27" width="10" height="12" rx="5" fill="#fff" fill-opacity="0.9"/>
+  <rect class="seg s2" x="21" y="42" width="10" height="6" rx="3" fill="#fff" fill-opacity="0.5"/>
+  <rect class="seg s3" x="21" y="51" width="10" height="3" rx="1.5" fill="#fff" fill-opacity="0.25"/>
+</svg>

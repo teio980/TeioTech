@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#121a33"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#9db8ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#4338ca"/></linearGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="20"/></clipPath>
+    <clipPath id="tick"><rect x="0" y="262" width="1200" height="48"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; }
+    .glow1 { animation: drift 9s ease-in-out infinite alternate; }
+    .glow2 { animation: drift 11s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(140px,40px); } }
+    .grid { animation: pan 6s linear infinite; }
+    @keyframes pan { to { transform: translate(-40px,-40px); } }
+    .logo { animation: pop 1s cubic-bezier(.3,1.6,.5,1) both; transform-origin: 136px 132px; }
+    @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .fade { animation: up .9s ease-out both; }
+    .d1 { animation-delay: .25s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: .75s; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .live { animation: blink 1.4s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    .ring { animation: ring 1.4s ease-out infinite; transform-origin: 1062px 70px; }
+    @keyframes ring { from { transform: scale(1); opacity: .7; } to { transform: scale(2.6); opacity: 0; } }
+    .ticker { animation: scroll 26s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-1200px); } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <g class="grid"><rect width="1280" height="420" fill="url(#grid)"/></g>
+    <circle class="glow1" cx="260" cy="90" r="260" fill="url(#glow)"/>
+    <circle class="glow2" cx="900" cy="260" r="240" fill="url(#glow)" opacity="0.7"/>
+
+    <!-- logo -->
+    <g class="logo">
+      <svg x="96" y="92" width="80" height="80" viewBox="0 0 64 64">
+        <rect width="64" height="64" rx="16" fill="url(#lg)"/>
+        <rect x="10" y="13" width="31" height="10" rx="5" fill="#fff"/>
+        <circle class="live" cx="49.5" cy="18" r="5" fill="#fde047"/>
+        <rect x="21" y="27" width="10" height="12" rx="5" fill="#fff" fill-opacity="0.9"/>
+        <rect x="21" y="42" width="10" height="6" rx="3" fill="#fff" fill-opacity="0.5"/>
+        <rect x="21" y="51" width="10" height="3" rx="1.5" fill="#fff" fill-opacity="0.25"/>
+      </svg>
+    </g>
+
+    <!-- title -->
+    <g class="fade d1">
+      <text x="204" y="140" font-size="58" font-weight="800" fill="url(#title)" letter-spacing="-1">TeioTech</text>
+    </g>
+    <text class="fade d2" x="206" y="180" font-size="26" font-weight="600" fill="#c9d4ee">每日科技数码新闻 · Daily Tech News</text>
+    <text class="fade d3" x="206" y="216" font-size="18" fill="#8090b0">35 个中英文来源 · 每 3 小时自动更新 · 一键中英切换</text>
+
+    <!-- live badge -->
+    <circle class="ring" cx="1062" cy="70" r="6" fill="none" stroke="#22c55e" stroke-width="2"/>
+    <circle class="live" cx="1062" cy="70" r="6" fill="#22c55e"/>
+    <text x="1076" y="76" font-size="16" font-weight="700" fill="#22c55e" letter-spacing="2">LIVE</text>
+
+    <!-- ticker -->
+    <rect x="0" y="262" width="1200" height="48" fill="#ffffff" fill-opacity="0.04"/>
+    <line x1="0" y1="262" x2="1200" y2="262" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g clip-path="url(#tick)">
+      <g class="ticker" font-size="17" font-weight="600">
+        <g id="row">
+          <text y="292"><tspan x="40" fill="#6b9bff">AI</tspan><tspan x="200" fill="#f472b6">苹果</tspan><tspan x="350" fill="#34d399">手机</tspan><tspan x="500" fill="#fbbf24">电脑硬件</tspan><tspan x="680" fill="#a78bfa">游戏</tspan><tspan x="830" fill="#38bdf8">汽车出行</tspan><tspan x="1010" fill="#fb923c">开发者</tspan></text>
+          <text y="292" fill="#3a4766"><tspan x="140">•</tspan><tspan x="295">•</tspan><tspan x="445">•</tspan><tspan x="625">•</tspan><tspan x="775">•</tspan><tspan x="955">•</tspan><tspan x="1135">•</tspan></text>
+        </g>
+        <g transform="translate(1200 0)">
+          <text y="292"><tspan x="40" fill="#f87171">安全</tspan><tspan x="200" fill="#22d3ee">科学航天</tspan><tspan x="380" fill="#facc15">互联网</tspan><tspan x="540" fill="#4ade80">新产品</tspan><tspan x="700" fill="#6b9bff">Hacker News</tspan><tspan x="880" fill="#c9d4ee">GitHub Trending</tspan></text>
+          <text y="292" fill="#3a4766"><tspan x="140">•</tspan><tspan x="325">•</tspan><tspan x="485">•</tspan><tspan x="645">•</tspan><tspan x="825">•</tspan><tspan x="1135">•</tspan></text>
+        </g>
+        <use href="#row" transform="translate(2400 0)"/>
+      </g>
+    </g>
+  </g>
+</svg>
