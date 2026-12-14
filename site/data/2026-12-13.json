@@ -320,8 +320,8 @@
    "title": "First steps on a new server",
    "summary": "",
    "published": "2026-12-13T14:28:14+00:00",
-   "score": 459,
-   "comments": 215,
+   "score": 461,
+   "comments": 217,
    "discuss": "https://news.ycombinator.com/item?id=50876802",
    "lang": "en",
    "title_zh": "新服务器上的第一步",
@@ -374,7 +374,7 @@
    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
    "summary": "",
    "published": "2026-12-13T14:14:38+00:00",
-   "score": 332,
+   "score": 333,
    "comments": 149,
    "discuss": "https://news.ycombinator.com/item?id=50876644",
    "lang": "en",
@@ -519,7 +519,7 @@
    "summary": "",
    "published": "2026-12-13T13:22:22+00:00",
    "score": 279,
-   "comments": 354,
+   "comments": 355,
    "discuss": "https://news.ycombinator.com/item?id=50876124",
    "lang": "en",
    "title_zh": "问 HN：2026 年最佳播客？",
@@ -756,6 +756,20 @@
    "title_zh": "Intrepid 开发人员发布了完全在 GPU 着色器上运行的 Microsoft Word 1.0 版本",
    "summary_zh": "一位勇敢的开发人员发布了 Microsoft Word for Windows 1.0 版本，该版本“完全在 WebGPU WGSL 着色器内运行”。",
    "category": "开发者"
+  },
+  {
+   "id": "604068ff8b98",
+   "source": "Hacker News",
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+   "summary": "",
+   "published": "2026-12-13T11:30:43+00:00",
+   "score": 284,
+   "comments": 127,
+   "discuss": "https://news.ycombinator.com/item?id=50875205",
+   "lang": "en",
+   "title_zh": "工程面料在极热条件下可使皮肤降温高达 12°C",
+   "category": "综合"
   },
   {
    "id": "d159efe47ae9",
@@ -1452,7 +1466,7 @@
    "summary": "",
    "published": "2026-12-13T03:53:26+00:00",
    "score": 156,
-   "comments": 109,
+   "comments": 110,
    "discuss": "https://news.ycombinator.com/item?id=50872677",
    "lang": "en",
    "title_zh": "Opus 和 Sonnet 不断打破技能上的成文规则",
@@ -1595,8 +1609,8 @@
    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
    "summary": "",
    "published": "2026-12-12T21:18:38+00:00",
-   "score": 518,
-   "comments": 178,
+   "score": 520,
+   "comments": 179,
    "discuss": "https://news.ycombinator.com/item?id=50869724",
    "lang": "en",
    "title_zh": "AI 代理使用 303 台显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
@@ -2150,5 +2164,5 @@
    "category": "苹果"
   }
  ],
- "updated": "2026-12-14T13:53:53+08:00"
+ "updated": "2026-12-14T13:59:19+08:00"
 }
