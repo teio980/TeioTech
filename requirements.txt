@@ -1,0 +1,4 @@
+feedparser==6.0.14
+httpx==0.29.0
+beautifulsoup4==4.15.0
+PyYAML==6.0.4
