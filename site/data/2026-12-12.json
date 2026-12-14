@@ -28,6 +28,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "9f8b7bd911a8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/filament-3",
+   "title": "Filament",
+   "summary": "The free group chat for friends and their agents Discussion | Link",
+   "published": "2026-12-12T15:38:24+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "长丝",
+   "summary_zh": "朋友及其代理人的免费群聊 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "1f15456ba237",
    "source": "Solidot",
    "url": "https://www.solidot.org/story?sid=86149",
@@ -660,6 +673,19 @@
    "category": "开发者"
   },
   {
+   "id": "a8b8cefd0517",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/doc2doodle",
+   "title": "Doc2Doodle",
+   "summary": "Turn any document into an AI explainer video in minutes Discussion | Link",
+   "published": "2026-12-12T09:11:08+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "文档2涂鸦",
+   "summary_zh": "在几分钟内将任何文档变成 AI 讲解视频 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "cbf27734527a",
    "source": "Product Hunt",
    "url": "https://www.producthunt.com/products/cabincrm",
@@ -1011,5 +1037,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-14T14:45:44+08:00"
+ "updated": "2026-12-14T16:35:02+08:00"
 }
