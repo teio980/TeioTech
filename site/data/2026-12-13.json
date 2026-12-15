@@ -447,6 +447,19 @@
    "category": "AI"
   },
   {
+   "id": "e4d22a50dd9c",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/pixverse",
+   "title": "PixVerse V7",
+   "summary": "A flagship AI video model for fast, precise production Discussion | Link",
+   "published": "2026-12-13T13:59:23+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "",
+   "summary_zh": "",
+   "category": "新产品"
+  },
+  {
    "id": "422e65864280",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Xiaomi-19-Three-major-Leica-camera-upgrades-expected-for-the-Xiaomi-18-successors.1477304.0.html",
@@ -1963,11 +1976,12 @@
    "title": "An offline computer fed through a webcam data diode",
    "summary": "Comments",
    "published": "2026-12-12T17:39:19+00:00",
-   "score": null,
+   "score": 45,
    "lang": "en",
    "title_zh": "通过网络摄像头数据二极管馈送的离线计算机",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 15
   },
   {
    "id": "ee664cb86545",
@@ -2217,5 +2231,5 @@
    "category": "苹果"
   }
  ],
- "updated": "2026-12-14T16:35:02+08:00"
+ "updated": "2026-12-15T08:22:20+08:00"
 }

@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-14T16:35:02+08:00",
+ "updated": "2026-12-15T08:22:20+08:00",
  "dates": [
   {
+   "date": "2026-12-15",
+   "count": 281
+  },
+  {
    "date": "2026-12-14",
-   "count": 365
+   "count": 562
   },
   {
    "date": "2026-12-13",
-   "count": 170
+   "count": 171
   },
   {
    "date": "2026-12-12",
@@ -112,7 +116,7 @@
    "error": null
   },
   "钛媒体": {
-   "count": 16,
+   "count": 18,
    "error": null
   },
   "极客公园": {
@@ -132,7 +136,7 @@
    "error": null
   },
   "Solidot": {
-   "count": 20,
+   "count": 17,
    "error": null
   },
   "机核": {
@@ -140,11 +144,11 @@
    "error": null
   },
   "Hacker News": {
-   "count": 29,
+   "count": 30,
    "error": null
   },
   "GitHub Trending": {
-   "count": 12,
+   "count": 13,
    "error": null
   },
   "Product Hunt": {
