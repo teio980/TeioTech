@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T03:44:56+08:00",
+ "updated": "2026-12-16T17:00:02+08:00",
  "dates": [
   {
    "date": "2026-12-16",
-   "count": 138
+   "count": 427
   },
   {
    "date": "2026-12-15",
-   "count": 603
+   "count": 613
   },
   {
    "date": "2026-12-14",
@@ -116,11 +116,11 @@
    "error": null
   },
   "cnBeta": {
-   "count": 0,
-   "error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://www.cnbeta.com.tw/backend.php'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+   "count": 40,
+   "error": null
   },
   "钛媒体": {
-   "count": 17,
+   "count": 15,
    "error": null
   },
   "极客公园": {

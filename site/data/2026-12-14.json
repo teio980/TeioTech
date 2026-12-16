@@ -4514,7 +4514,7 @@
    "title": "mksglu/context-mode（JavaScript）",
    "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin…",
    "published": "2026-12-14T05:32:26+00:00",
-   "score": 970,
+   "score": 968,
    "lang": "en",
    "title_zh": "mksglu/context-mode（JavaScript）",
    "summary_zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。适用于 Claude Code、Codex、Pi、OMP、OpenCode、Gemin...",
@@ -4553,7 +4553,7 @@
    "title": "twobirdsfly/Hentai-Park（TypeScript）",
    "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub…",
    "published": "2026-12-14T05:32:26+00:00",
-   "score": 2655,
+   "score": 2654,
    "summary_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub…",
    "lang": "en",
    "title_zh": "twobirdsfly/Hentai-Park（TypeScript）",
@@ -4605,7 +4605,7 @@
    "title": "NousResearch/hermes-agent（Python）",
    "summary": "The agent that grows with you",
    "published": "2026-12-14T05:32:26+00:00",
-   "score": 671,
+   "score": 672,
    "lang": "en",
    "title_zh": "NousResearch/hermes-agent（Python）",
    "summary_zh": "与您共同成长的代理商",
@@ -4618,7 +4618,7 @@
    "title": "shiyu-coder/Kronos（Python）",
    "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
    "published": "2026-12-14T05:32:26+00:00",
-   "score": 109,
+   "score": 76,
    "lang": "en",
    "title_zh": "shiyu-coder/Kronos（Python）",
    "summary_zh": "Kronos：金融市场语言的基础模型",
@@ -7360,5 +7360,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-16T03:44:56+08:00"
+ "updated": "2026-12-16T17:00:02+08:00"
 }

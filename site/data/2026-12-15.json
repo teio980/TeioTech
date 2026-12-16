@@ -281,8 +281,8 @@
    "title": "ZRuby: A Ruby Implementation in Zig",
    "summary": "",
    "published": "2026-12-15T15:31:05+00:00",
-   "score": 113,
-   "comments": 22,
+   "score": 254,
+   "comments": 41,
    "discuss": "https://news.ycombinator.com/item?id=50906148",
    "lang": "en",
    "title_zh": "ZRuby：Zig 中的 Ruby 实现",
@@ -340,6 +340,20 @@
    "title_zh": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
    "summary_zh": "IT之家 12 月 15 日消息，梅赛德斯-AMG 今日在美国正式发布了 2028 款高性能 SUV 纯电车型 AMG GLC 53 4MATIC Electric。 类似于上周发布的 C53 轿车，新 SUV 搭载前后双电机，综合功率 671 马力，0-60 英里 / 小时（IT之家注：约 96.6 km/h）加速 3.3 秒；配备 94kWh 电池，WLTP 续航超 600 公里。此外，新车还…",
    "category": "汽车出行"
+  },
+  {
+   "id": "45b3c68fe986",
+   "source": "Hacker News",
+   "url": "https://github.com/cleett/amda",
+   "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+   "summary": "",
+   "published": "2026-12-15T15:21:50+00:00",
+   "score": 167,
+   "comments": 42,
+   "discuss": "https://news.ycombinator.com/item?id=50906026",
+   "lang": "en",
+   "title_zh": "显示 HN：AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）",
+   "category": "电脑硬件"
   },
   {
    "id": "d07929f921cb",
@@ -498,6 +512,20 @@
    "title_zh": "天网？还没有。 OpenAI 的 Skydive 让 ChatGPT 控制您的 Mac",
    "summary_zh": "OpenAI 推出了适用于 MacO 的 Skydive，这是一项新的 ChatGPT 功能，可通过语音或文本命令操作桌面应用程序。它承诺响应速度比其前身快 26 倍。风…",
    "category": "AI"
+  },
+  {
+   "id": "e61b92195f94",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+   "summary": "",
+   "published": "2026-12-15T15:10:39+00:00",
+   "score": 122,
+   "comments": 54,
+   "discuss": "https://news.ycombinator.com/item?id=50905886",
+   "lang": "en",
+   "title_zh": "Show HN：Dedalus Machines – 将 E 放回 EC2",
+   "category": "综合"
   },
   {
    "id": "03e7e8e52f11",
@@ -766,12 +794,25 @@
    "title": "Go Contributions in the LLM Era",
    "summary": "",
    "published": "2026-12-15T14:53:47+00:00",
-   "score": 160,
-   "comments": 33,
+   "score": 422,
+   "comments": 149,
    "discuss": "https://news.ycombinator.com/item?id=50905666",
    "lang": "en",
    "title_zh": "LLM 时代的 Go 贡献",
    "category": "AI"
+  },
+  {
+   "id": "d68d1a1de641",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/cra",
+   "title": "Cra",
+   "summary": "The open-source browser with the same features from Arc Discussion | Link",
+   "published": "2026-12-15T14:52:58+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "克拉",
+   "summary_zh": "与 Arc Discussion 具有相同功能的开源浏览器 |链接",
+   "category": "开发者"
   },
   {
    "id": "60b6d68f7ec7",
@@ -1810,6 +1851,19 @@
    "category": "AI"
   },
   {
+   "id": "d19f2748c92b",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/geekflare-api",
+   "title": "Geekflare Crawl API",
+   "summary": "Crawl a whole website into Markdown with one API call Discussion | Link",
+   "published": "2026-12-15T12:54:34+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Geekflare 抓取 API",
+   "summary_zh": "通过一次 API 调用将整个网站抓取到 Markdown 中链接",
+   "category": "开发者"
+  },
+  {
    "id": "942a669e97e0",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/motorola-razr-flex-2027-price-leak-3746698/",
@@ -2315,6 +2369,19 @@
    "title_zh": "给父母（及其婴儿）的最佳礼物：洗瓶器、预制饭菜等",
    "summary_zh": "如果您的朋友正处于新生儿生存的深渊，这些礼物和小工具可以大有帮助，让养育孩子变得更容易。",
    "category": "综合"
+  },
+  {
+   "id": "90b56210a849",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+   "summary": "还是那辆 M7，但又不是那辆 M7。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-15T11:12:01+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+   "summary_zh": "还是那辆 M7，但又不是那辆 M7。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "汽车出行"
   },
   {
    "id": "4a688ecfa686",
@@ -2907,11 +2974,12 @@
    "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
    "summary": "Comments",
    "published": "2026-12-15T09:34:54+00:00",
-   "score": null,
+   "score": 614,
    "lang": "en",
    "title_zh": "电视固件是否经过优化以非法通过审阅者测试？",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 135
   },
   {
    "id": "15c03ba65a36",
@@ -3433,6 +3501,19 @@
    "category": "手机"
   },
   {
+   "id": "f471f1bd9b14",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+   "title": "Kea by Heard Labs",
+   "summary": "The platform for real-time conversational agents Discussion | Link",
+   "published": "2026-12-15T06:21:12+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "赫德实验室的 Kea",
+   "summary_zh": "实时会话座席平台 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "af89c95f748d",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html",
@@ -3667,6 +3748,19 @@
    "category": "手机"
   },
   {
+   "id": "a0e77c67cfc3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/aws",
+   "title": "AWS Amplify",
+   "summary": "Fast Hosting, Postgres, and auth for web apps on AWS. Discussion | Link",
+   "published": "2026-12-15T04:33:11+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "AWS 放大",
+   "summary_zh": "AWS 上 Web 应用程序的快速托管、Postgres 和身份验证。讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "2f26f2aba93d",
    "source": "机核",
    "url": "https://www.gcores.com/articles/223531",
@@ -3769,6 +3863,20 @@
    "title_zh": "apfmt：一个非常有表现力的 Rust 格式化程序",
    "summary_zh": "评论",
    "category": "开发者"
+  },
+  {
+   "id": "5acdf3b3e5c4",
+   "source": "Hacker News",
+   "url": "https://swissmakers.ch/en/shell-history-atuin/",
+   "title": "The 'magical' Shell history: Atuin",
+   "summary": "",
+   "published": "2026-12-15T02:48:19+00:00",
+   "score": 51,
+   "comments": 22,
+   "discuss": "https://news.ycombinator.com/item?id=50900295",
+   "lang": "en",
+   "title_zh": "“神奇”的壳牌历史：Atuin",
+   "category": "综合"
   },
   {
    "id": "d4740bd9bbe6",
@@ -4128,7 +4236,7 @@
    "title": "heygen-com/hyperframes（TypeScript）",
    "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "published": "2026-12-15T00:22:20+00:00",
-   "score": 3188,
+   "score": 3193,
    "lang": "en",
    "title_zh": "heygen-com/hyperframes（TypeScript）",
    "summary_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
@@ -4141,7 +4249,7 @@
    "title": "horizon-rust/horizon（Rust）",
    "summary": "Minecraft 26.3 rewritten in Rust.",
    "published": "2026-12-15T00:22:20+00:00",
-   "score": 1215,
+   "score": 1216,
    "lang": "en",
    "title_zh": "horizon-rust/horizon（Rust）",
    "summary_zh": "Minecraft 26.3 用 Rust 重写。",
@@ -6994,6 +7102,19 @@
    "category": "互联网"
   },
   {
+   "id": "cf9e65c6edc7",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/tempo-labs",
+   "title": "Tempo",
+   "summary": "A design canvas that works with production code Discussion | Link",
+   "published": "2026-12-14T17:48:12+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "节奏",
+   "summary_zh": "与生产代码一起使用的设计画布链接",
+   "category": "新产品"
+  },
+  {
    "id": "bdf2eb685cb2",
    "source": "Engadget",
    "url": "https://www.engadget.com/2339534/oled-tv-randomly-getting-brighter-fix/",
@@ -7741,6 +7862,19 @@
    "category": "苹果"
   },
   {
+   "id": "51382e33fdf9",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/viewtower-ai",
+   "title": "viewtower.ai",
+   "summary": "Manage and Sync AI Agent Skills across your team and agents. Discussion | Link",
+   "published": "2026-12-14T16:13:36+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "观塔.ai",
+   "summary_zh": "在您的团队和座席中管理和同步 AI 座席技能。讨论 |链接",
+   "category": "AI"
+  },
+  {
    "id": "d98dc826a7ea",
    "source": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/",
@@ -7859,5 +7993,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-16T03:44:56+08:00"
+ "updated": "2026-12-16T17:00:02+08:00"
 }
