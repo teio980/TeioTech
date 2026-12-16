@@ -93,6 +93,19 @@
    "category": "AI"
   },
   {
+   "id": "20b1a4cf70e1",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+   "title": "Apple delays Watch features that overheard more than wearers bargained for",
+   "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+   "published": "2026-12-15T15:46:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "苹果推迟推出Apple Watch功能，该功能无意中听到了佩戴者意料之外的内容",
+   "summary_zh": "",
+   "category": "苹果"
+  },
+  {
    "id": "b9bad2c50b03",
    "source": "Engadget",
    "url": "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/",
@@ -671,6 +684,19 @@
    "category": "AI"
   },
   {
+   "id": "80746908256d",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/validere",
+   "title": "Validere",
+   "summary": "Environmental Operations Software Discussion | Link",
+   "published": "2026-12-15T15:01:27+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "",
+   "summary_zh": "",
+   "category": "新产品"
+  },
+  {
    "id": "b02c33c9cc89",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/",
@@ -826,6 +852,19 @@
    "title_zh": "亚马逊 MacBook Neo 圣诞节送货最高立减 80 美元",
    "summary_zh": "亚马逊本周对 MacBook Neo 系列推出了一些折扣，256GB MacBook Neo 的起价为 629.00 美元，低于 699.00 美元。除柑橘色外的所有颜色均在此促销中出售……",
    "category": "苹果"
+  },
+  {
+   "id": "3f7ff0ea0f21",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+   "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+   "published": "2026-12-15T14:51:57+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "数据窃取者盯上了Sainsbury's的圣诞节食品订单",
+   "summary_zh": "",
+   "category": "综合"
   },
   {
    "id": "ad0ec7a743cc",
@@ -1203,6 +1242,19 @@
    "category": "游戏"
   },
   {
+   "id": "f67efb7f4e4c",
+   "source": "The Register",
+   "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+   "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+   "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+   "published": "2026-12-15T14:07:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Backblaze表示，人工智能硬盘的短缺限制了其硬盘的选择",
+   "summary_zh": "",
+   "category": "AI"
+  },
+  {
    "id": "f27d49796ea4",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/High-capacity-power-bank-launches-with-2-built-in-cables-digital-display-and-165W-fast-charging-support.1479500.0.html",
@@ -1564,6 +1616,19 @@
    "title_zh": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
    "summary_zh": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元 （IT之家注：现汇率约合 2.68 亿元人民币） 。此次投资采用优先有担保可转换票据的形式， 并可追加投资 2,000 万美元 （现汇率约合 1.34 亿元人民币） 。 IT之家了解到，此次深化合作建立在双方此前为 Apollo 开发…",
    "category": "科学航天"
+  },
+  {
+   "id": "102350082356",
+   "source": "The Register",
+   "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+   "summary": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+   "published": "2026-12-15T13:29:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "英国竞争事务监管机构责令Meta允许竞争对手的AI代理重新接入WhatsApp",
+   "summary_zh": "",
+   "category": "AI"
   },
   {
    "id": "bba54472b9c0",
@@ -1942,6 +2007,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "48117c5d8d92",
+   "source": "The Register",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+   "published": "2026-12-15T12:45:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "英国首相警告称，危险的人工智能事件可能在几周内发生，但仍希望在所有公共服务中使用该技术",
+   "summary_zh": "",
+   "category": "AI"
+  },
+  {
    "id": "7db7ffd33a17",
    "source": "Electrek",
    "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
@@ -2163,6 +2241,19 @@
    "category": "苹果"
   },
   {
+   "id": "46cff3a93a20",
+   "source": "The Register",
+   "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+   "title": "Microsoft hotpatches a hotpatch again",
+   "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
+   "published": "2026-12-15T12:02:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "微软对热补丁再次进行热补丁",
+   "summary_zh": "",
+   "category": "互联网"
+  },
+  {
    "id": "c8211fa74e7c",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
@@ -2368,6 +2459,19 @@
    "lang": "en",
    "title_zh": "给父母（及其婴儿）的最佳礼物：洗瓶器、预制饭菜等",
    "summary_zh": "如果您的朋友正处于新生儿生存的深渊，这些礼物和小工具可以大有帮助，让养育孩子变得更容易。",
+   "category": "综合"
+  },
+  {
+   "id": "536bfb93a60f",
+   "source": "The Register",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+   "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+   "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
+   "published": "2026-12-15T11:15:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "专家们错了——今年的AWS re:Invent是历年来最精彩的一次",
+   "summary_zh": "",
    "category": "综合"
   },
   {
@@ -2615,6 +2719,19 @@
    "title_zh": "我将 Galaxy Watch 连接到 Google Health，但这并不值得",
    "summary_zh": "你可以将它与 Galaxy Watch 一起使用，但结果好坏参半。",
    "category": "手机"
+  },
+  {
+   "id": "5e080199e9e8",
+   "source": "The Register",
+   "url": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+   "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+   "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+   "published": "2026-12-15T10:29:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "随着欧洲买家重视本地控制，卫星主权日益稳固",
+   "summary_zh": "",
+   "category": "科学航天"
   },
   {
    "id": "1036735d3b8f",
@@ -2974,12 +3091,12 @@
    "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
    "summary": "Comments",
    "published": "2026-12-15T09:34:54+00:00",
-   "score": 614,
+   "score": 970,
    "lang": "en",
    "title_zh": "电视固件是否经过优化以非法通过审阅者测试？",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 135
+   "comments": 307
   },
   {
    "id": "15c03ba65a36",
@@ -2993,6 +3110,19 @@
    "title_zh": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
    "summary_zh": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。 数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；面对陌生技能，看一条…",
    "category": "AI"
+  },
+  {
+   "id": "b0e58c28806c",
+   "source": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+   "title": "AJ Bell admits intruder accessed customer account information",
+   "summary": "Another British investment platform falls victim to a security breach in less than a week",
+   "published": "2026-12-15T09:28:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "AJ Bell承认有入侵者访问了客户账户信息",
+   "summary_zh": "",
+   "category": "安全"
   },
   {
    "id": "3efe92685ce6",
@@ -3722,6 +3852,19 @@
    "category": "AI"
   },
   {
+   "id": "d2d79d6aa747",
+   "source": "The Register",
+   "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+   "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+   "summary": "And VMware, too, natch",
+   "published": "2026-12-15T05:52:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Red Hat 最新虚拟机迁移套件瞄准微软的 Hyper-V",
+   "summary_zh": "",
+   "category": "互联网"
+  },
+  {
    "id": "7820551a8378",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html",
@@ -3823,6 +3966,19 @@
    "lang": "en",
    "title_zh": "Apple 的 Siri AI 现已搭载在 HomePod mini 2 上",
    "summary_zh": "Apple 的 HomePod 软件 27.3 将 Siri AI 引入了 HomePod mini 2。",
+   "category": "AI"
+  },
+  {
+   "id": "29e49d298a67",
+   "source": "The Register",
+   "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+   "summary": "Brings its serverless platform on-prem but only for big buyers",
+   "published": "2026-12-15T03:44:55+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Cloudflare表示，世界上没有足够的CPU来运行代理，因此它希望使用您的CPU",
+   "summary_zh": "",
    "category": "AI"
   },
   {
@@ -4236,7 +4392,7 @@
    "title": "heygen-com/hyperframes（TypeScript）",
    "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "published": "2026-12-15T00:22:20+00:00",
-   "score": 3193,
+   "score": 2126,
    "lang": "en",
    "title_zh": "heygen-com/hyperframes（TypeScript）",
    "summary_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
@@ -4249,7 +4405,7 @@
    "title": "horizon-rust/horizon（Rust）",
    "summary": "Minecraft 26.3 rewritten in Rust.",
    "published": "2026-12-15T00:22:20+00:00",
-   "score": 1216,
+   "score": 1040,
    "lang": "en",
    "title_zh": "horizon-rust/horizon（Rust）",
    "summary_zh": "Minecraft 26.3 用 Rust 重写。",
@@ -4384,6 +4540,19 @@
    "lang": "zh",
    "title_zh": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
    "summary_zh": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
+  },
+  {
+   "id": "605b9112f39c",
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+   "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+   "summary": "We'll stream your screen to our AI model and operate your computer for you",
+   "published": "2026-12-15T00:02:29+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "准备好降落伞：OpenAI Skydive旨在让您跃入自主式电脑操作",
+   "summary_zh": "",
    "category": "AI"
   },
   {
@@ -4541,6 +4710,19 @@
    "title_zh": "IT早报 1215：苹果 Apple 智能现已面向中国用户正式推出；法拉第未来官宣退出整车制造业务；微信官宣支持“方言语音转文字”；恒大汽车正式从港股退市...",
    "summary_zh": "“IT早报”时间，大家好，现在是 2026 年 12 月 15 日星期二，今天的重要科技资讯有： 1. 苹果 iOS 27.3 发布：Apple 智能中国首秀，增强 iPhone Duo 苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。>> 查看详情 2. 贾跃亭造车 12 年仅交付约…",
    "category": "苹果"
+  },
+  {
+   "id": "b9db1071a376",
+   "source": "The Register",
+   "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+   "title": "AFRINIC exits receivership as court finds election results stand",
+   "summary": "Regional internet registry still faces 40 unresolved court cases",
+   "published": "2026-12-14T23:39:25+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "法院裁定选举结果有效，AFRINIC结束破产托管",
+   "summary_zh": "",
+   "category": "综合"
   },
   {
    "id": "494f7c500c1d",
@@ -7993,5 +8175,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-16T17:00:02+08:00"
+ "updated": "2026-12-17T03:24:33+08:00"
 }
