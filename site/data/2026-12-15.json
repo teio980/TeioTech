@@ -102,7 +102,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果推迟推出Apple Watch功能，该功能无意中听到了佩戴者意料之外的内容",
-   "summary_zh": "",
+   "summary_zh": "随着新罕布什尔州审查同意和隐私问题，Siri Recap 和 Live Rewind 仍处于测试阶段",
    "category": "苹果"
   },
   {
@@ -692,8 +692,8 @@
    "published": "2026-12-15T15:01:27+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "瓦里代雷",
+   "summary_zh": "环境运营软件讨论|链接",
    "category": "新产品"
   },
   {
@@ -863,7 +863,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "数据窃取者盯上了Sainsbury's的圣诞节食品订单",
-   "summary_zh": "",
+   "summary_zh": "超市称，顾客详细信息可能已被泄露，但你仍然会得到火鸡",
    "category": "综合"
   },
   {
@@ -1251,7 +1251,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Backblaze表示，人工智能硬盘的短缺限制了其硬盘的选择",
-   "summary_zh": "",
+   "summary_zh": "超大规模企业对较小型号的需求推动存储公司向更高容量迈进",
    "category": "AI"
   },
   {
@@ -1627,7 +1627,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "英国竞争事务监管机构责令Meta允许竞争对手的AI代理重新接入WhatsApp",
-   "summary_zh": "",
+   "summary_zh": "如果 Zuckercorp 将竞争对手拒之门外，将面临巨额罚款",
    "category": "AI"
   },
   {
@@ -2016,7 +2016,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "英国首相警告称，危险的人工智能事件可能在几周内发生，但仍希望在所有公共服务中使用该技术",
-   "summary_zh": "",
+   "summary_zh": "伯纳姆承诺在政府大力开展癌症筛查、量身定制的学费和更快的规划决策时进行人工监督",
    "category": "AI"
   },
   {
@@ -2250,7 +2250,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "微软对热补丁再次进行热补丁",
-   "summary_zh": "",
+   "summary_zh": "12 月更新导致一些内部企业设备无法启动 - 修复无需重启即可推出",
    "category": "互联网"
   },
   {
@@ -2471,7 +2471,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "专家们错了——今年的AWS re:Invent是历年来最精彩的一次",
-   "summary_zh": "",
+   "summary_zh": "超大型云会议是一场令人困惑的多头九头蛇，但今年对每个人都有好处",
    "category": "综合"
   },
   {
@@ -2730,7 +2730,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "随着欧洲买家重视本地控制，卫星主权日益稳固",
-   "summary_zh": "",
+   "summary_zh": "调查显示，在关键通信采购方面，供应商所有权和地点以微弱优势领先于可靠性",
    "category": "科学航天"
   },
   {
@@ -3121,7 +3121,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "AJ Bell承认有入侵者访问了客户账户信息",
-   "summary_zh": "",
+   "summary_zh": "不到一周，又一家英国投资平台遭遇安全漏洞",
    "category": "安全"
   },
   {
@@ -3861,7 +3861,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Red Hat 最新虚拟机迁移套件瞄准微软的 Hyper-V",
-   "summary_zh": "",
+   "summary_zh": "当然，VMware 也是如此",
    "category": "互联网"
   },
   {
@@ -3978,7 +3978,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Cloudflare表示，世界上没有足够的CPU来运行代理，因此它希望使用您的CPU",
-   "summary_zh": "",
+   "summary_zh": "将其无服务器平台引入本地，但仅适用于大买家",
    "category": "AI"
   },
   {
@@ -4392,7 +4392,7 @@
    "title": "heygen-com/hyperframes（TypeScript）",
    "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "published": "2026-12-15T00:22:20+00:00",
-   "score": 2126,
+   "score": 2118,
    "lang": "en",
    "title_zh": "heygen-com/hyperframes（TypeScript）",
    "summary_zh": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。",
@@ -4552,7 +4552,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "准备好降落伞：OpenAI Skydive旨在让您跃入自主式电脑操作",
-   "summary_zh": "",
+   "summary_zh": "我们会将您的屏幕传输到我们的人工智能模型并为您操作您的计算机",
    "category": "AI"
   },
   {
@@ -4721,7 +4721,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "法院裁定选举结果有效，AFRINIC结束破产托管",
-   "summary_zh": "",
+   "summary_zh": "地区互联网注册机构仍面临 40 起未解决的法庭案件",
    "category": "综合"
   },
   {
@@ -8175,5 +8175,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-17T03:24:33+08:00"
+ "updated": "2026-12-17T08:59:55+08:00"
 }
