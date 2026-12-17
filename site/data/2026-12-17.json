@@ -67,6 +67,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "328937f4b3fc",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Spinnaker-s-495-Dumas-GMT-watch-looks-like-a-pen-sketch.1481797.0.html",
+   "title": "Spinnaker’s $495 Dumas GMT watch looks like a pen sketch",
+   "summary": "Spinnaker’s Dumas GMT Inkdial goes on sale in Japan on December 18. Each color is limited to 450 watches worldwide. From the whole collection, only six boxes contain a card signed by illustrator Ben L…",
+   "published": "2026-12-17T15:55:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Spinnaker 售价 495 美元的 Dumas GMT 手表看起来就像一幅钢笔素描",
+   "summary_zh": "Spinnaker 的 Dumas GMT Inkdial 于 12 月 18 日在日本发售。每种颜色全球限量 450 枚。整个系列中，只有六个盒子包含一张由插画家 Ben L 签名的卡片……",
+   "category": "电脑硬件"
+  },
+  {
    "id": "29c4bef99e74",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/043/783.htm",
@@ -398,8 +411,8 @@
    "title": "USB Lidar",
    "summary": "",
    "published": "2026-12-17T15:17:25+00:00",
-   "score": 113,
-   "comments": 29,
+   "score": 167,
+   "comments": 50,
    "discuss": "https://news.ycombinator.com/item?id=50937027",
    "lang": "en",
    "title_zh": "USB激光雷达",
@@ -568,8 +581,8 @@
    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
    "summary": "",
    "published": "2026-12-17T15:01:06+00:00",
-   "score": 571,
-   "comments": 297,
+   "score": 740,
+   "comments": 416,
    "discuss": "https://news.ycombinator.com/item?id=50936753",
    "lang": "en",
    "title_zh": "OpenCode 放弃 Electron，转而使用原生 Rust：速度提高 100 倍，40 MB RAM",
@@ -849,6 +862,20 @@
    "category": "AI"
   },
   {
+   "id": "ef284b6edbe4",
+   "source": "Hacker News",
+   "url": "https://openii.gs/",
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "summary": "",
+   "published": "2026-12-17T14:31:16+00:00",
+   "score": 33,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=50936289",
+   "lang": "en",
+   "title_zh": "Show HN：99% 兼容的 Apple IIe ROM 的 MIT 许可洁净室实现",
+   "category": "苹果"
+  },
+  {
    "id": "37aec233da59",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
@@ -907,8 +934,8 @@
    "title": "Bill C-22's passage is a generational mistake",
    "summary": "",
    "published": "2026-12-17T14:24:52+00:00",
-   "score": 862,
-   "comments": 231,
+   "score": 1134,
+   "comments": 314,
    "discuss": "https://news.ycombinator.com/item?id=50936183",
    "lang": "en",
    "title_zh": "C-22法案的通过是一代人的错误",
@@ -921,8 +948,8 @@
    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
    "summary": "",
    "published": "2026-12-17T14:24:41+00:00",
-   "score": 451,
-   "comments": 161,
+   "score": 582,
+   "comments": 223,
    "discuss": "https://news.ycombinator.com/item?id=50936177",
    "lang": "en",
    "title_zh": "询问 HN：Google 突然禁用了我公司的结算邮件",
@@ -948,8 +975,8 @@
    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
    "summary": "",
    "published": "2026-12-17T14:22:02+00:00",
-   "score": 178,
-   "comments": 66,
+   "score": 210,
+   "comments": 79,
    "discuss": "https://news.ycombinator.com/item?id=50936130",
    "lang": "en",
    "title_zh": "CVE-2026-128988：PHP shell 转义绕过旧字符集 – 命令注入",
@@ -1234,6 +1261,20 @@
    "lang": "en",
    "title_zh": "将 Northstar 网络浏览器推入 Linux 发行版的活动",
    "category": "开发者"
+  },
+  {
+   "id": "92d3d6acf123",
+   "source": "Hacker News",
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "title": "BX3D Engine for NES",
+   "summary": "",
+   "published": "2026-12-17T14:05:39+00:00",
+   "score": 67,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=50935913",
+   "lang": "en",
+   "title_zh": "NES 的 BX3D 引擎",
+   "category": "综合"
   },
   {
    "id": "3e243aed3777",
@@ -2410,6 +2451,20 @@
    "comments": 0
   },
   {
+   "id": "0c408eb57745",
+   "source": "Hacker News",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "summary": "",
+   "published": "2026-12-17T12:12:01+00:00",
+   "score": 182,
+   "comments": 168,
+   "discuss": "https://news.ycombinator.com/item?id=50934614",
+   "lang": "en",
+   "title_zh": "英国上议院将由选举产生的参议院取代",
+   "category": "综合"
+  },
+  {
    "id": "f3e3663614ef",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
@@ -3399,6 +3454,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "2aa2a639603a",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8244882.html",
+   "title": "矽佳科技两个月冲北交所：利润增6.7倍，六成负债率的扩产还没停",
+   "summary": "这轮增长主要来自算力芯片。",
+   "published": "2026-12-17T10:30:20+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "矽佳科技两个月冲北交所：利润增6.7倍，六成负债率的扩产还没停",
+   "summary_zh": "这轮增长主要来自算力芯片。",
+   "category": "互联网"
+  },
+  {
    "id": "69a744ffe4b5",
    "source": "爱范儿",
    "url": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -3821,8 +3889,8 @@
    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "summary": "",
    "published": "2026-12-17T09:18:12+00:00",
-   "score": 597,
-   "comments": 291,
+   "score": 673,
+   "comments": 312,
    "discuss": "https://news.ycombinator.com/item?id=50933107",
    "lang": "en",
    "title_zh": "询问华为GPU和本地型号时触发Opus5.5保障措施",
@@ -4311,6 +4379,19 @@
    "category": "安全"
   },
   {
+   "id": "6eef1283fdf4",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8244527.html",
+   "title": "H股备案放行、国网订单落袋，特锐德股价只涨了3.6%",
+   "summary": "真正的考验不在备案本身，充电网盈利仍在季度间波动，应收账款周转已拉长到255天，上半年的经营现金流仍是净流出。",
+   "published": "2026-12-17T07:37:13+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "H股备案放行、国网订单落袋，特锐德股价只涨了3.6%",
+   "summary_zh": "真正的考验不在备案本身，充电网盈利仍在季度间波动，应收账款周转已拉长到255天，上半年的经营现金流仍是净流出。",
+   "category": "互联网"
+  },
+  {
    "id": "db51f64a046d",
    "source": "Solidot",
    "url": "https://www.solidot.org/story?sid=86192",
@@ -4343,8 +4424,8 @@
    "title": "Bumbition – An alternative route to success in life",
    "summary": "",
    "published": "2026-12-17T07:21:02+00:00",
-   "score": 27,
-   "comments": 12,
+   "score": 102,
+   "comments": 61,
    "discuss": "https://news.ycombinator.com/item?id=50932152",
    "lang": "en",
    "title_zh": "Bumbition——人生成功的另一种途径",
@@ -5554,8 +5635,8 @@
    "title": "Reflections on Xkcd's \"Internet Friends\"",
    "summary": "",
    "published": "2026-12-17T05:55:27+00:00",
-   "score": 14,
-   "comments": 1,
+   "score": 360,
+   "comments": 262,
    "discuss": "https://news.ycombinator.com/item?id=50931374",
    "lang": "en",
    "title_zh": "对Xkcd“网友”的思考",
@@ -5950,6 +6031,20 @@
    "title_zh": "联想拯救者 ×《鸣潮》心月狐定制版实物亮相，包含平板电脑与笔记本电脑",
    "summary_zh": "IT之家 12 月 17 日消息，联想 (Lenovo) 拯救者 (Legion) 官方今日晒出了与游戏《鸣潮》携手打造的心月狐定制版硬件实物照片。 根据此前的表述， 本次联名产品将基于 Y700 无极平板电脑 、 Y7000X 游戏笔记本电脑开发 ，以“心”为主题，视觉上充满“心”的独特氛围，以联名礼盒形式发售。 从图片细节上来看，本文图 1、2 应该对应 Y700 无极平板电脑，下图 3、4…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "247363c2e219",
+   "source": "Hacker News",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "title": "Unshredding the Epstein Files",
+   "summary": "",
+   "published": "2026-12-17T04:44:07+00:00",
+   "score": 291,
+   "comments": 84,
+   "discuss": "https://news.ycombinator.com/item?id=50930817",
+   "lang": "en",
+   "title_zh": "解开爱泼斯坦文件",
+   "category": "综合"
   },
   {
    "id": "e1a261c41940",
@@ -6969,6 +7064,20 @@
    "category": "AI"
   },
   {
+   "id": "fc4e8e19a6cb",
+   "source": "Hacker News",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "title": "Google Search now forcing login after 30 results",
+   "summary": "",
+   "published": "2026-12-17T00:17:40+00:00",
+   "score": 254,
+   "comments": 150,
+   "discuss": "https://news.ycombinator.com/item?id=50928360",
+   "lang": "en",
+   "title_zh": "Google 搜索现在强制在 30 个结果后登录",
+   "category": "互联网"
+  },
+  {
    "id": "e50b773ab942",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/043/207.htm",
@@ -7269,6 +7378,20 @@
    "title_zh": "这是您首次看到“关联到Windows”功能将安卓手机变为电脑显示屏",
    "summary_zh": "您的备用手机或平板电脑很快就会有新用途。",
    "category": "手机"
+  },
+  {
+   "id": "318c827e9741",
+   "source": "Hacker News",
+   "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+   "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+   "summary": "",
+   "published": "2026-12-16T23:36:45+00:00",
+   "score": 77,
+   "comments": 76,
+   "discuss": "https://news.ycombinator.com/item?id=50927911",
+   "lang": "en",
+   "title_zh": "高压氢化物中的超导性在冰点附近得到证实",
+   "category": "综合"
   },
   {
    "id": "69fbeccfd690",
@@ -7872,6 +7995,20 @@
    "category": "互联网"
   },
   {
+   "id": "2903a344fd0f",
+   "source": "Hacker News",
+   "url": "https://hexagonmath.org/2612.03048v1",
+   "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+   "summary": "",
+   "published": "2026-12-16T21:53:18+00:00",
+   "score": 64,
+   "comments": 20,
+   "discuss": "https://news.ycombinator.com/item?id=50926759",
+   "lang": "en",
+   "title_zh": "L[1/2, 3.4=>2] 中的椭圆曲线离散对数",
+   "category": "综合"
+  },
+  {
    "id": "30a5624212c7",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
@@ -8125,8 +8262,8 @@
    "title": "Evolving a Coding Font for Astigmatism",
    "summary": "",
    "published": "2026-12-16T21:03:11+00:00",
-   "score": 91,
-   "comments": 33,
+   "score": 143,
+   "comments": 45,
    "discuss": "https://news.ycombinator.com/item?id=50926093",
    "lang": "en",
    "title_zh": "开发散光编码字体",
@@ -8623,8 +8760,8 @@
    "title": "Own Your Phone Initiative",
    "summary": "",
    "published": "2026-12-16T19:58:25+00:00",
-   "score": 1654,
-   "comments": 472,
+   "score": 1714,
+   "comments": 495,
    "discuss": "https://news.ycombinator.com/item?id=50925154",
    "lang": "en",
    "title_zh": "拥有你的手机计划",
@@ -8637,11 +8774,12 @@
    "title": "Internet Friends",
    "summary": "Comments",
    "published": "2026-12-16T19:57:12+00:00",
-   "score": null,
+   "score": 1434,
    "lang": "en",
    "title_zh": "网友",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 300
   },
   {
    "id": "692e044161c4",
@@ -10703,5 +10841,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-18T03:10:38+08:00"
+ "updated": "2026-12-18T06:49:40+08:00"
 }
