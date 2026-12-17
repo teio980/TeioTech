@@ -1507,12 +1507,12 @@
    "title": "FreeBSD 15.2",
    "summary": "Comments",
    "published": "2026-12-15T13:41:36+00:00",
-   "score": 38,
+   "score": 181,
    "lang": "en",
    "title_zh": "自由BSD 15.2",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 4
+   "comments": 48
   },
   {
    "id": "9e900ca35326",
@@ -8176,5 +8176,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-17T15:07:29+08:00"
+ "updated": "2026-12-17T22:19:55+08:00"
 }

@@ -341,6 +341,19 @@
    "category": "苹果"
   },
   {
+   "id": "bfb557b062b9",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/zplayer",
+   "title": "ZPLAYER",
+   "summary": "Zune HD-inspired Spotify player for Windows, Android and TV Discussion | Link",
+   "published": "2026-12-16T15:28:29+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Z玩家",
+   "summary_zh": "受 Zune HD 启发的适用于 Windows、Android 和电视的 Spotify 播放器 讨论 |链接",
+   "category": "游戏"
+  },
+  {
    "id": "cc723ecfda4d",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
@@ -425,8 +438,8 @@
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "summary": "",
    "published": "2026-12-16T15:19:06+00:00",
-   "score": 490,
-   "comments": 121,
+   "score": 562,
+   "comments": 148,
    "discuss": "https://news.ycombinator.com/item?id=50920909",
    "lang": "en",
    "title_zh": "Opensky – OpenAI Skydive 的开源替代方案",
@@ -855,8 +868,8 @@
    "title": "Micron and Apple expand partnership with American-made memory",
    "summary": "",
    "published": "2026-12-16T14:29:14+00:00",
-   "score": 465,
-   "comments": 219,
+   "score": 496,
+   "comments": 242,
    "discuss": "https://news.ycombinator.com/item?id=50920167",
    "lang": "en",
    "title_zh": "美光和苹果扩大与美国制造内存的合作伙伴关系",
@@ -2570,6 +2583,19 @@
    "category": "互联网"
   },
   {
+   "id": "31ad50d30551",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签",
+   "summary": "除了便宜，秦 PLUS 还拿出了别的东西。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-16T10:22:27+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签",
+   "summary_zh": "除了便宜，秦 PLUS 还拿出了别的东西。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "汽车出行"
+  },
+  {
    "id": "5158caa58845",
    "source": "Hacker News",
    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
@@ -4104,6 +4130,19 @@
    "category": "开发者"
   },
   {
+   "id": "f504cf01e8fb",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dune-4",
+   "title": "Aina Ring",
+   "summary": "AI ring that knows what you need. Control apps, agents, Mac. Discussion | Link",
+   "published": "2026-12-16T07:36:15+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "艾娜戒指",
+   "summary_zh": "AI 戒指知道您需要什么。控制应用程序、代理、Mac。讨论 |链接",
+   "category": "AI"
+  },
+  {
    "id": "e7f3de6d0541",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/042/819.htm",
@@ -4479,6 +4518,19 @@
    "title_zh": "《疍家风云》：跑通AI动画长片流程，但还没找到市场语法",
    "summary_zh": "作为一部长达105分钟的长片动画而言，叙事表达很大程度上能够遮盖技术上的问题，反之则会放大技术问题——可惜的是，《疍家风云》的叙事效果更像是后者。",
    "category": "AI"
+  },
+  {
+   "id": "680c4f6d31c1",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/sidechime",
+   "title": "SideChime",
+   "summary": "Find your next customers in social conversations Discussion | Link",
+   "published": "2026-12-16T06:34:33+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "侧铃",
+   "summary_zh": "在社交对话中寻找您的下一个客户链接",
+   "category": "新产品"
   },
   {
    "id": "074fbb30f089",
@@ -7093,6 +7145,19 @@
    "category": "苹果"
   },
   {
+   "id": "9ed00a548363",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+   "title": "EvalRouter by Kimpton",
+   "summary": "One platform to run, compare and automate AI evals Discussion | Link",
+   "published": "2026-12-15T20:13:54+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Kimpton 的 EvalRouter",
+   "summary_zh": "一个运行、比较和自动化人工智能评估的平台链接",
+   "category": "AI"
+  },
+  {
    "id": "a0090344fd31",
    "source": "Liliputing",
    "url": "https://liliputing.com/lenovo-legion-go-2-with-arc-g3-extreme-leaked-inkleaf-dual-screen-e-ink-tablet-coming-soon-and-flipper-one-pocket-computer-gets-a-ram-downgrade-and-upgrade-liliputing-news-roundup/",
@@ -7277,7 +7342,7 @@
    "title": "BitterSecurity/Decepticon（Python）",
    "summary": "Autonomous Hacking Agent for Red Team",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 2614,
+   "score": 1432,
    "lang": "en",
    "title_zh": "BitterSecurity/Decepticon（Python）",
    "summary_zh": "红队自主黑客代理",
@@ -7290,7 +7355,7 @@
    "title": "obra/superpowers（Shell）",
    "summary": "An agentic skills framework & software development methodology that works.",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 588,
+   "score": 576,
    "lang": "en",
    "title_zh": "obra/superpowers（Shell）",
    "summary_zh": "有效的代理技能框架和软件开发方法。",
@@ -7303,7 +7368,7 @@
    "title": "mattpocock/skills（Shell）",
    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 1313,
+   "score": 1341,
    "lang": "en",
    "title_zh": "mattpocock/skills（Shell）",
    "summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -7316,7 +7381,7 @@
    "title": "danieldaeschle/rusty-teams（Rust）",
    "summary": "A fast, native Microsoft Teams chat client.",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 825,
+   "score": 669,
    "lang": "en",
    "title_zh": "danieldaeschle/rusty-teams（Rust）",
    "summary_zh": "快速、原生的 Microsoft Teams 聊天客户端。",
@@ -7329,7 +7394,7 @@
    "title": "openai/plugins（JavaScript）",
    "summary": "OpenAI Plugins",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 620,
+   "score": 1238,
    "lang": "en",
    "title_zh": "openai/plugins（JavaScript）",
    "summary_zh": "OpenAI 插件",
@@ -9136,5 +9201,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-17T15:07:29+08:00"
+ "updated": "2026-12-17T22:19:55+08:00"
 }
