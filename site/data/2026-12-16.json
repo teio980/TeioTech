@@ -941,6 +941,19 @@
    "category": "苹果"
   },
   {
+   "id": "4ca2cabbe579",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/clueso",
+   "title": "Clueso AI",
+   "summary": "Edit any video by chatting Discussion | Link",
+   "published": "2026-12-16T14:23:43+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "线索人工智能",
+   "summary_zh": "通过聊天编辑任何视频链接",
+   "category": "AI"
+  },
+  {
    "id": "bbdb0cd6f3ec",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/043/156.htm",
@@ -2637,6 +2650,19 @@
    "category": "安全"
   },
   {
+   "id": "cfcf1e69e955",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/asa-calendar",
+   "title": "Asa: Calendar",
+   "summary": "A calm calendar for iCloud, Google and Outlook Discussion | Link",
+   "published": "2026-12-16T10:11:37+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "阿萨：日历",
+   "summary_zh": "适用于 iCloud、Google 和 Outlook 的平静日历讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "698535898122",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php",
@@ -3142,6 +3168,19 @@
    "title_zh": "能猜密码、复原碎纸，OpenAI新模型开始挑战人类的隐私防线",
    "summary_zh": "近日，多名开发者和安全研究人员在社交平台X上公布了对OpenAI最新AI模型GPT-6.3 Astra的测试结果。即使手机屏幕完全被遮挡，该模型仍能推测出用户输入的密码，还能复原被碎纸机粉碎的文件，甚至从多年前拍摄的视频中推测出画面中未直接展示的手写内容。",
    "category": "AI"
+  },
+  {
+   "id": "d4b4684cac90",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/tonen",
+   "title": "Tonen",
+   "summary": "Comments directly on your websites and prototypes Discussion | Link",
+   "published": "2026-12-16T09:16:34+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "东念",
+   "summary_zh": "直接在您的网站和原型上发表评论 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "9984d2753ae4",
@@ -5251,6 +5290,19 @@
    "lang": "en",
    "title_zh": "人工智能攻击工具正在对科技债务发出追加保证金通知",
    "category": "AI"
+  },
+  {
+   "id": "087d9dbf30f8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/vocci",
+   "title": "Vocci",
+   "summary": "Turn conversations into tasks for Claude or Codex Discussion | Link",
+   "published": "2026-12-16T03:22:52+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "沃奇",
+   "summary_zh": "将对话转化为 Claude 或 Codex 的任务 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "ba00bd03ca13",
@@ -9201,5 +9253,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-17T22:19:55+08:00"
+ "updated": "2026-12-18T03:10:38+08:00"
 }
