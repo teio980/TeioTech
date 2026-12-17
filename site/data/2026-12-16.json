@@ -425,8 +425,8 @@
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
    "summary": "",
    "published": "2026-12-16T15:19:06+00:00",
-   "score": 424,
-   "comments": 109,
+   "score": 490,
+   "comments": 121,
    "discuss": "https://news.ycombinator.com/item?id=50920909",
    "lang": "en",
    "title_zh": "Opensky – OpenAI Skydive 的开源替代方案",
@@ -855,8 +855,8 @@
    "title": "Micron and Apple expand partnership with American-made memory",
    "summary": "",
    "published": "2026-12-16T14:29:14+00:00",
-   "score": 417,
-   "comments": 189,
+   "score": 465,
+   "comments": 219,
    "discuss": "https://news.ycombinator.com/item?id=50920167",
    "lang": "en",
    "title_zh": "美光和苹果扩大与美国制造内存的合作伙伴关系",
@@ -4977,6 +4977,19 @@
    "category": "互联网"
   },
   {
+   "id": "c3121311bd95",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/nvidia",
+   "title": "Nemotron 3.5 Decision",
+   "summary": "Intelligent Decision-Making for AI Agents Discussion | Link",
+   "published": "2026-12-16T04:39:03+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Nemotron 3.5 决策",
+   "summary_zh": "AI 代理的智能决策讨论 |链接",
+   "category": "AI"
+  },
+  {
    "id": "0bd11f9f88e2",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/insta360-toast-e-ink-photo-frame-3746979/",
@@ -8113,6 +8126,19 @@
    "category": "手机"
   },
   {
+   "id": "51955a69b5a3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/google",
+   "title": "Google Lyria 4",
+   "summary": "Make, edit and remix songs with stems and a song plan Discussion | Link",
+   "published": "2026-12-15T18:02:16+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "谷歌莱里亚4",
+   "summary_zh": "使用主干和歌曲计划制作、编辑和重新混音歌曲 讨论 |链接",
+   "category": "互联网"
+  },
+  {
    "id": "9ac42ff3e212",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50908326",
@@ -9110,5 +9136,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-17T08:59:55+08:00"
+ "updated": "2026-12-17T15:07:29+08:00"
 }
