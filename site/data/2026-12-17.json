@@ -4889,6 +4889,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "63afe8cfce5c",
+   "source": "Hacker News",
+   "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+   "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+   "summary": "",
+   "published": "2026-12-17T07:04:24+00:00",
+   "score": 4,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50931992",
+   "lang": "en",
+   "title_zh": "每年一次，数以百万计的海洋蠕虫从美属萨摩亚的珊瑚礁中升起",
+   "category": "综合"
+  },
+  {
    "id": "2e876a4ea263",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php",
@@ -10999,5 +11013,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-19T03:09:10+08:00"
+ "updated": "2026-12-19T06:48:21+08:00"
 }
