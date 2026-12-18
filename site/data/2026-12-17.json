@@ -712,8 +712,8 @@
    "title": "Surprise find of pristine galaxy promises insights into first star formation",
    "summary": "",
    "published": "2026-12-17T14:52:32+00:00",
-   "score": 4,
-   "comments": 0,
+   "score": 37,
+   "comments": 4,
    "discuss": "https://news.ycombinator.com/item?id=50936608",
    "lang": "en",
    "title_zh": "原始星系的意外发现有望深入了解第一颗恒星的形成",
@@ -940,6 +940,19 @@
    "title_zh": "Steam：带有恐怖元素的新型卡车模拟器吸引了很多人的兴趣",
    "summary_zh": "晚上开着卡车沿着美国乡村道路行驶，沿途在卡车停靠站停下来加油、吃点东西或者休息一下。听起来像一个普通的卡车模拟器，对吧？这将是……",
    "category": "游戏"
+  },
+  {
+   "id": "9ad56886e446",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ulpaso-2",
+   "title": "ulpaso",
+   "summary": "Make a song with AI and edit it track by track Discussion | Link",
+   "published": "2026-12-17T14:27:12+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "乌尔帕索",
+   "summary_zh": "使用 AI 制作歌曲并逐首编辑 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "45a93c46fa75",
@@ -1513,6 +1526,19 @@
    "category": "游戏"
   },
   {
+   "id": "e4bd478f4726",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/meridian-16",
+   "title": "Inflow AI",
+   "summary": "Bring AI to every text field for context aware output Discussion | Link",
+   "published": "2026-12-17T13:48:13+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "流入人工智能",
+   "summary_zh": "将人工智能引入每个文本字段以实现上下文感知输出链接",
+   "category": "AI"
+  },
+  {
    "id": "bb2e723694f5",
    "source": "9to5Google",
    "url": "https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/",
@@ -2009,6 +2035,19 @@
    "category": "手机"
   },
   {
+   "id": "f010ec2fa76f",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+   "title": "Science Corp. is making a \"living\" brain implant",
+   "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+   "published": "2026-12-17T13:00:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "科学公司正在制造“活体”大脑植入物",
+   "summary_zh": "该公司正在开发利用活体脑细胞和电子元件治疗帕金森氏症的设备。",
+   "category": "科学航天"
+  },
+  {
    "id": "81dcdeb12f4e",
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
@@ -2215,6 +2254,19 @@
    "title_zh": "Steam Deck 更新修复了自 2022 年以来令人沮丧的离线模式限制",
    "summary_zh": "在故意禁用 Steam Deck 上的离线模式功能四年多后，Valve 改变了决定。最新的 Steam 客户端更新还让更多游戏库访问……",
    "category": "游戏"
+  },
+  {
+   "id": "dd0459dd4010",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/bombastra",
+   "title": "Bombastra",
+   "summary": "Build shared worlds with ChatGPT and Astra 6.3 Discussion | Link",
+   "published": "2026-12-17T12:37:27+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "邦巴斯特拉",
+   "summary_zh": "使用 ChatGPT 和 Astra 6.3 讨论构建共享世界链接",
+   "category": "新产品"
   },
   {
    "id": "4e9ab03b985e",
@@ -4093,6 +4145,19 @@
    "category": "AI"
   },
   {
+   "id": "432021211f15",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/murshid-browser",
+   "title": "Murshid Browser",
+   "summary": "An open-source Arc alternative with WebBrain AI in ⌘T Discussion | Link",
+   "published": "2026-12-17T08:47:04+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "穆希德浏览器",
+   "summary_zh": "⌘T 讨论中使用 WebBrain AI 的开源 Arc 替代方案链接",
+   "category": "开发者"
+  },
+  {
    "id": "9f4d6b2bc17c",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html",
@@ -5129,8 +5194,8 @@
    "title": "Gmail \"Send as\" for third-party accounts is staying",
    "summary": "",
    "published": "2026-12-17T06:42:36+00:00",
-   "score": 380,
-   "comments": 158,
+   "score": 458,
+   "comments": 182,
    "discuss": "https://news.ycombinator.com/item?id=50931799",
    "lang": "en",
    "title_zh": "Gmail 第三方帐户的“发送方式”功能仍保留",
@@ -5576,6 +5641,19 @@
    "lang": "en",
    "title_zh": "2026 年 12 月 ABT 促销代码和折扣",
    "summary_zh": "了解如何使用经过验证的 ABT 折扣代码、回扣和特别优惠券最大限度地节省您在主要电器、电子产品和床垫上的费用，并在 2026 年 12 月节省高达 1,200 美元。",
+   "category": "开发者"
+  },
+  {
+   "id": "24ee20725df4",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/home-depot-promo-code/",
+   "title": "Home Depot Promo Codes: 30% Off in December 2026",
+   "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+   "published": "2026-12-17T06:00:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Home Depot 促销代码：2026 年 12 月 30% 折扣",
+   "summary_zh": "立即使用今年 12 月针对家电、电动工具等的最新 Home Depot 促销代码可节省高达 30% 的费用。",
    "category": "开发者"
   },
   {
@@ -9130,7 +9208,7 @@
    "title": "vllm-project/vllm-ascend（Python）",
    "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
    "published": "2026-12-16T19:24:33+00:00",
-   "score": 136,
+   "score": 30,
    "lang": "en",
    "title_zh": "vllm-project/vllm-ascend（Python）",
    "summary_zh": "社区维护的华为 Ascend 上的 vLLM 硬件插件",
@@ -10921,5 +10999,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-18T22:22:56+08:00"
+ "updated": "2026-12-19T03:09:10+08:00"
 }
