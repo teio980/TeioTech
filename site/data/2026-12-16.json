@@ -7407,7 +7407,7 @@
    "title": "obra/superpowers（Shell）",
    "summary": "An agentic skills framework & software development methodology that works.",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 571,
+   "score": 715,
    "lang": "en",
    "title_zh": "obra/superpowers（Shell）",
    "summary_zh": "有效的代理技能框架和软件开发方法。",
@@ -7420,7 +7420,7 @@
    "title": "mattpocock/skills（Shell）",
    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 1347,
+   "score": 1242,
    "lang": "en",
    "title_zh": "mattpocock/skills（Shell）",
    "summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -7446,7 +7446,7 @@
    "title": "openai/plugins（JavaScript）",
    "summary": "OpenAI Plugins",
    "published": "2026-12-15T19:44:56+00:00",
-   "score": 1248,
+   "score": 1117,
    "lang": "en",
    "title_zh": "openai/plugins（JavaScript）",
    "summary_zh": "OpenAI 插件",
@@ -9253,5 +9253,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-18T15:34:24+08:00"
+ "updated": "2026-12-18T22:22:56+08:00"
 }
