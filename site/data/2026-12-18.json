@@ -346,8 +346,8 @@
    "title": "Lisperati 1000 DIY handheld computer",
    "summary": "",
    "published": "2026-12-18T15:05:23+00:00",
-   "score": 54,
-   "comments": 8,
+   "score": 93,
+   "comments": 14,
    "discuss": "https://news.ycombinator.com/item?id=50952429",
    "lang": "en",
    "title_zh": "Lisperati 1000 DIY 手持电脑",
@@ -725,11 +725,12 @@
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
    "published": "2026-12-18T14:27:00+00:00",
-   "score": null,
+   "score": 121,
    "lang": "en",
    "title_zh": "1Password 在虚假工作面试导致违规后放弃企业 Linux 设备",
    "summary_zh": "密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
-   "category": "安全"
+   "category": "安全",
+   "comments": 115
   },
   {
    "id": "58e2fc4ed63b",
@@ -11028,5 +11029,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T01:38:42+08:00"
+ "updated": "2026-12-20T04:32:45+08:00"
 }
