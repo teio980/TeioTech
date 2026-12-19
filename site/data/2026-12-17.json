@@ -1138,7 +1138,7 @@
    "title": "google-gemini/gemini-skills（Python）",
    "summary": "Skills for the Gemini API, SDK and model/agent interactions",
    "published": "2026-12-17T14:19:55+00:00",
-   "score": 718,
+   "score": 464,
    "lang": "en",
    "title_zh": "google-gemini/gemini-skills（Python）",
    "summary_zh": "Gemini API、SDK 和模型/代理交互的技能",
@@ -1151,7 +1151,7 @@
    "title": "commaai/openpilot（Python）",
    "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "published": "2026-12-17T14:19:55+00:00",
-   "score": 719,
+   "score": 383,
    "lang": "en",
    "title_zh": "commaai/openpilot（Python）",
    "summary_zh": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。",
@@ -11013,5 +11013,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-19T15:03:35+08:00"
+ "updated": "2026-12-19T21:09:54+08:00"
 }

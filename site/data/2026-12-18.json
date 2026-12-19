@@ -450,8 +450,8 @@
    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
    "summary": "",
    "published": "2026-12-18T14:57:47+00:00",
-   "score": 202,
-   "comments": 40,
+   "score": 217,
+   "comments": 43,
    "discuss": "https://news.ycombinator.com/item?id=50952346",
    "lang": "en",
    "title_zh": "使用新的 LiteRT 加速器在桌面上更快地运行 Gemma 4",
@@ -482,6 +482,19 @@
    "title_zh": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
    "summary_zh": "IT之家 12 月 18 日消息，韩国单板计算机 (SBC) 厂商 Hardkernel 当地时间 17 日宣布推出新品 ODROID-R1。这一型号长宽 90×72 (mm)， 搭载了相对少见的瑞昱 RTD1501 应用处理器 。 IT之家了解到，RTD1501 集成 4 核 Arm Cortex-A78 CPU （默认 2GHz，超频 2.3GHz），Arm Mali-G310 V5 GPU，…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "d0421216fb9a",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/heygen",
+   "title": "HeyGen Identity Vault",
+   "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
+   "published": "2026-12-18T14:53:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "HeyGen 身份库",
+   "summary_zh": "保护您的肖像免遭未经授权的 AI 头像创建 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "0eba3e033363",
@@ -724,7 +737,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 677,
+   "score": 1319,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -763,7 +776,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 24,
+   "score": 598,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -776,7 +789,7 @@
    "title": "NVIDIA/physicsnemo（Python）",
    "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 38,
+   "score": 305,
    "lang": "en",
    "title_zh": "NVIDIA/physicsnemo（Python）",
    "summary_zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
@@ -880,8 +893,8 @@
    "title": "The Future of Libjpeg-Turbo",
    "summary": "",
    "published": "2026-12-18T14:18:32+00:00",
-   "score": 281,
-   "comments": 120,
+   "score": 312,
+   "comments": 134,
    "discuss": "https://news.ycombinator.com/item?id=50951802",
    "lang": "en",
    "title_zh": "Libjpeg-Turbo 的未来",
@@ -8849,6 +8862,19 @@
    "category": "AI"
   },
   {
+   "id": "c2a5d2cb26ce",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/perplexity-ai",
+   "title": "Perplexity for Engineering",
+   "summary": "The coding agent that switches models mid-task Discussion | Link",
+   "published": "2026-12-17T19:49:16+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "工程困惑",
+   "summary_zh": "任务中切换模型的编码代理 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "f3c2a67acbaa",
    "source": "The Register",
    "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
@@ -9786,6 +9812,19 @@
    "category": "苹果"
   },
   {
+   "id": "cb9df0a58999",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/meta-ai",
+   "title": "Muse Realtime Voice",
+   "summary": "Meta's real-time voice model with 200+ preset voices Discussion | Link",
+   "published": "2026-12-17T18:09:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Muse 实时语音",
+   "summary_zh": "Meta 的实时语音模型，预设 200 多种语音 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "2d0c3bb65c23",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/govee-smart-home-security-vulnerabilities-3747777/",
@@ -10351,6 +10390,19 @@
    "category": "开发者"
   },
   {
+   "id": "4000725e4dee",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/wring",
+   "title": "Wring 2.0",
+   "summary": "Redact secrets before you paste into AI, offline on your Mac Discussion | Link",
+   "published": "2026-12-17T16:52:37+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "拧2.0",
+   "summary_zh": "在 Mac 上离线粘贴到 AI 之前编辑机密链接",
+   "category": "新产品"
+  },
+  {
    "id": "c1f99d22ea66",
    "source": "Ars Technica",
    "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
@@ -10900,5 +10952,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-19T15:03:35+08:00"
+ "updated": "2026-12-19T21:09:54+08:00"
 }
