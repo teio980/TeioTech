@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-20T04:32:45+08:00",
+ "updated": "2026-12-20T07:28:13+08:00",
  "dates": [
   {
    "date": "2026-12-20",
-   "count": 65
+   "count": 99
   },
   {
    "date": "2026-12-19",
-   "count": 559
+   "count": 562
   },
   {
    "date": "2026-12-18",
-   "count": 846
+   "count": 848
   },
   {
    "date": "2026-12-17",
@@ -60,8 +60,8 @@
    "error": null
   },
   "The Register": {
-   "count": 0,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&content=node'\nFor more information check: https://developer.m"
+   "count": 40,
+   "error": null
   },
   "MIT Tech Review": {
    "count": 10,

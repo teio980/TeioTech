@@ -2,6 +2,413 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "568952d971d5",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Pocket-sized-7-inch-tablet-with-replaceable-processor-and-open-source-hardware-revealed.1483595.0.html",
+   "title": "Pocket-sized 7-inch tablet with replaceable processor and open-source hardware revealed",
+   "summary": "MNT Research has shown a new working prototype of its MNT Vector Linux tablet. The compact device features an open-source hardware design, a replaceable processor module and plans for a 29.6 Wh batter…",
+   "published": "2026-12-19T23:20:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "配备可更换处理器和开源硬件的袖珍 7 英寸平板电脑揭晓",
+   "summary_zh": "MNT Research 展示了 MNT Vector Linux 平板电脑的新工作原型。这款紧凑型设备采用开源硬件设计、可更换处理器模块，并计划配备 29.6 Wh 电池……",
+   "category": "开发者"
+  },
+  {
+   "id": "e5c5363fcbf8",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/640.htm",
+   "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+   "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。 此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoin…",
+   "published": "2026-12-19T23:15:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+   "summary_zh": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 Office 2016 的一项功能，此举可能会促使部分用户考虑升级。 此次被砍掉的是买断版 Office 2016 中 Word 2016 和 PowerPoin…",
+   "category": "互联网"
+  },
+  {
+   "id": "b67cf9d80fa9",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/639.htm",
+   "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+   "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。…",
+   "published": "2026-12-19T23:11:04+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+   "summary_zh": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，Michael Rejent 称 SMART 系统给出的建议经常与当地资深专业人员的判断相矛盾，导致一线空管人员难以判断应该采纳哪种方案，并增加了工作中的困惑。…",
+   "category": "AI"
+  },
+  {
+   "id": "573f3bfce529",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/638.htm",
+   "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+   "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K…",
+   "published": "2026-12-19T23:07:05+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+   "summary_zh": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截止日期为 1999 年 12 月 31 日。按设计，它对 21 世纪发生的事情应该一无所知。 据IT之家了解，ChatY2K 的底层模型名为 Relic-Y2K…",
+   "category": "AI"
+  },
+  {
+   "id": "8cc96731ed60",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/637.htm",
+   "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+   "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，Ope…",
+   "published": "2026-12-19T23:00:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+   "summary_zh": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方客户端，旨在替换暴雪官方 Battle.net 桌面启动器，让 Linux 用户无需运行 Windows 版客户端即可下载、安装和更新暴雪游戏。 据介绍，Ope…",
+   "category": "开发者"
+  },
+  {
+   "id": "bc8adfd3dc98",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/i-used-a-jellyfin-plugin-to-turn-my-marvel-collection-into-the-ultimate-avengers-doomsday-watchlist/",
+   "title": "I used a Jellyfin plugin to turn my Marvel collection into the ultimate Avengers: Doomsday watchlist",
+   "summary": "I'm getting ready for Avengers: Doomsday using this Jellyfin plugin watchlist guide.",
+   "published": "2026-12-19T23:00:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "我使用 Jellyfin 插件将我的 Marvel 系列变成了终极《复仇者联盟：世界末日》观看列表",
+   "summary_zh": "我正在使用 Jellyfin 插件观看列表指南为《复仇者联盟：世界末日》做好准备。",
+   "category": "综合"
+  },
+  {
+   "id": "eb14c63c135b",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+   "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+   "published": "2026-12-19T23:00:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "为了加快打字速度，您应该在 Apple TV 4K 上使用的键盘设置",
+   "summary_zh": "找到你的节目并不一定是一件困难的事。您可能不知道 Apple TV 4K 有一种更简单的替代屏幕键盘。",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "d41899702e70",
+   "source": "Hacker News",
+   "url": "https://fuckdarioamodei.com",
+   "title": "Fuck Dario Amodei",
+   "summary": "",
+   "published": "2026-12-19T22:57:02+00:00",
+   "score": 65,
+   "comments": 10,
+   "discuss": "https://news.ycombinator.com/item?id=50971192",
+   "lang": "en",
+   "title_zh": "他妈的达里奥阿莫代",
+   "category": "综合"
+  },
+  {
+   "id": "abfe06267e28",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/636.htm",
+   "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+   "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当…",
+   "published": "2026-12-19T22:54:01+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+   "summary_zh": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit 用户为了避免游戏自动更新，一直让主机处于离线状态，却突然收到警告，提示自己可能很快就无法继续游玩这款游戏。 Reddit 用户 Pizzapplepine 当…",
+   "category": "游戏"
+  },
+  {
+   "id": "8c681e1de0ef",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/044/635.htm",
+   "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+   "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户…",
+   "published": "2026-12-19T22:49:10+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+   "summary_zh": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示， 入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户…",
+   "category": "AI"
+  },
+  {
+   "id": "7bbd39d1de25",
+   "source": "Hacker News",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Don't Pay Claude API Rates",
+   "summary": "",
+   "published": "2026-12-19T22:47:07+00:00",
+   "score": 129,
+   "comments": 44,
+   "discuss": "https://news.ycombinator.com/item?id=50971112",
+   "lang": "en",
+   "title_zh": "不支付 Claude API 费率",
+   "category": "AI"
+  },
+  {
+   "id": "dff1cc100a3e",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/i-used-google-antigravity-to-build-my-own-minecraft-mod-with-no-java-experience/",
+   "title": "I used Google Antigravity to build a Minecraft mod with no Java experience, and it only took one prompt",
+   "summary": "\"This isn't the way it's meant to be played\"—Nvidia, probably",
+   "published": "2026-12-19T22:30:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "我在没有 Java 经验的情况下使用 Google Antigravity 构建了一个 Minecraft mod，只需要一个提示",
+   "summary_zh": "“这不是它应该玩的方式”——Nvidia，可能是这样",
+   "category": "互联网"
+  },
+  {
+   "id": "e266f5de7d5b",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+   "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+   "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+   "published": "2026-12-19T22:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "人工智能如何在不到 30 分钟的时间内解开 200 年来的艺术之谜",
+   "summary_zh": "OpenAI 的 GPT-6.2 Astra 在 22 分钟内命名了一本未签名的 1808 年素描本的可能艺术家。",
+   "category": "AI"
+  },
+  {
+   "id": "7517a8673365",
+   "source": "Hacker News",
+   "url": "https://sshu.sh/",
+   "title": "SSHush – a policy-aware SSH agent",
+   "summary": "",
+   "published": "2026-12-19T22:27:57+00:00",
+   "score": 9,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50970919",
+   "lang": "en",
+   "title_zh": "SSHush – 策略感知的 SSH 代理",
+   "category": "AI"
+  },
+  {
+   "id": "e7d3181a5734",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php",
+   "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
+   "summary": "A Redditor walked into one of Australia's big electronics retailers, JB Hi-Fi and spotted the upcoming Google Pixel 11a on the interactive phone comparison screens scattered across the store. The pict…",
+   "published": "2026-12-19T22:21:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "谷歌 Pixel 11a 惊艳亮相澳大利亚一家电子商店",
+   "summary_zh": "一位 Reddit 用户走进澳大利亚大型电子零售商之一的 JB Hi-Fi，在商店各处的交互式手机对比屏幕上发现了即将推出的 Google Pixel 11a。图片…",
+   "category": "手机"
+  },
+  {
+   "id": "b39cef206cda",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+   "title": "Apple says its Siri team is building the ‘next generation of agents’",
+   "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the…",
+   "published": "2026-12-19T22:11:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "苹果表示其 Siri 团队正在打造“下一代代理”",
+   "summary_zh": "苹果的 Siri 团队显然正在构建旨在在 iPhone 等设备上运行的人工智能代理。苹果在一份新的职位清单中表示，它正在“构建下一代代理并将其部署在......",
+   "category": "苹果"
+  },
+  {
+   "id": "1f3cc7baf47a",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/GTA-6-PS5-gamer-risked-losing-PS-Store-digital-license-after-avoiding-updates.1483867.0.html",
+   "title": "GTA 6 PS5 gamer risked losing PS Store digital license after avoiding updates",
+   "summary": "An offline PS5 gamer with the digital GTA 6 release date build suffered a scare. A pop-up claimed the PlayStation Store license would expire unless they authenticated their purchase. Critics say glitc…",
+   "published": "2026-12-19T22:11:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "GTA 6 PS5 玩家避免更新后面临失去 PS Store 数字许可证的风险",
+   "summary_zh": "一名离线 PS5 玩家在看到数字版《GTA 6》发布日期后遭受了惊吓。弹出窗口声称 PlayStation Store 许可证将过期，除非他们验证其购买行为。批评者说闪光……",
+   "category": "游戏"
+  },
+  {
+   "id": "9778e25ed141",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/bambus-lan-only-mode-cost-one-app-unlocked-more-control-in-home-assistant/",
+   "title": "Bambu's LAN-only mode cost me one app, and it unlocked more control in Home Assistant",
+   "summary": "The cloud was the one holding back.",
+   "published": "2026-12-19T22:00:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Bambu 的仅限 LAN 模式花费了我一个应用程序的费用，但它在 Home Assistant 中解锁了更多控制",
+   "summary_zh": "云是阻止的那一个。",
+   "category": "综合"
+  },
+  {
+   "id": "00c1ed471708",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
+   "title": "What's the difference between a power strip and a surge protector?",
+   "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
+   "published": "2026-12-19T22:00:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "电源板和电涌保护器有什么区别？",
+   "summary_zh": "电源板和电涌保护器都可以让您将更多的东西插入插座，但只有一种可以防止电涌 - 无需猜测它是哪一种。",
+   "category": "综合"
+  },
+  {
+   "id": "ccc85795d3d1",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+   "published": "2026-12-19T21:46:30+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "评论：有了《沙丘第三部》，我们就拥有了一部永恒的科幻三部曲",
+   "summary_zh": "氛围很棒。只是不要想太多情节中明显的不一致，保罗·阿特雷迪斯的弧线",
+   "category": "综合"
+  },
+  {
+   "id": "ac953fcfa396",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/nvidia-settings-i-wish-id-left-alone-years-ago/",
+   "title": "4 Nvidia settings I wish I’d left alone years ago",
+   "summary": "Let's just say those old habits didn't age well.",
+   "published": "2026-12-19T21:30:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "4 个 Nvidia 设置我真希望几年前就不用管了",
+   "summary_zh": "这么说吧，这些旧习惯并没有很好地适应。",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "3bed22a66ad7",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
+   "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+   "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
+   "published": "2026-12-19T21:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "PS5 上可以（也不能）存储在 USB 外部驱动器上的所有内容",
+   "summary_zh": "游戏比以往任何时候都大，这意味着您的 PS5 几乎不可避免地需要额外的空间。不过，您可以在外部玩的内容是有限的。",
+   "category": "游戏"
+  },
+  {
+   "id": "767d82bff900",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "summary": "NYC passed a separate ban on December 12.",
+   "published": "2026-12-19T21:26:42+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "凯西·霍赫尔 (Kathy Hochul) 的否决对于纽约市监控定价禁令来说似乎是个好消息",
+   "summary_zh": "纽约市于 12 月 12 日通过了一项单独的禁令。",
+   "category": "综合"
+  },
+  {
+   "id": "a73a9e3abfb3",
+   "source": "Lobsters",
+   "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+   "title": "Nitrokey is now FIDO Level 2 certified",
+   "summary": "Very nice to have this in open hardware. That means you can really build and inspect this from scratch. Comments",
+   "published": "2026-12-19T21:14:39+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Nitrokey 现已获得 FIDO 2 级认证",
+   "summary_zh": "很高兴在开放硬件中拥有它。这意味着您可以真正从头开始构建和检查它。评论",
+   "category": "开发者"
+  },
+  {
+   "id": "2a8ecbe46308",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Under-4-This-medieval-survival-city-builder-is-80-off-on-Steam.1483507.0.html",
+   "title": "Under $4: This medieval survival city builder is 80% off on Steam",
+   "summary": "Deal | In Patron, a city builder set in a medieval world, the goal is to turn a village into a prosperous city. But to achieve this, you’ll need to build a society that stands the test of time. Now av…",
+   "published": "2026-12-19T21:08:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "不到 4 美元：这款中世纪生存城市建造游戏在 Steam 上可享受 80% 折扣",
+   "summary_zh": "交易 | 《Patron》是一位以中世纪世界为背景的城市建设者，目标是将村庄变成繁荣的城市。但要实现这一目标，您需要建立一个经得起时间考验的社会。现在AV…",
+   "category": "游戏"
+  },
+  {
+   "id": "c4e3213a8c94",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/tried-openais-skydive-everything-i-thought-chatgpt-would-be-four-years-ago/",
+   "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+   "summary": "J.A.R.V.I.S. has entered the chat",
+   "published": "2026-12-19T21:00:19+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "我尝试了 OpenAI 的 Skydive，这就是我四年前想象的 ChatGPT 的一切",
+   "summary_zh": "贾维斯已进入聊天",
+   "category": "AI"
+  },
+  {
+   "id": "0a2811dbc50f",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+   "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+   "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+   "published": "2026-12-19T21:00:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "充分利用 Samsung Galaxy Watch 快速按钮的 4 个有用技巧",
+   "summary_zh": "使用手表或 Galaxy Wearable 应用程序更改 Galaxy Watch 快速按钮的功能，从秒表或手电筒到您最喜欢的锻炼。",
+   "category": "手机"
+  },
+  {
+   "id": "f126bb802235",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+   "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+   "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form fact…",
+   "published": "2026-12-19T20:55:20+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "动手实践：Anker 的 SmartTrack 卡 E40 可让您通过“查找”追踪您的钱包",
+   "summary_zh": "自从“查找我的”网络向第三方配件制造商开放以来，市场上就有大量的选项可供选择。许多选项都追求独特的形式事实……",
+   "category": "苹果"
+  },
+  {
+   "id": "a171b18e73cf",
+   "source": "Hacker News",
+   "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+   "summary": "",
+   "published": "2026-12-19T20:49:45+00:00",
+   "score": 16,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=50969998",
+   "lang": "en",
+   "title_zh": "Signal Desktop 在您删除聊天后保留联系信息",
+   "category": "综合"
+  },
+  {
+   "id": "9b64f14c29f3",
+   "source": "cnBeta",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591600.htm",
+   "title": "FAA吹哨人称AI系统仓促上线令空管员“困惑又沮丧”",
+   "summary": "美国联邦航空管理局（FAA）的一名空中交通管制员表示，一款名为SMART系统的人工智能工具被“仓促整合”进工作流程，已让他的同事们感到“困惑和沮丧”。",
+   "published": "2026-12-19T20:44:29+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "FAA吹哨人称AI系统仓促上线令空管员“困惑又沮丧”",
+   "summary_zh": "美国联邦航空管理局（FAA）的一名空中交通管制员表示，一款名为SMART系统的人工智能工具被“仓促整合”进工作流程，已让他的同事们感到“困惑和沮丧”。",
+   "category": "AI"
+  },
+  {
+   "id": "db3842156396",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "published": "2026-12-19T20:43:28+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”",
+   "summary_zh": "美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
+   "category": "AI"
+  },
+  {
    "id": "80eee2f94e20",
    "source": "XDA",
    "url": "https://www.xda-developers.com/3d-printed-cases-for-esp32-raspberry-pi-projects-that-beat-anything-i-could-buy/",
@@ -10,8 +417,8 @@
    "published": "2026-12-19T20:30:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "4 个适用于我的 ESP32 和 Raspberry Pi 项目的 3D 打印外壳，比我能买到的任何东西都好",
+   "summary_zh": "没有螺丝，没有胶水，只有少量的重印。",
    "category": "综合"
   },
   {
@@ -23,8 +430,21 @@
    "published": "2026-12-19T20:30:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "独立应用程序聚焦：“健康统计”为您提供 Apple 健康数据的年终回顾",
+   "summary_zh": "欢迎来到独立应用程序聚光灯。这是每周一次的 9to5Mac 系列，我们在其中展示独立应用程序世界中的最新应用程序。如果您是开发者并希望您的应用程序得到推荐，请联系 。在…",
+   "category": "苹果"
+  },
+  {
+   "id": "68d99ab9bdd9",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+   "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+   "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+   "published": "2026-12-19T20:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "只需点击几下即可批量删除所有 iCloud 电子邮件",
+   "summary_zh": "杂乱的收件箱会快速耗尽您的 iCloud 存储空间。以下是 iPhone 或 iPad 上的邮件应用程序如何帮助您通过轻按几下打扫房间。",
    "category": "苹果"
   },
   {
@@ -36,9 +456,23 @@
    "published": "2026-12-19T20:05:57+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
+   "summary_zh": "Anthropic 表示，“我们预计这种方法不会受欢迎。”",
    "category": "AI"
+  },
+  {
+   "id": "5b078142736e",
+   "source": "Hacker News",
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "summary": "",
+   "published": "2026-12-19T20:02:01+00:00",
+   "score": 49,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50969462",
+   "lang": "en",
+   "title_zh": "Mateo Flórez，90 岁的发明家，用 X 射线和手术刀创作绘画",
+   "category": "综合"
   },
   {
    "id": "5b1f72fb761c",
@@ -49,8 +483,8 @@
    "published": "2026-12-19T20:00:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "运行 XBMC 的最初 Xbox 是我拥有过的最好的媒体中心，而今天的流媒体棒仍然无法做到它所做的事情",
+   "summary_zh": "我最喜欢的流媒体盒出现在流媒体盒之前。",
    "category": "游戏"
   },
   {
@@ -62,8 +496,8 @@
    "published": "2026-12-19T20:00:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "您可以使用 Google 地图测量您的院子 - 方法如下",
+   "summary_zh": "如果您需要了解一块土地的尺寸，谷歌地图和谷歌地球可以为您提供合理的估计。",
    "category": "互联网"
   },
   {
@@ -75,8 +509,8 @@
    "published": "2026-12-19T19:45:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "如果 MacBook 光标一直自行移动该怎么办",
+   "summary_zh": "单独移动的光标可能会令人毛骨悚然。值得庆幸的是，它可能不是幽灵接管了你的 MacBook。以下是一些需要检查的地方和设置。",
    "category": "苹果"
   },
   {
@@ -88,8 +522,8 @@
    "published": "2026-12-19T19:30:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "我把圣诞灯放在家庭助理上，它们会在日落时自动打开",
+   "summary_zh": "自动化设置需要 30 秒",
    "category": "综合"
   },
   {
@@ -101,8 +535,8 @@
    "published": "2026-12-19T19:30:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "您几乎可以完全用乐高积木建造一台可用的 3D 打印机",
+   "summary_zh": "大学生 Adam Turaj 以不到 200 美元的价格建造了一台可用的 3D 打印机，框架仅使用了 30 美元的乐高积木。了解如何构建自己的。",
    "category": "综合"
   },
   {
@@ -112,11 +546,11 @@
    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
    "summary": "",
    "published": "2026-12-19T19:26:41+00:00",
-   "score": 42,
-   "comments": 8,
+   "score": 109,
+   "comments": 24,
    "discuss": "https://news.ycombinator.com/item?id=50969015",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "车牌摄像头似乎违反了宾夕法尼亚州的反监控法律",
    "category": "综合"
   },
   {
@@ -126,11 +560,11 @@
    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
    "summary": "",
    "published": "2026-12-19T19:18:21+00:00",
-   "score": 77,
-   "comments": 13,
+   "score": 316,
+   "comments": 55,
    "discuss": "https://news.ycombinator.com/item?id=50968901",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "告诉 HN：LinkedIn 正在利用欺诈手段来销售溢价",
    "category": "综合"
   },
   {
@@ -142,8 +576,8 @@
    "published": "2026-12-19T19:15:33+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "在太平洋小岛上部署公用电话以获得乐趣和零利润",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -155,8 +589,8 @@
    "published": "2026-12-19T19:15:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "您应立即检查的 6 个 Windows 安全设置",
+   "summary_zh": "快速的安全调整将确保您的系统免受黑客攻击、恶意软件和窥探等威胁。",
    "category": "安全"
   },
   {
@@ -168,8 +602,8 @@
    "published": "2026-12-19T19:01:03+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "促销：三星 Galaxy S26 Ultra 再次跌破 1000 美元",
+   "summary_zh": "三星 Galaxy S26 Ultra 12/256GB 型号售价为 1,300 美元，12/512GB 升级版售价为 1,500 美元。然而，组件价格迫使三星将价格分别提高至 1,400 美元和 1,600 美元……",
    "category": "手机"
   },
   {
@@ -181,8 +615,8 @@
    "published": "2026-12-19T19:00:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "你的黑曜石保险库是你可以为当地法学硕士提供的最佳背景，大多数人从来没有将两者联系起来",
+   "summary_zh": "你的个人笔记从来都不是为人工智能而写的，这就是重点",
    "category": "AI"
   },
   {
@@ -194,8 +628,8 @@
    "published": "2026-12-19T19:00:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "为什么你永远不应该购买没有双因素身份验证的可视门铃",
+   "summary_zh": "这是保护您的敏感镜头所必需的。",
    "category": "综合"
   },
   {
@@ -207,8 +641,8 @@
    "published": "2026-12-19T18:45:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "当你不小心睡着时，这些 Android 应用程序可以停止视频播放",
+   "summary_zh": "视频中途走神，醒来发现电池没电了？了解 SleepGuard 和 StillAsleep 等 Android 应用如何在您入睡时暂停播放。",
    "category": "手机"
   },
   {
@@ -220,8 +654,8 @@
    "published": "2026-12-19T18:30:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Linux Mint 正在用自己的应用程序取代 GNOME 的应用程序，我不怪它",
+   "summary_zh": "他们不会全部更换，但大部分将是 Mint 自己的",
    "category": "开发者"
   },
   {
@@ -233,8 +667,8 @@
    "published": "2026-12-19T18:30:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "为什么你的智能手表电池在寒冷的天气里消耗得这么快（以及如何预防）",
+   "summary_zh": "冰冻的通勤、积雪的小道和加拿大冬天的早晨都在考验着智能手表。一些小习惯决定了它是持续到晚餐还是到午餐时停止。",
    "category": "综合"
   },
   {
@@ -244,11 +678,11 @@
    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
    "summary": "",
    "published": "2026-12-19T18:29:30+00:00",
-   "score": 389,
-   "comments": 155,
+   "score": 913,
+   "comments": 316,
    "discuss": "https://news.ycombinator.com/item?id=50968353",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "告诉 HN：Opus 5.5 拒绝处理任何“与生物学相关”的代码",
    "category": "综合"
   },
   {
@@ -260,8 +694,8 @@
    "published": "2026-12-19T18:28:08+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "俄亥俄州辛辛那提部署了第一辆电池电动公交车",
+   "summary_zh": "辛辛那提都会区部署了第一辆电池电动公交车，正在进入公共交通的新时代。新巴士将带来更安静、更清洁的交通选择……",
    "category": "汽车出行"
   },
   {
@@ -297,11 +731,11 @@
    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
    "summary": "",
    "published": "2026-12-19T18:23:30+00:00",
-   "score": 77,
-   "comments": 25,
+   "score": 162,
+   "comments": 84,
    "discuss": "https://news.ycombinator.com/item?id=50968279",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "检察官称，南加州警察用 Flock 摄像机追踪妻子长达两年",
    "category": "综合"
   },
   {
@@ -313,8 +747,8 @@
    "published": "2026-12-19T18:15:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "您手机的照片如何通过元数据显示您的位置",
+   "summary_zh": "您的坐标已嵌入到照片中，但您可以将其清除。",
    "category": "手机"
   },
   {
@@ -326,8 +760,8 @@
    "published": "2026-12-19T18:00:19+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "在虚拟机中运行 Home Assistant 比任何教程都更了解 Proxmox",
+   "summary_zh": "习惯虚拟机管理程序。",
    "category": "综合"
   },
   {
@@ -339,8 +773,8 @@
    "published": "2026-12-19T18:00:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "这些是我们最喜欢的促销礼物，您仍然可以在圣诞节前购买",
+   "summary_zh": "圣诞节即将来临，黑色星期五已经过去，您可能会认为自己错过了购买节日礼物的机会。幸运的是，事实并非如此。许多我们最喜欢的…",
    "category": "综合"
   },
   {
@@ -352,8 +786,8 @@
    "published": "2026-12-19T18:00:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Xteink X4 Classic 是一款很棒的迷你阅读器，但它并不是真正没有干扰",
+   "summary_zh": "X4 Classic 目前的售价为 59 美元，功能相当强大，但要注意其应用程序商店的吸引力。",
    "category": "综合"
   },
   {
@@ -365,8 +799,8 @@
    "published": "2026-12-19T18:00:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "我们希望每辆车都具备的 6 项斯巴鲁 Trailseeker 功能",
+   "summary_zh": "斯巴鲁 2026 Trailseeker 拥有许多我们需要在其他汽车上看到的技术特征。",
    "category": "汽车出行"
   },
   {
@@ -378,8 +812,8 @@
    "published": "2026-12-19T17:59:56+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "数据记录中的线性扫描寄存器分配",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -389,11 +823,11 @@
    "title": "Brilliant Computer Chip Diné Weaving",
    "summary": "",
    "published": "2026-12-19T17:58:06+00:00",
-   "score": 67,
-   "comments": 10,
+   "score": 115,
+   "comments": 15,
    "discuss": "https://news.ycombinator.com/item?id=50967977",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "辉煌的电脑芯片迪内编织",
    "category": "电脑硬件"
   },
   {
@@ -405,8 +839,8 @@
    "published": "2026-12-19T17:55:45+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Mac 版 Perplexity 现在可以导入您的 Codex 和 Claude Code 设置",
+   "summary_zh": "Perplexity 本周推出了自己的人工智能编码代理。如果您已经使用 OpenAI 的 Codex 或 Anthropic 的 Claude Code，Perplexity for Mac 现在还可以导入您的项目、技能和连接器。...",
    "category": "AI"
   },
   {
@@ -420,7 +854,7 @@
    "comments": 49,
    "discuss": "https://news.ycombinator.com/item?id=50967898",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "我们已经结束 Electron 了吗？",
    "category": "综合"
   },
   {
@@ -432,8 +866,8 @@
    "published": "2026-12-19T17:45:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "延长保修并不总是最划算的——而是这样做",
+   "summary_zh": "延长保修期对于零售商来说是一种有利可图的追加销售，但很少能为购物者带来回报。以下是您在结帐时答应之前需要了解的信息。",
    "category": "综合"
   },
   {
@@ -447,7 +881,7 @@
    "comments": 15,
    "discuss": "https://news.ycombinator.com/item?id=50967791",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "加拿大土壤中发现的新抗生素针对引起结核病的细菌",
    "category": "综合"
   },
   {
@@ -457,11 +891,11 @@
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
    "summary": "",
    "published": "2026-12-19T17:41:33+00:00",
-   "score": 35,
-   "comments": 3,
+   "score": 59,
+   "comments": 4,
    "discuss": "https://news.ycombinator.com/item?id=50967788",
    "lang": "en",
-   "title_zh": "",
+   "title_zh": "Manifold 开源 Chicane 帮助防御人工智能攻击",
    "category": "AI"
   },
   {
@@ -473,8 +907,8 @@
    "published": "2026-12-19T17:41:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "卡西欧全新功能齐全的 G-Shocks 泄露，配备 MIP 显示屏、300m 等级、月相",
+   "summary_zh": "卡西欧即将推出的 G-Shock Frogman GWF-300 的首张渲染图已在网上泄露。这些图像显示了三种配色、表壳上印有 300 m 评级以及倒置的 MIP 显示屏。内部人士称这款手表...",
    "category": "电脑硬件"
   },
   {
@@ -525,8 +959,8 @@
    "published": "2026-12-19T17:30:00+00:00",
    "score": null,
    "lang": "en",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "您应该了解的 3 个不为人知的 Roku 功能",
+   "summary_zh": "Roku 的作用不仅仅是播放您的节目。以下是三个容易错过的功能，可以让您和您的家人更轻松地进行流媒体播放，以及如何使用它们。",
    "category": "综合"
   },
   {
@@ -540,6 +974,20 @@
    "lang": "en",
    "title_zh": "让这个假期旅行更轻松的最佳小工具",
    "summary_zh": "旅行可能会带来压力和疲惫，尤其是长途飞行或公路旅行，但拥有合适的小工具和配件可以让任何旅程变得更加舒适和方便。",
+   "category": "综合"
+  },
+  {
+   "id": "aeb309075870",
+   "source": "Hacker News",
+   "url": "https://mitxela.com/projects/precision_clock_xl",
+   "title": "Precision Clock XL",
+   "summary": "",
+   "published": "2026-12-19T17:15:26+00:00",
+   "score": 36,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50967415",
+   "lang": "en",
+   "title_zh": "精密时钟 XL",
    "category": "综合"
   },
   {
@@ -758,8 +1206,8 @@
    "title": "Low Tech Webring Directory",
    "summary": "",
    "published": "2026-12-19T16:16:56+00:00",
-   "score": 64,
-   "comments": 22,
+   "score": 84,
+   "comments": 25,
    "discuss": "https://news.ycombinator.com/item?id=50966622",
    "lang": "en",
    "title_zh": "低技术 Webring 目录",
@@ -785,8 +1233,8 @@
    "title": "Mitnc – MIT for everyone except Anthropic license",
    "summary": "",
    "published": "2026-12-19T16:14:51+00:00",
-   "score": 1216,
-   "comments": 333,
+   "score": 1546,
+   "comments": 392,
    "discuss": "https://news.ycombinator.com/item?id=50966598",
    "lang": "en",
    "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
@@ -858,5 +1306,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-20T04:32:45+08:00"
+ "updated": "2026-12-20T07:28:13+08:00"
 }

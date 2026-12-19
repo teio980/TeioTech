@@ -21,8 +21,8 @@
    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
    "summary": "",
    "published": "2026-12-19T15:58:33+00:00",
-   "score": 212,
-   "comments": 64,
+   "score": 281,
+   "comments": 83,
    "discuss": "https://news.ycombinator.com/item?id=50966333",
    "lang": "en",
    "title_zh": "YouTube (2025) 认为自行托管您自己的媒体被视为有害",
@@ -672,8 +672,8 @@
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "summary": "",
    "published": "2026-12-19T14:06:24+00:00",
-   "score": 1394,
-   "comments": 554,
+   "score": 1826,
+   "comments": 669,
    "discuss": "https://news.ycombinator.com/item?id=50965083",
    "lang": "en",
    "title_zh": "人择正在成为科学自由的最大威胁之一",
@@ -1341,6 +1341,20 @@
    "title_zh": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈",
    "summary_zh": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣， 4.2.3 版本将上线双人动作的文字定制功能 。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务， 还能解锁【道具】【声音】能力 ，搜到自带道…",
    "category": "游戏"
+  },
+  {
+   "id": "87d4c1d0e8ff",
+   "source": "Hacker News",
+   "url": "https://layle.me/posts/contentbomb/",
+   "title": "Pwning the Wii: Contentbomb",
+   "summary": "",
+   "published": "2026-12-19T12:47:13+00:00",
+   "score": 36,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=50964485",
+   "lang": "en",
+   "title_zh": "攻克 Wii：内容炸弹",
+   "category": "综合"
   },
   {
    "id": "ea6aa9ba1cb4",
@@ -2819,8 +2833,8 @@
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
    "summary": "",
    "published": "2026-12-19T08:04:59+00:00",
-   "score": 936,
-   "comments": 283,
+   "score": 1035,
+   "comments": 308,
    "discuss": "https://news.ycombinator.com/item?id=50962809",
    "lang": "en",
    "title_zh": "Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权",
@@ -3878,6 +3892,20 @@
    "category": "游戏"
   },
   {
+   "id": "6ef56e4d176b",
+   "source": "Hacker News",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "summary": "",
+   "published": "2026-12-19T03:48:35+00:00",
+   "score": 125,
+   "comments": 60,
+   "discuss": "https://news.ycombinator.com/item?id=50961166",
+   "lang": "en",
+   "title_zh": "女子冬天经历“冬眠般”状态30多年",
+   "category": "综合"
+  },
+  {
    "id": "9077a86f8040",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/044/414.htm",
@@ -4475,11 +4503,12 @@
    "title": "I think City Wikis could make the internet kinda fun again",
    "summary": "Comments",
    "published": "2026-12-18T23:51:53+00:00",
-   "score": null,
+   "score": 107,
    "lang": "en",
    "title_zh": "我认为城市维基可以让互联网再次变得有趣",
    "summary_zh": "评论",
-   "category": "互联网"
+   "category": "互联网",
+   "comments": 32
   },
   {
    "id": "92b78ba7f8d5",
@@ -4684,11 +4713,12 @@
    "title": "What code looks like when you're blind",
    "summary": "Comments",
    "published": "2026-12-18T23:15:58+00:00",
-   "score": null,
+   "score": 137,
    "lang": "en",
    "title_zh": "当你失明时，代码是什么样子的",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 17
   },
   {
    "id": "586e0821433e",
@@ -4898,6 +4928,20 @@
    "title_zh": "EFF 呼吁谷歌让所有人关闭搜索中的人工智能，并推出人工智能删除扩展程序",
    "summary_zh": "该数字版权组织还推出了免费的浏览器扩展程序，可以从 Google 和 Bing 中删除人工智能生成的摘要。",
    "category": "AI"
+  },
+  {
+   "id": "ef88e03d3e58",
+   "source": "Hacker News",
+   "url": "https://postcards.olup.me/windward-point",
+   "title": "Digital Watercolors Postcards",
+   "summary": "",
+   "published": "2026-12-18T22:19:41+00:00",
+   "score": 40,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=50958165",
+   "lang": "en",
+   "title_zh": "数字水彩明信片",
+   "category": "综合"
   },
   {
    "id": "4b13021098cf",
@@ -7300,5 +7344,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T04:32:45+08:00"
+ "updated": "2026-12-20T07:28:13+08:00"
 }

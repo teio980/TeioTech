@@ -346,8 +346,8 @@
    "title": "Lisperati 1000 DIY handheld computer",
    "summary": "",
    "published": "2026-12-18T15:05:23+00:00",
-   "score": 93,
-   "comments": 14,
+   "score": 105,
+   "comments": 17,
    "discuss": "https://news.ycombinator.com/item?id=50952429",
    "lang": "en",
    "title_zh": "Lisperati 1000 DIY 手持电脑",
@@ -725,12 +725,12 @@
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
    "published": "2026-12-18T14:27:00+00:00",
-   "score": 121,
+   "score": 220,
    "lang": "en",
    "title_zh": "1Password 在虚假工作面试导致违规后放弃企业 Linux 设备",
    "summary_zh": "密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
    "category": "安全",
-   "comments": 115
+   "comments": 207
   },
   {
    "id": "58e2fc4ed63b",
@@ -1163,6 +1163,20 @@
    "lang": "en",
    "title_zh": "在 Wolfram 语言会话中使用 Apple 的基础模型",
    "category": "苹果"
+  },
+  {
+   "id": "b699aefa9262",
+   "source": "Hacker News",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "title": "Notes from atop the A.I. summit",
+   "summary": "",
+   "published": "2026-12-18T13:52:39+00:00",
+   "score": 80,
+   "comments": 33,
+   "discuss": "https://news.ycombinator.com/item?id=50951469",
+   "lang": "en",
+   "title_zh": "来自 A.I. 顶部的注释峰会",
+   "category": "AI"
   },
   {
    "id": "5a70edea08c4",
@@ -2422,11 +2436,12 @@
    "title": "The ADHD simulator",
    "summary": "Comments",
    "published": "2026-12-18T11:40:34+00:00",
-   "score": null,
+   "score": 73,
    "lang": "en",
    "title_zh": "多动症模拟器",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 33
   },
   {
    "id": "99560f2ff667",
@@ -6486,6 +6501,20 @@
    "title_zh": "泡泡玛特押注的“下一个Labubu”，是一只社恐",
    "summary_zh": "“我不解释，但我在。”",
    "category": "互联网"
+  },
+  {
+   "id": "aafd7d4c318d",
+   "source": "Hacker News",
+   "url": "https://github.com/marcoarment/flame",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "summary": "",
+   "published": "2026-12-18T01:47:45+00:00",
+   "score": 74,
+   "comments": 24,
+   "discuss": "https://news.ycombinator.com/item?id=50945868",
+   "lang": "en",
+   "title_zh": "FLAME：改进的 LAME MP3 编码器",
+   "category": "综合"
   },
   {
    "id": "29f074d1479d",
@@ -11029,5 +11058,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T04:32:45+08:00"
+ "updated": "2026-12-20T07:28:13+08:00"
 }
