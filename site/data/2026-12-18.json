@@ -340,6 +340,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "5136b10d4378",
+   "source": "Hacker News",
+   "url": "https://github.com/drcode/lisperati-1000-diy",
+   "title": "Lisperati 1000 DIY handheld computer",
+   "summary": "",
+   "published": "2026-12-18T15:05:23+00:00",
+   "score": 54,
+   "comments": 8,
+   "discuss": "https://news.ycombinator.com/item?id=50952429",
+   "lang": "en",
+   "title_zh": "Lisperati 1000 DIY 手持电脑",
+   "category": "综合"
+  },
+  {
    "id": "44baf4660e9b",
    "source": "9to5Google",
    "url": "https://9to5google.com/2026/12/18/motorola-signature-27-carrier-problem/",
@@ -6093,6 +6107,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "8523847933a3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ichi-go",
+   "title": "Ichi Go",
+   "summary": "From a prompt to a 3D house and permit plans Discussion | Link",
+   "published": "2026-12-18T04:14:56+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "一吾",
+   "summary_zh": "从提示到 3D 房屋和许可计划 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "d80876c358c2",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/043/973.htm",
@@ -6679,6 +6706,19 @@
    "title_zh": "Anthropic 的 Claude 获得快速书写听写和实时翻译",
    "summary_zh": "Anthropic 今天为 Claude 更新了新的基于语音的功能，包括快速书写和实时翻译。新选项在桌面和移动应用程序的测试版中可用。通过快速写作，我们...",
    "category": "AI"
+  },
+  {
+   "id": "b8c467132872",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/suzu-transcribe",
+   "title": "Suzu Transcribe",
+   "summary": "Turn a song into sheet music for every instrument Discussion | Link",
+   "published": "2026-12-18T01:10:03+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "苏祖转录",
+   "summary_zh": "将歌曲变成每种乐器的乐谱 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "1fa237a0c211",
@@ -8457,6 +8497,18 @@
    "category": "综合"
   },
   {
+   "id": "048a456271ca",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
+   "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+   "summary": "",
+   "published": "2026-12-17T20:51:08+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+   "category": "AI"
+  },
+  {
    "id": "4d82233ead63",
    "source": "Engadget",
    "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
@@ -8641,6 +8693,18 @@
    "category": "电脑硬件"
   },
   {
+   "id": "7c1a0522b688",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+   "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+   "summary": "",
+   "published": "2026-12-17T20:23:18+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+   "category": "AI"
+  },
+  {
    "id": "1bafed6951fe",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1591290.htm",
@@ -8678,6 +8742,18 @@
    "title_zh": "法拉第未来正在出售其电动汽车业务，专注于“物理人工智能”",
    "summary_zh": "该公司追逐电动汽车炒作长达 12 年，但收效甚微。",
    "category": "汽车出行"
+  },
+  {
+   "id": "57d2a0d77048",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+   "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+   "summary": "",
+   "published": "2026-12-17T20:16:22+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+   "category": "AI"
   },
   {
    "id": "19dfaf9d1d58",
@@ -10952,5 +11028,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-19T21:09:54+08:00"
+ "updated": "2026-12-20T01:38:42+08:00"
 }
