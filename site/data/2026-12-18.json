@@ -450,8 +450,8 @@
    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
    "summary": "",
    "published": "2026-12-18T14:57:47+00:00",
-   "score": 145,
-   "comments": 37,
+   "score": 202,
+   "comments": 40,
    "discuss": "https://news.ycombinator.com/item?id=50952346",
    "lang": "en",
    "title_zh": "使用新的 LiteRT 加速器在桌面上更快地运行 Gemma 4",
@@ -724,7 +724,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 768,
+   "score": 677,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -737,7 +737,7 @@
    "title": "php/php-src（C）",
    "summary": "The PHP Interpreter",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 41,
+   "score": 24,
    "lang": "en",
    "title_zh": "php/php-src（C）",
    "summary_zh": "PHP 解释器",
@@ -750,7 +750,7 @@
    "title": "unitycatalog/unitycatalog（Java）",
    "summary": "Open, Multi-modal Catalog for Data & AI",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 112,
+   "score": 68,
    "lang": "en",
    "title_zh": "unitycatalog/unitycatalog（Java）",
    "summary_zh": "数据和人工智能的开放式多模式目录",
@@ -763,7 +763,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 16,
+   "score": 24,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -776,7 +776,7 @@
    "title": "NVIDIA/physicsnemo（Python）",
    "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 37,
+   "score": 38,
    "lang": "en",
    "title_zh": "NVIDIA/physicsnemo（Python）",
    "summary_zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
@@ -880,8 +880,8 @@
    "title": "The Future of Libjpeg-Turbo",
    "summary": "",
    "published": "2026-12-18T14:18:32+00:00",
-   "score": 227,
-   "comments": 105,
+   "score": 281,
+   "comments": 120,
    "discuss": "https://news.ycombinator.com/item?id=50951802",
    "lang": "en",
    "title_zh": "Libjpeg-Turbo 的未来",
@@ -6093,6 +6093,19 @@
    "category": "AI"
   },
   {
+   "id": "580047eeac10",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/radiq",
+   "title": "Radiq",
+   "summary": "Radiq spots the work you repeat and builds the automation Discussion | Link",
+   "published": "2026-12-18T04:11:10+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "拉迪克",
+   "summary_zh": "Radiq 发现您重复的工作并构建自动化链接",
+   "category": "新产品"
+  },
+  {
    "id": "bc1c9574fe34",
    "source": "机核",
    "url": "https://www.gcores.com/articles/223686",
@@ -6170,6 +6183,19 @@
    "title_zh": "2026 年度单词：AI 时代，我们更需要「能动性」",
    "summary_zh": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "category": "AI"
+  },
+  {
+   "id": "5d87a45b632e",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/findmeprofit",
+   "title": "FindMeProfit",
+   "summary": "Your second set of eyes at every garage sale. Discussion | Link",
+   "published": "2026-12-18T03:03:11+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "寻找我的利润",
+   "summary_zh": "每次车库拍卖时你的第二双眼睛。讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "9191ea197e33",
@@ -10874,5 +10900,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-19T06:48:21+08:00"
+ "updated": "2026-12-19T15:03:35+08:00"
 }
