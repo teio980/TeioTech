@@ -738,12 +738,12 @@
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
    "published": "2026-12-18T14:27:00+00:00",
-   "score": 351,
+   "score": 419,
    "lang": "en",
    "title_zh": "1Password 在虚假工作面试导致违规后放弃企业 Linux 设备",
    "summary_zh": "密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
    "category": "安全",
-   "comments": 314
+   "comments": 376
   },
   {
    "id": "58e2fc4ed63b",
@@ -765,7 +765,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 1319,
+   "score": 1368,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -804,7 +804,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 595,
+   "score": 532,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -6522,8 +6522,8 @@
    "title": "FLAME: Modified LAME MP3 encoder",
    "summary": "",
    "published": "2026-12-18T01:47:45+00:00",
-   "score": 180,
-   "comments": 73,
+   "score": 218,
+   "comments": 101,
    "discuss": "https://news.ycombinator.com/item?id=50945868",
    "lang": "en",
    "title_zh": "FLAME：改进的 LAME MP3 编码器",
@@ -11071,5 +11071,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T16:26:31+08:00"
+ "updated": "2026-12-20T22:45:45+08:00"
 }
