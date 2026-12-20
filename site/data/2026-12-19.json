@@ -672,8 +672,8 @@
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "summary": "",
    "published": "2026-12-19T14:06:24+00:00",
-   "score": 2049,
-   "comments": 721,
+   "score": 2362,
+   "comments": 800,
    "discuss": "https://news.ycombinator.com/item?id=50965083",
    "lang": "en",
    "title_zh": "人择正在成为科学自由的最大威胁之一",
@@ -3898,8 +3898,8 @@
    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
    "summary": "",
    "published": "2026-12-19T03:48:35+00:00",
-   "score": 204,
-   "comments": 111,
+   "score": 315,
+   "comments": 154,
    "discuss": "https://news.ycombinator.com/item?id=50961166",
    "lang": "en",
    "title_zh": "女子冬天经历“冬眠般”状态30多年",
@@ -4503,12 +4503,12 @@
    "title": "I think City Wikis could make the internet kinda fun again",
    "summary": "Comments",
    "published": "2026-12-18T23:51:53+00:00",
-   "score": 171,
+   "score": 261,
    "lang": "en",
    "title_zh": "我认为城市维基可以让互联网再次变得有趣",
    "summary_zh": "评论",
    "category": "互联网",
-   "comments": 55
+   "comments": 85
   },
   {
    "id": "92b78ba7f8d5",
@@ -4713,12 +4713,12 @@
    "title": "What code looks like when you're blind",
    "summary": "Comments",
    "published": "2026-12-18T23:15:58+00:00",
-   "score": 216,
+   "score": 338,
    "lang": "en",
    "title_zh": "当你失明时，代码是什么样子的",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 36
+   "comments": 41
   },
   {
    "id": "586e0821433e",
@@ -4936,8 +4936,8 @@
    "title": "Digital Watercolors Postcards",
    "summary": "",
    "published": "2026-12-18T22:19:41+00:00",
-   "score": 75,
-   "comments": 9,
+   "score": 109,
+   "comments": 10,
    "discuss": "https://news.ycombinator.com/item?id=50958165",
    "lang": "en",
    "title_zh": "数字水彩明信片",
@@ -4963,8 +4963,8 @@
    "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
    "summary": "",
    "published": "2026-12-18T22:15:24+00:00",
-   "score": 10,
-   "comments": 2,
+   "score": 38,
+   "comments": 19,
    "discuss": "https://news.ycombinator.com/item?id=50958100",
    "lang": "en",
    "title_zh": "一千年历史的剑上的拼写错误表明，即使是维京人也有设计师的仿制品",
@@ -6268,6 +6268,20 @@
    "category": "苹果"
   },
   {
+   "id": "2e4af7abbc10",
+   "source": "Hacker News",
+   "url": "https://philipychen.com/writing/replicate-vs-shard/",
+   "title": "Replicas halved p99 for my vector search; shards didn't",
+   "summary": "",
+   "published": "2026-12-18T18:23:16+00:00",
+   "score": 4,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50955262",
+   "lang": "en",
+   "title_zh": "复制品将 p99 减半用于我的向量搜索；碎片没有",
+   "category": "综合"
+  },
+  {
    "id": "92642746f4c0",
    "source": "Hacker News",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -7358,5 +7372,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T10:16:34+08:00"
+ "updated": "2026-12-20T16:26:31+08:00"
 }

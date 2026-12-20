@@ -340,6 +340,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "6cb8d2b56ac1",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/aureum-3",
+   "title": "Aureum",
+   "summary": "Talk to satellites. Track what’s really happening on Earth. Discussion | Link",
+   "published": "2026-12-18T15:05:40+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "奥勒姆",
+   "summary_zh": "与卫星交谈。追踪地球上真正发生的事情。讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "5136b10d4378",
    "source": "Hacker News",
    "url": "https://github.com/drcode/lisperati-1000-diy",
@@ -725,12 +738,12 @@
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
    "published": "2026-12-18T14:27:00+00:00",
-   "score": 277,
+   "score": 351,
    "lang": "en",
    "title_zh": "1Password 在虚假工作面试导致违规后放弃企业 Linux 设备",
    "summary_zh": "密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
    "category": "安全",
-   "comments": 254
+   "comments": 314
   },
   {
    "id": "58e2fc4ed63b",
@@ -1171,8 +1184,8 @@
    "title": "Notes from atop the A.I. summit",
    "summary": "",
    "published": "2026-12-18T13:52:39+00:00",
-   "score": 151,
-   "comments": 84,
+   "score": 266,
+   "comments": 153,
    "discuss": "https://news.ycombinator.com/item?id=50951469",
    "lang": "en",
    "title_zh": "来自 A.I. 顶部的注释峰会",
@@ -2436,12 +2449,12 @@
    "title": "The ADHD simulator",
    "summary": "Comments",
    "published": "2026-12-18T11:40:34+00:00",
-   "score": 160,
+   "score": 268,
    "lang": "en",
    "title_zh": "多动症模拟器",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 100
+   "comments": 153
   },
   {
    "id": "99560f2ff667",
@@ -6509,8 +6522,8 @@
    "title": "FLAME: Modified LAME MP3 encoder",
    "summary": "",
    "published": "2026-12-18T01:47:45+00:00",
-   "score": 125,
-   "comments": 48,
+   "score": 180,
+   "comments": 73,
    "discuss": "https://news.ycombinator.com/item?id=50945868",
    "lang": "en",
    "title_zh": "FLAME：改进的 LAME MP3 编码器",
@@ -11058,5 +11071,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T10:16:34+08:00"
+ "updated": "2026-12-20T16:26:31+08:00"
 }
