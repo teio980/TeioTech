@@ -346,8 +346,8 @@
    "title": "Lisperati 1000 DIY handheld computer",
    "summary": "",
    "published": "2026-12-18T15:05:23+00:00",
-   "score": 105,
-   "comments": 17,
+   "score": 113,
+   "comments": 20,
    "discuss": "https://news.ycombinator.com/item?id=50952429",
    "lang": "en",
    "title_zh": "Lisperati 1000 DIY 手持电脑",
@@ -725,12 +725,12 @@
    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
    "published": "2026-12-18T14:27:00+00:00",
-   "score": 220,
+   "score": 277,
    "lang": "en",
    "title_zh": "1Password 在虚假工作面试导致违规后放弃企业 Linux 设备",
    "summary_zh": "密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
    "category": "安全",
-   "comments": 207
+   "comments": 254
   },
   {
    "id": "58e2fc4ed63b",
@@ -791,7 +791,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 598,
+   "score": 595,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -804,7 +804,7 @@
    "title": "NVIDIA/physicsnemo（Python）",
    "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "published": "2026-12-18T14:22:56+00:00",
-   "score": 305,
+   "score": 304,
    "lang": "en",
    "title_zh": "NVIDIA/physicsnemo（Python）",
    "summary_zh": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
@@ -1171,8 +1171,8 @@
    "title": "Notes from atop the A.I. summit",
    "summary": "",
    "published": "2026-12-18T13:52:39+00:00",
-   "score": 80,
-   "comments": 33,
+   "score": 151,
+   "comments": 84,
    "discuss": "https://news.ycombinator.com/item?id=50951469",
    "lang": "en",
    "title_zh": "来自 A.I. 顶部的注释峰会",
@@ -2436,12 +2436,12 @@
    "title": "The ADHD simulator",
    "summary": "Comments",
    "published": "2026-12-18T11:40:34+00:00",
-   "score": 73,
+   "score": 160,
    "lang": "en",
    "title_zh": "多动症模拟器",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 33
+   "comments": 100
   },
   {
    "id": "99560f2ff667",
@@ -6509,8 +6509,8 @@
    "title": "FLAME: Modified LAME MP3 encoder",
    "summary": "",
    "published": "2026-12-18T01:47:45+00:00",
-   "score": 74,
-   "comments": 24,
+   "score": 125,
+   "comments": 48,
    "discuss": "https://news.ycombinator.com/item?id=50945868",
    "lang": "en",
    "title_zh": "FLAME：改进的 LAME MP3 编码器",
@@ -11058,5 +11058,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-20T07:28:13+08:00"
+ "updated": "2026-12-20T10:16:34+08:00"
 }
