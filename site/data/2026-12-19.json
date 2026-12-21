@@ -582,8 +582,8 @@
    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
    "summary": "",
    "published": "2026-12-19T14:15:53+00:00",
-   "score": 110,
-   "comments": 13,
+   "score": 118,
+   "comments": 15,
    "discuss": "https://news.ycombinator.com/item?id=50965179",
    "lang": "en",
    "title_zh": "使用 9 个螺线管和精确定时翻转 450 像素 [视频]",
@@ -1117,7 +1117,7 @@
    "title": "google/GNM（Python）",
    "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "published": "2026-12-19T13:09:54+00:00",
-   "score": 1241,
+   "score": 1240,
    "lang": "en",
    "title_zh": "google/GNM（Python）",
    "summary_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
@@ -1143,7 +1143,7 @@
    "title": "HiveForensics-AI/knolo-core（JavaScript）",
    "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used.…",
    "published": "2026-12-19T13:09:54+00:00",
-   "score": 326,
+   "score": 327,
    "lang": "en",
    "title_zh": "HiveForensics-AI/knolo-core（JavaScript）",
    "summary_zh": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。...",
@@ -1195,7 +1195,7 @@
    "title": "immich-app/immich（TypeScript）",
    "summary": "High performance self-hosted photo and video management solution.",
    "published": "2026-12-19T13:09:54+00:00",
-   "score": 684,
+   "score": 682,
    "lang": "en",
    "title_zh": "immich-app/immich（TypeScript）",
    "summary_zh": "高性能自托管照片和视频管理解决方案。",
@@ -7441,5 +7441,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-21T06:12:14+08:00"
+ "updated": "2026-12-21T09:18:39+08:00"
 }
