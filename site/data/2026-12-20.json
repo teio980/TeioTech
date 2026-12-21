@@ -217,8 +217,8 @@
    "title": "Ask HN: What are your predictions for 2027?",
    "summary": "",
    "published": "2026-12-20T15:06:01+00:00",
-   "score": 371,
-   "comments": 881,
+   "score": 504,
+   "comments": 1086,
    "discuss": "https://news.ycombinator.com/item?id=50977627",
    "lang": "en",
    "title_zh": "问 HN：您对 2027 年有何预测？",
@@ -1208,8 +1208,8 @@
    "title": "Block Anthropic traffic from your websites",
    "summary": "",
    "published": "2026-12-20T12:37:23+00:00",
-   "score": 1384,
-   "comments": 599,
+   "score": 1524,
+   "comments": 617,
    "discuss": "https://news.ycombinator.com/item?id=50976255",
    "lang": "en",
    "title_zh": "阻止来自您网站的人为流量",
@@ -1331,6 +1331,19 @@
    "title_zh": "大部分 985 高校研究生新生人数超过本科",
    "summary_zh": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现…",
    "category": "科学航天"
+  },
+  {
+   "id": "f5ee32c63ffc",
+   "source": "机核",
+   "url": "https://www.gcores.com/radios/223783",
+   "title": "S.P.173.大奖得主被炸票炸死了.jpg——Ar Live评奖祭2026",
+   "summary": "终于到了年末评奖 这期节目炸票终于炸出事了（苦笑）于是很多提名奖项得奖作品出现了“亿点点”偏差 以至于让有些人产生了要学TGA的念头 总之这期还是依照得票数把获奖作品给选了出来，大家听得开心",
+   "published": "2026-12-20T12:16:05+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "S.P.173.大奖得主被炸票炸死了.jpg——Ar Live评奖祭2026",
+   "summary_zh": "终于到了年末评奖 这期节目炸票终于炸出事了（苦笑）于是很多提名奖项得奖作品出现了“亿点点”偏差 以至于让有些人产生了要学TGA的念头 总之这期还是依照得票数把获奖作品给选了出来，大家听得开心",
+   "category": "游戏"
   },
   {
    "id": "74395c212e96",
@@ -1887,8 +1900,8 @@
    "title": "40C3 – Schedule Calendar",
    "summary": "",
    "published": "2026-12-20T10:20:00+00:00",
-   "score": 222,
-   "comments": 40,
+   "score": 242,
+   "comments": 44,
    "discuss": "https://news.ycombinator.com/item?id=50975293",
    "lang": "en",
    "title_zh": "40C3 – 日程日历",
@@ -5977,5 +5990,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-21T09:18:39+08:00"
+ "updated": "2026-12-21T15:25:52+08:00"
 }
