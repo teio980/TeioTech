@@ -3926,6 +3926,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "cffb84e23890",
+   "source": "Hacker News",
+   "url": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
+   "title": "Computing matmul with exponent 9/4",
+   "summary": "",
+   "published": "2026-12-20T02:48:30+00:00",
+   "score": 28,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=50972899",
+   "lang": "en",
+   "title_zh": "计算指数为 9/4 的矩阵乘法",
+   "category": "综合"
+  },
+  {
    "id": "63cf05c9cb3f",
    "source": "Hacker News",
    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
@@ -6029,5 +6043,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-22T01:05:51+08:00"
+ "updated": "2026-12-22T07:33:10+08:00"
 }

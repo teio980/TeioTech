@@ -21,8 +21,8 @@
    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "summary": "",
    "published": "2026-12-21T15:50:02+00:00",
-   "score": 75,
-   "comments": 19,
+   "score": 252,
+   "comments": 82,
    "discuss": "https://news.ycombinator.com/item?id=50992330",
    "lang": "en",
    "title_zh": "Skills.sh 上的 4k 恶意代理技能提供了 Windows 信息窃取者",
@@ -961,8 +961,8 @@
    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
    "summary": "",
    "published": "2026-12-21T14:31:34+00:00",
-   "score": 116,
-   "comments": 39,
+   "score": 204,
+   "comments": 127,
    "discuss": "https://news.ycombinator.com/item?id=50991112",
    "lang": "en",
    "title_zh": "蛋白质折叠专家想与数学家交谈",
@@ -1118,8 +1118,8 @@
    "title": "Darktable 5.8.0 Released",
    "summary": "",
    "published": "2026-12-21T14:25:54+00:00",
-   "score": 117,
-   "comments": 36,
+   "score": 254,
+   "comments": 63,
    "discuss": "https://news.ycombinator.com/item?id=50991037",
    "lang": "en",
    "title_zh": "暗表 5.8.0 发布",
@@ -1432,8 +1432,8 @@
    "title": "OpenAI Voyager",
    "summary": "",
    "published": "2026-12-21T13:58:01+00:00",
-   "score": 345,
-   "comments": 261,
+   "score": 499,
+   "comments": 368,
    "discuss": "https://news.ycombinator.com/item?id=50990681",
    "lang": "en",
    "title_zh": "OpenAI Voyager",
@@ -1446,8 +1446,8 @@
    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
    "summary": "",
    "published": "2026-12-21T13:56:21+00:00",
-   "score": 188,
-   "comments": 53,
+   "score": 315,
+   "comments": 145,
    "discuss": "https://news.ycombinator.com/item?id=50990663",
    "lang": "en",
    "title_zh": "GPT‑Ada 帮助物理学家在数十年历史的问题上取得进展",
@@ -1837,11 +1837,12 @@
    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation",
    "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
    "published": "2026-12-21T12:57:20+00:00",
-   "score": null,
+   "score": 62,
    "lang": "en",
    "title_zh": "据称，Meta 通过 Anna's Archive 传播了 82 TB 的盗版图书，这是已知最大规模的盗版行动",
    "summary_zh": "Facebook 背后的公司 Meta 正在关注更多人工智能引发的问题，因为它现在被指控“播种”盗版存储库 Anna's Archive。",
-   "category": "互联网"
+   "category": "互联网",
+   "comments": 24
   },
   {
    "id": "bd1888c24de1",
@@ -1850,8 +1851,8 @@
    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
    "summary": "",
    "published": "2026-12-21T12:54:46+00:00",
-   "score": 195,
-   "comments": 67,
+   "score": 300,
+   "comments": 117,
    "discuss": "https://news.ycombinator.com/item?id=50989948",
    "lang": "en",
    "title_zh": "研究发现大脑几乎立即适应机器人的“第三拇指”",
@@ -1994,8 +1995,8 @@
    "title": "I am not afraid for the future of mathematics",
    "summary": "",
    "published": "2026-12-21T12:25:03+00:00",
-   "score": 94,
-   "comments": 72,
+   "score": 205,
+   "comments": 135,
    "discuss": "https://news.ycombinator.com/item?id=50989626",
    "lang": "en",
    "title_zh": "我不担心数学的未来",
@@ -2875,6 +2876,19 @@
    "category": "手机"
   },
   {
+   "id": "6d2fc551ca5e",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518369.html",
+   "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+   "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+   "published": "2026-12-21T10:55:33+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+   "summary_zh": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+   "category": "AI"
+  },
+  {
    "id": "ac3ea0db93a8",
    "source": "雷锋网",
    "url": "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html",
@@ -2964,6 +2978,19 @@
    "title_zh": "Lava Shark 3 首次亮相，规格与其前身相同",
    "summary_zh": "Lava 在印度推出了 Shark 3 5G 廉价智能手机。尽管继承了 Shark 2 5G，但这款新手机几乎没有带来任何升级，保留了其前身的大部分规格。鲨鱼…",
    "category": "手机"
+  },
+  {
+   "id": "873bc648b0ec",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518337.html",
+   "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+   "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+   "published": "2026-12-21T10:35:36+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+   "summary_zh": "一场实操、六场分享，全景透视大模型高性能推理",
+   "category": "开发者"
   },
   {
    "id": "c5ff6c80b0fe",
@@ -3388,8 +3415,8 @@
    "title": "Working on Servo and improving the web platform for everyone",
    "summary": "",
    "published": "2026-12-21T09:47:28+00:00",
-   "score": 312,
-   "comments": 105,
+   "score": 413,
+   "comments": 129,
    "discuss": "https://news.ycombinator.com/item?id=50988234",
    "lang": "en",
    "title_zh": "致力于 Servo 并为每个人改进网络平台",
@@ -3644,6 +3671,19 @@
    "category": "综合"
   },
   {
+   "id": "56789aa35770",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518311.html",
+   "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+   "summary": "行业首个RUA实时动态操作评测基准",
+   "published": "2026-12-21T08:34:59+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+   "summary_zh": "行业首个RUA实时动态操作评测基准",
+   "category": "AI"
+  },
+  {
    "id": "8b4d51405291",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
@@ -3667,6 +3707,19 @@
    "lang": "zh",
    "title_zh": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
    "summary_zh": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十…",
+   "category": "AI"
+  },
+  {
+   "id": "4ea0a63fbc76",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518294.html",
+   "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+   "summary": "五款Agent中仅一款通过率超50%",
+   "published": "2026-12-21T08:12:50+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+   "summary_zh": "五款Agent中仅一款通过率超50%",
    "category": "AI"
   },
   {
@@ -4257,6 +4310,19 @@
    "title_zh": "小米 REDMI Note 18 Pro 系列手机官宣首搭跌倒风险预警，支持步态实时检测",
    "summary_zh": "IT之家 12 月 21 日消息，小米 REDMI 红米手机官方微博今日宣布， REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统 ，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。 IT之家注意到， 该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险 。REDMI 红米手机官方微博介绍称，三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支持精准检…",
    "category": "手机"
+  },
+  {
+   "id": "bd2eec677e2c",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518289.html",
+   "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+   "summary": "把“人机共生社会”装进一个手机App",
+   "published": "2026-12-21T06:39:21+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+   "summary_zh": "把“人机共生社会”装进一个手机App",
+   "category": "AI"
   },
   {
    "id": "1d409152bb30",
@@ -5092,6 +5158,18 @@
    "category": "游戏"
   },
   {
+   "id": "fb685dd0a0f6",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518286.html",
+   "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+   "summary": "",
+   "published": "2026-12-21T04:16:35+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+   "category": "AI"
+  },
+  {
    "id": "c7fd2afd88a5",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/044/985.htm",
@@ -5497,6 +5575,19 @@
    "category": "AI"
   },
   {
+   "id": "7e11c938c12e",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/readwise",
+   "title": "Readwise Books",
+   "summary": "Buy, read, and track all your books in one beautiful place Discussion | Link",
+   "published": "2026-12-21T02:53:07+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Readwise 书籍",
+   "summary_zh": "",
+   "category": "新产品"
+  },
+  {
    "id": "96a4523e8ac5",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8247592.html",
@@ -5775,6 +5866,19 @@
    "category": "综合"
   },
   {
+   "id": "6c4863a4eb9b",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518279.html",
+   "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+   "summary": "蔚来再立3年内Flag",
+   "published": "2026-12-21T01:00:19+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "李斌回应单电机「违背祖训」：打脸就打吧！",
+   "summary_zh": "蔚来再立3年内Flag",
+   "category": "AI"
+  },
+  {
    "id": "b5bc40303c4e",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -5865,6 +5969,20 @@
    "title_zh": "《光环》系列累计销量突破 9000 万份，总收入超过 75 亿美元",
    "summary_zh": "IT之家 12 月 21 日消息，XBOX 于当地时间 12 月 18 日公布了《光环》（Halo）系列的最新里程碑数据。自诞生以来，该系列游戏累计销量已突破 9000 万份，玩家总数达到 1.48 亿，整个 IP 的累计收入超过 75 亿美元 （IT之家注：现汇率约合 503.13 亿元人民币） 。 《光环》系列始于 2001 年发售的《光环：战斗进化》。此后，随着《光环》宇宙不断扩展，XBOX…",
    "category": "游戏"
+  },
+  {
+   "id": "5e7e481d8667",
+   "source": "Hacker News",
+   "url": "https://abixb.github.io/hindsight/",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "summary": "",
+   "published": "2026-12-21T00:43:56+00:00",
+   "score": 20,
+   "comments": 14,
+   "discuss": "https://news.ycombinator.com/item?id=50983680",
+   "lang": "en",
+   "title_zh": "Show HN：我开发了一款用于解码HN评论历史的HTML工具",
+   "category": "综合"
   },
   {
    "id": "da06fab2c538",
@@ -8382,5 +8500,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-22T01:05:51+08:00"
+ "updated": "2026-12-22T07:33:10+08:00"
 }
