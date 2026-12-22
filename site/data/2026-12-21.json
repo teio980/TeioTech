@@ -1897,6 +1897,19 @@
    "category": "游戏"
   },
   {
+   "id": "1f3dd6e227ce",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/elevenlabs",
+   "title": "Eleven Lipsync",
+   "summary": "Match each speaker’s lip movements to dubbed audio Discussion | Link",
+   "published": "2026-12-21T12:58:41+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "十一对口型同步",
+   "summary_zh": "将每个说话者的嘴唇动作与配音音频相匹配 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "dbd822dd1e89",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
@@ -7098,7 +7111,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "周日调查：您希望在这个节日季拆开什么礼物？",
-   "summary_zh": "",
+   "summary_zh": "最新的 Electrek 调查最初发布是为了配合 11 月的黑色星期五和网络星期一购物狂潮，该调查询问读者他们希望打开什么样的节日礼物。百…",
    "category": "汽车出行"
   },
   {
@@ -8675,5 +8688,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-23T02:18:09+08:00"
+ "updated": "2026-12-23T07:22:25+08:00"
 }
