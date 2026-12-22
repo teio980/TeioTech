@@ -2,6 +2,1350 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "3a4d4e657967",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/ETbwaU4keG9MJB80vuRt?utm_source=rss&utm_medium=article",
+   "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+   "summary": "",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "微软在Azure Local上正式发布Foundry Local和GitHub Enterprise Local",
+   "category": "开发者"
+  },
+  {
+   "id": "3985bf4b99a0",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
+   "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+   "summary": "",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+   "category": "AI"
+  },
+  {
+   "id": "70a0b0eaf207",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+   "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+   "summary": "",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+   "category": "AI"
+  },
+  {
+   "id": "cbb3f3589f52",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/H21wO3GraCPdQU783uOc?utm_source=rss&utm_medium=article",
+   "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+   "summary": "",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+   "category": "开发者"
+  },
+  {
+   "id": "df6f47ea0bdd",
+   "source": "InfoQ中文",
+   "url": "https://www.infoq.cn/article/4Toyc7gcjI58igsbJ2j9?utm_source=rss&utm_medium=article",
+   "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+   "summary": "",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+   "category": "开发者"
+  },
+  {
+   "id": "909786c7698d",
+   "source": "GitHub Trending",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "title": "sickn33/agentic-awesome-skills（Python）",
+   "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "published": "2026-12-22T04:10:12+00:00",
+   "score": 753,
+   "lang": "en",
+   "title_zh": "sickn33/agentic-awesome-skills（Python）",
+   "summary_zh": "超过 3,899 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+   "category": "AI"
+  },
+  {
+   "id": "538967b96e7b",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
+   "title": "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
+   "summary": "Samsung's latest flagship processor has a new plan to tackle the heat.",
+   "published": "2026-12-22T04:03:52+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "三星发布 Exynos 2700：这是预计 Galaxy S27 中的芯片带来的功能",
+   "summary_zh": "三星最新的旗舰处理器有一个新的解决热量的计划。",
+   "category": "手机"
+  },
+  {
+   "id": "d0e95cb24c17",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Anker-s-new-phone-sized-100W-laptop-charging-station-now-available-in-the-UK.1485447.0.html",
+   "title": "Anker's new phone-sized 100W laptop charging station now available in the UK",
+   "summary": "The Anker Nano Charging Station, 6-in-1 150W, 100W Laptop Charger, has been released in the UK. This accessory, also known as the Anker Travel Charging Station, has a particularly compact design.",
+   "published": "2026-12-22T04:00:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Anker 新款手机大小 100W 笔记本电脑充电站现已在英国上市",
+   "summary_zh": "Anker Nano 充电站，6 合 1 150W、100W 笔记本电脑充电器，已在英国发布。该配件也称为 Anker 旅行充电站，设计特别紧凑。",
+   "category": "汽车出行"
+  },
+  {
+   "id": "02568edd5c6a",
+   "source": "Lobsters",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "summary": "Comments",
+   "published": "2026-12-22T03:54:11+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "试行人工智能自我提升速度限制",
+   "summary_zh": "评论",
+   "category": "AI"
+  },
+  {
+   "id": "6f4f1858d35e",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/542.htm",
+   "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+   "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos 2700 采用三星晶圆代工部门的 2nm…",
+   "published": "2026-12-22T03:41:54+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+   "summary_zh": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos 2700 采用三星晶圆代工部门的 2nm…",
+   "category": "手机"
+  },
+  {
+   "id": "fd53a814b1e8",
+   "source": "Hacker News",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "summary": "",
+   "published": "2026-12-22T03:39:25+00:00",
+   "score": 5,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51001491",
+   "lang": "en",
+   "title_zh": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换",
+   "category": "AI"
+  },
+  {
+   "id": "de8c5cfce488",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/541.htm",
+   "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+   "summary": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核 ，其行为合规性通…",
+   "published": "2026-12-22T03:37:24+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+   "summary_zh": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核 ，其行为合规性通…",
+   "category": "手机"
+  },
+  {
+   "id": "3f4636fd6d0d",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/539.htm",
+   "title": "《GTA 6》发售一个月，仅约 11% 的玩家通关主线剧情",
+   "summary": "IT之家 12 月 22 日消息，《GTA 6》发售至今已有一个多月，但绝大多数玩家似乎并不急于推进剧情， 目前仍有近 90% 的玩家尚未完成主线故事。 从游戏成就和奖杯的解锁数据来看，无论是在 PlayStation 还是 Xbox 平台，都只有约 11% 的玩家解锁了完成主线剧情后才能获得的成就或奖杯。这意味着，大量玩家可能仍在罪恶都市四处闲逛，寻找属于自己的乐趣。 IT之家注意到，根据 PS…",
+   "published": "2026-12-22T03:36:50+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "《GTA 6》发售一个月，仅约 11% 的玩家通关主线剧情",
+   "summary_zh": "IT之家 12 月 22 日消息，《GTA 6》发售至今已有一个多月，但绝大多数玩家似乎并不急于推进剧情， 目前仍有近 90% 的玩家尚未完成主线故事。 从游戏成就和奖杯的解锁数据来看，无论是在 PlayStation 还是 Xbox 平台，都只有约 11% 的玩家解锁了完成主线剧情后才能获得的成就或奖杯。这意味着，大量玩家可能仍在罪恶都市四处闲逛，寻找属于自己的乐趣。 IT之家注意到，根据 PS…",
+   "category": "游戏"
+  },
+  {
+   "id": "c46e7ae175b9",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/538.htm",
+   "title": "黄仁勋致英伟达全员年终信：我们共同成就了一番非凡的事业（附全文）",
+   "summary": "IT之家 12 月 22 日消息，当地时间 21 日上午，英伟达 CEO 黄仁勋向全体员工发出一封年终邮件。据《商业内幕》报道，黄仁勋在信中对自己的过失以及给员工带来的痛苦深表懊悔，并承诺做一名更好的领导者。 身为全球最重要的企业之一，英伟达在一片忙乱中迎来了 2026 年岁末。黄仁勋肯定了员工的工作，也谈到了自己的过失。“能回到公司，我深感荣幸，也绝不会觉得这是理所当然的。我会尽一切努力重新赢得…",
+   "published": "2026-12-22T03:35:31+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "黄仁勋致英伟达全员年终信：我们共同成就了一番非凡的事业（附全文）",
+   "summary_zh": "IT之家 12 月 22 日消息，当地时间 21 日上午，英伟达 CEO 黄仁勋向全体员工发出一封年终邮件。据《商业内幕》报道，黄仁勋在信中对自己的过失以及给员工带来的痛苦深表懊悔，并承诺做一名更好的领导者。 身为全球最重要的企业之一，英伟达在一片忙乱中迎来了 2026 年岁末。黄仁勋肯定了员工的工作，也谈到了自己的过失。“能回到公司，我深感荣幸，也绝不会觉得这是理所当然的。我会尽一切努力重新赢得…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "dabee13d6878",
+   "source": "Hacker News",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "title": "Sitting Congress members have ties to Anthropic",
+   "summary": "",
+   "published": "2026-12-22T03:33:41+00:00",
+   "score": 15,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=51001448",
+   "lang": "en",
+   "title_zh": "现任国会议员与人类有联系",
+   "category": "AI"
+  },
+  {
+   "id": "02045d6b90ce",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248926.html",
+   "title": "AI短剧横扫海外，为什么还是不赚钱？",
+   "summary": "分钟1000元的短剧，护城河还在模型之外",
+   "published": "2026-12-22T03:33:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI短剧横扫海外，为什么还是不赚钱？",
+   "summary_zh": "分钟1000元的短剧，护城河还在模型之外",
+   "category": "AI"
+  },
+  {
+   "id": "6fe53fd911a5",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+   "summary": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T03:32:24+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+   "summary_zh": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "综合"
+  },
+  {
+   "id": "4847fa031c82",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248671.html",
+   "title": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
+   "summary": "新增产能如何消化待解",
+   "published": "2026-12-22T03:28:03+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
+   "summary_zh": "新增产能如何消化待解",
+   "category": "互联网"
+  },
+  {
+   "id": "ecb90dca5fea",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "summary": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T03:20:05+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "summary_zh": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
+  },
+  {
+   "id": "d518e19b088a",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/537.htm",
+   "title": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
+   "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，国家能源局发布 2026 年 11 月全国电动汽车充电设施数据。 IT之家从国家充电设施监测服务平台数据获悉，截至 2026 年 11 月底，我国电动汽车充电基础设施（枪）总数达到 2606.6 万个， 同比增长 34.9% 。 其中， 公共充电设施（枪）534.1 万个 ，同比增长 15.5%，额定总功率达到 2.81 亿千瓦，单枪平均功率…",
+   "published": "2026-12-22T03:20:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
+   "summary_zh": "IT之家 12 月 22 日消息，今天（22 日）上午，国家能源局发布 2026 年 11 月全国电动汽车充电设施数据。 IT之家从国家充电设施监测服务平台数据获悉，截至 2026 年 11 月底，我国电动汽车充电基础设施（枪）总数达到 2606.6 万个， 同比增长 34.9% 。 其中， 公共充电设施（枪）534.1 万个 ，同比增长 15.5%，额定总功率达到 2.81 亿千瓦，单枪平均功率…",
+   "category": "汽车出行"
+  },
+  {
+   "id": "864b1fa8edda",
+   "source": "机核",
+   "url": "https://www.gcores.com/articles/223828",
+   "title": "《天使之恋 Online 国际版》半周年改版「时光梦境」登场",
+   "summary": "宇峻奥汀旗下 MMORPG《天使之恋 Online 国际版》今（22）日迎来半周年，全新版本「时光梦境」火热登场，同时与台湾 IP《虎爷实习中》的联动合作也正式展开。守护神虎爷降临伊甸园大陆，邀请玩家协助完成「招财试炼」任务，兑换多款补给道具与联动表情符号。此外，随着全新版本开启，全新通行证与登入活动同步推出，圣诞系列活动也陆续登场，陪伴玩家欢度半周年与圣诞佳节。 时光梦境篇章正式登场 扑克城堡新…",
+   "published": "2026-12-22T03:18:13+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "《天使之恋 Online 国际版》半周年改版「时光梦境」登场",
+   "summary_zh": "宇峻奥汀旗下 MMORPG《天使之恋 Online 国际版》今（22）日迎来半周年，全新版本「时光梦境」火热登场，同时与台湾 IP《虎爷实习中》的联动合作也正式展开。守护神虎爷降临伊甸园大陆，邀请玩家协助完成「招财试炼」任务，兑换多款补给道具与联动表情符号。此外，随着全新版本开启，全新通行证与登入活动同步推出，圣诞系列活动也陆续登场，陪伴玩家欢度半周年与圣诞佳节。 时光梦境篇章正式登场 扑克城堡新…",
+   "category": "游戏"
+  },
+  {
+   "id": "49234221c5f6",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/536.htm",
+   "title": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞",
+   "summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，微软承认由于某个漏洞， 部分未通过 Windows 更新兼容性测试的驱动程序，已经流入消费者的 Windows 11 电脑，而且这些驱动还带有微软的数字签名。 IT之家援引博文介绍，该漏洞出现在“认证签名”（attestation signing）上，这种签名不等于通过 Windows 认…",
+   "published": "2026-12-22T03:17:35+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞",
+   "summary_zh": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，微软承认由于某个漏洞， 部分未通过 Windows 更新兼容性测试的驱动程序，已经流入消费者的 Windows 11 电脑，而且这些驱动还带有微软的数字签名。 IT之家援引博文介绍，该漏洞出现在“认证签名”（attestation signing）上，这种签名不等于通过 Windows 认…",
+   "category": "安全"
+  },
+  {
+   "id": "3c3940c8445f",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/535.htm",
+   "title": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN",
+   "summary": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 官方今日稍早前再度发布 CES 2027 新品预热。 IT之家注意到，本次预热聚焦显示器新品 ROG Swift OLED PG32UCDN。该产品 （峰值） 亮度可达 1800nits ，是 （并列）最亮 OLED 电竞显示器 ，配备科技感三角底座。 PG32UCDN 的规格此前已有泄露：该型号 基于三星显示 31.5\"…",
+   "published": "2026-12-22T03:16:53+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN",
+   "summary_zh": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 官方今日稍早前再度发布 CES 2027 新品预热。 IT之家注意到，本次预热聚焦显示器新品 ROG Swift OLED PG32UCDN。该产品 （峰值） 亮度可达 1800nits ，是 （并列）最亮 OLED 电竞显示器 ，配备科技感三角底座。 PG32UCDN 的规格此前已有泄露：该型号 基于三星显示 31.5\"…",
+   "category": "游戏"
+  },
+  {
+   "id": "e7bc58697bc5",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/534.htm",
+   "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+   "summary": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘， 在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型 ，实测每秒可生成 6 个 Token（词元）。 经 2…",
+   "published": "2026-12-22T03:15:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+   "summary_zh": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘， 在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型 ，实测每秒可生成 6 个 Token（词元）。 经 2…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "a4f2e0be5d18",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+   "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+   "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+   "published": "2026-12-22T03:11:41+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "FTC 指控 Roblox 做出误导性安全声明以吸引儿童及其父母",
+   "summary_zh": "美国联邦贸易委员会 (FTC) 对 Roblox 提起诉讼，称其安全措施是“空头支票”。",
+   "category": "安全"
+  },
+  {
+   "id": "27911ea2bd82",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/532.htm",
+   "title": "澳总理阿尔巴尼斯：面对网络攻击，政府将全力确保供应链正常运转",
+   "summary": "IT之家 12 月 22 日消息，据路透社报道，当地时间 22 日，澳大利亚总理安东尼 · 阿尔巴尼斯表示，面对近期接连发生的网络攻击，政府正全力保护消费者和企业，确保圣诞节期间至新年伊始供应链正常运转。 过去两周，澳大利亚企业接连遭遇网络攻击，涉及零售、银行、医疗保健和服务等行业，内政部等多个联邦和州政府部门也受到波及。 据IT之家了解，澳大利亚最大连锁超市伍尔沃思受冲击尤为严重，供应链因网络攻…",
+   "published": "2026-12-22T03:08:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "澳总理阿尔巴尼斯：面对网络攻击，政府将全力确保供应链正常运转",
+   "summary_zh": "IT之家 12 月 22 日消息，据路透社报道，当地时间 22 日，澳大利亚总理安东尼 · 阿尔巴尼斯表示，面对近期接连发生的网络攻击，政府正全力保护消费者和企业，确保圣诞节期间至新年伊始供应链正常运转。 过去两周，澳大利亚企业接连遭遇网络攻击，涉及零售、银行、医疗保健和服务等行业，内政部等多个联邦和州政府部门也受到波及。 据IT之家了解，澳大利亚最大连锁超市伍尔沃思受冲击尤为严重，供应链因网络攻…",
+   "category": "安全"
+  },
+  {
+   "id": "d6947a741939",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/531.htm",
+   "title": "绕火星飞行 25 年、拍摄超 150 万张照片，NASA 公布“火星奥德赛号”最后传回的影像",
+   "summary": "IT之家 12 月 22 日消息，据 The Verge 报道，美国国家航空航天局（NASA）当地时间 12 月 21 日公布了“火星奥德赛号”（Mars Odyssey）轨道探测器最后传回的一批火星影像。 在长达 25 年的服役生涯中，“奥德赛号”累计绕火星飞行超过 11 万圈，拍摄了超过 150 万张火星地表及大气层的照片，最终于今年 12 月 7 日结束任务。 IT之家注意到，此次公布的黑白…",
+   "published": "2026-12-22T03:07:15+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "绕火星飞行 25 年、拍摄超 150 万张照片，NASA 公布“火星奥德赛号”最后传回的影像",
+   "summary_zh": "IT之家 12 月 22 日消息，据 The Verge 报道，美国国家航空航天局（NASA）当地时间 12 月 21 日公布了“火星奥德赛号”（Mars Odyssey）轨道探测器最后传回的一批火星影像。 在长达 25 年的服役生涯中，“奥德赛号”累计绕火星飞行超过 11 万圈，拍摄了超过 150 万张火星地表及大气层的照片，最终于今年 12 月 7 日结束任务。 IT之家注意到，此次公布的黑白…",
+   "category": "科学航天"
+  },
+  {
+   "id": "ccbcd6a43a8a",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/530.htm",
+   "title": "曝小红书即将推出众筹功能，首期面向科技硬件、独立游戏等",
+   "summary": "IT之家 12 月 22 日消息，据新浪科技今日报道， 小红书即将上线众筹功能，预计于 2027 年 1 月正式推出 。 IT之家注意到，小红书众筹官方账号“众筹薯”已上线，小红书将马上启动首期社区众筹活动“给明天提案”，面向 科技硬件、文创衍生、独立游戏、家居设计 四个方向公开征集项目。报名将持续至 2027 年 1 月 5 日，首期入选结果也将于 1 月公布。 报道称， 小红书计划将众筹功能与…",
+   "published": "2026-12-22T03:05:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "曝小红书即将推出众筹功能，首期面向科技硬件、独立游戏等",
+   "summary_zh": "IT之家 12 月 22 日消息，据新浪科技今日报道， 小红书即将上线众筹功能，预计于 2027 年 1 月正式推出 。 IT之家注意到，小红书众筹官方账号“众筹薯”已上线，小红书将马上启动首期社区众筹活动“给明天提案”，面向 科技硬件、文创衍生、独立游戏、家居设计 四个方向公开征集项目。报名将持续至 2027 年 1 月 5 日，首期入选结果也将于 1 月公布。 报道称， 小红书计划将众筹功能与…",
+   "category": "游戏"
+  },
+  {
+   "id": "13109c7fa07c",
+   "source": "少数派",
+   "url": "https://sspai.com/post/121051",
+   "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+   "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+   "published": "2026-12-22T03:04:09+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "回顾 2026 这一年，我的远程工作、开源与商业化",
+   "summary_zh": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+   "category": "开发者"
+  },
+  {
+   "id": "0c0d9a500753",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/529.htm",
+   "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+   "summary": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。 报道指出作为 AI 算力的核心供应商，英伟达的芯片支撑着各大模型公司的训练与推理。过去一年里，英伟达不再只扮演卖铲子的角色， 更是通过投资、供货与…",
+   "published": "2026-12-22T03:03:09+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+   "summary_zh": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。 报道指出作为 AI 算力的核心供应商，英伟达的芯片支撑着各大模型公司的训练与推理。过去一年里，英伟达不再只扮演卖铲子的角色， 更是通过投资、供货与…",
+   "category": "AI"
+  },
+  {
+   "id": "7ad0fafb4cb5",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
+   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+   "summary": "The Oppo Find N7 has been tipped to arrive in Q1 2027, much like the Find N6, which was announced in March this year. Today, Digital Chat Station is narrowing that window down. According to the tipste…",
+   "published": "2026-12-22T03:02:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Oppo 的 Find N7 新发布计划、袖珍相机和宽直板泄露",
+   "summary_zh": "Oppo Find N7 预计将于 2027 年第一季度上市，就像今年 3 月发布的 Find N6 一样。如今，数字聊天站正在缩小这个窗口。根据提示...",
+   "category": "手机"
+  },
+  {
+   "id": "b4d4c1f3bcec",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/528.htm",
+   "title": "LG Display 世界最大 97\" OLED 电视面板迎更新：2027 款亮度提升 140%",
+   "summary": "IT之家 12 月 22 日消息，LG Display 韩国当地时间今日宣布， 该企业将在明年初的 CES 上推出 2027 款 97\" OLED 电视面板 ，为这一独家的世界最大同类面板进行代际更新。 2027 款 LG Display 97\" OLED 电视面板的 亮度较以往产品提升 140% ， 色彩还原度也更高 ，带来更沉浸式的视觉体验。此外，OLED 面板较 LCD 更轻薄的特点也使其更…",
+   "published": "2026-12-22T02:59:17+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "LG Display 世界最大 97\" OLED 电视面板迎更新：2027 款亮度提升 140%",
+   "summary_zh": "IT之家 12 月 22 日消息，LG Display 韩国当地时间今日宣布， 该企业将在明年初的 CES 上推出 2027 款 97\" OLED 电视面板 ，为这一独家的世界最大同类面板进行代际更新。 2027 款 LG Display 97\" OLED 电视面板的 亮度较以往产品提升 140% ， 色彩还原度也更高 ，带来更沉浸式的视觉体验。此外，OLED 面板较 LCD 更轻薄的特点也使其更…",
+   "category": "综合"
+  },
+  {
+   "id": "7da916b9f708",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/524.htm",
+   "title": "Bungie 暗示《命运 2》之后还有新作，明年将投入资源重振《命运》系列",
+   "summary": "IT之家 12 月 22 日消息，据 TweakTown 报道，Bungie 计划于 2027 年重振《命运 2》，首先将此前被封存的游戏内容重新上线，随后着手规划整个系列的未来。 IT之家注意到，Bungie 产品负责人约书亚 · 迪恩（Joshua Deane）当地时间 12 月 21 日在年终声明中简要介绍了公司的最新计划，同时似乎也暗示了某种形式的《命运 2》后续作品，不过目前还不能将其称…",
+   "published": "2026-12-22T02:56:02+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Bungie 暗示《命运 2》之后还有新作，明年将投入资源重振《命运》系列",
+   "summary_zh": "IT之家 12 月 22 日消息，据 TweakTown 报道，Bungie 计划于 2027 年重振《命运 2》，首先将此前被封存的游戏内容重新上线，随后着手规划整个系列的未来。 IT之家注意到，Bungie 产品负责人约书亚 · 迪恩（Joshua Deane）当地时间 12 月 21 日在年终声明中简要介绍了公司的最新计划，同时似乎也暗示了某种形式的《命运 2》后续作品，不过目前还不能将其称…",
+   "category": "游戏"
+  },
+  {
+   "id": "8a1e6cd8254d",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/514.htm",
+   "title": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+   "summary": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据…",
+   "published": "2026-12-22T02:51:50+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "丰田新专利申请公开：利用车内音乐节拍引导驾驶员变道",
+   "summary_zh": "IT之家 12 月 22 日消息，当地时间 21 日，据外媒 Carscoops 报道，丰田一项名为《利用音频协调变道》的专利申请于 2026 年 12 月 3 日在美国公开，提出 利用车内音乐的节拍引导驾驶员变道 。 这项专利申请提交于 2025 年 5 月，部分发明人来自斯坦福大学。研究人员将驾驶员与汽车的关系 比作双人舞中的舞伴 ，认为借助音乐节奏可以让双方的动作更加协调。 IT之家获悉，据…",
+   "category": "汽车出行"
+  },
+  {
+   "id": "d7a6767498a2",
+   "source": "Lobsters",
+   "url": "https://aartaka.me/curl.html",
+   "title": "C Appreciation: curl",
+   "summary": "Comments",
+   "published": "2026-12-22T02:51:18+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "C欣赏：卷曲",
+   "summary_zh": "评论",
+   "category": "开发者"
+  },
+  {
+   "id": "4d26007d3755",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/492.htm",
+   "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+   "summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen…",
+   "published": "2026-12-22T02:41:07+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+   "summary_zh": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe Gen…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "de8a655a543e",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/491.htm",
+   "title": "澳大利亚最大连锁超市伍尔沃斯遭黑客攻击，瑞银预计其本季度营收损失将达 11 亿澳元",
+   "summary": "IT之家 12 月 22 日消息，据彭博社报道，瑞银集团（UBS）预计，澳大利亚最大连锁超市伍尔沃斯集团（Woolworths）在遭受严重网络攻击后，部分消费者将转投竞争对手科尔斯集团（Coles）。 瑞银预计伍尔沃斯本季度将损失 11 亿澳元（IT之家注：现汇率约合 47.83 亿元人民币）的销售收入，较此前的估计增加约 69%。 当地时间 12 月 8 日，伍尔沃斯遭遇第二次网络攻击。瑞银当时…",
+   "published": "2026-12-22T02:38:41+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "澳大利亚最大连锁超市伍尔沃斯遭黑客攻击，瑞银预计其本季度营收损失将达 11 亿澳元",
+   "summary_zh": "IT之家 12 月 22 日消息，据彭博社报道，瑞银集团（UBS）预计，澳大利亚最大连锁超市伍尔沃斯集团（Woolworths）在遭受严重网络攻击后，部分消费者将转投竞争对手科尔斯集团（Coles）。 瑞银预计伍尔沃斯本季度将损失 11 亿澳元（IT之家注：现汇率约合 47.83 亿元人民币）的销售收入，较此前的估计增加约 69%。 当地时间 12 月 8 日，伍尔沃斯遭遇第二次网络攻击。瑞银当时…",
+   "category": "安全"
+  },
+  {
+   "id": "dfad2d364b2d",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/490.htm",
+   "title": "微软下月推动 Win11 版 Copilot / Edge 数据互通，用户可自愿同步密码等",
+   "summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软推迟 Edge 和 Copilot 应用数据同步功能，原定本月（2026 年 12 月）推出， 现推迟到 2027 年 1 月推广，2 月底完成部署。 报告指出该同步默认关闭，采用双向方案， 用户自愿勾选相关选项后 ，会同步已登录账号的密码、个人信息、设置和浏览历史记录等，但会剔…",
+   "published": "2026-12-22T02:38:12+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "微软下月推动 Win11 版 Copilot / Edge 数据互通，用户可自愿同步密码等",
+   "summary_zh": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软推迟 Edge 和 Copilot 应用数据同步功能，原定本月（2026 年 12 月）推出， 现推迟到 2027 年 1 月推广，2 月底完成部署。 报告指出该同步默认关闭，采用双向方案， 用户自愿勾选相关选项后 ，会同步已登录账号的密码、个人信息、设置和浏览历史记录等，但会剔…",
+   "category": "AI"
+  },
+  {
+   "id": "d0de783404b9",
+   "source": "Lobsters",
+   "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21",
+   "title": "More Permissive Assignment Expression Grammar",
+   "summary": "Comments",
+   "published": "2026-12-22T02:30:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "更宽松的赋值表达式语法",
+   "summary_zh": "评论",
+   "category": "开发者"
+  },
+  {
+   "id": "bebce73d396d",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/486.htm",
+   "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+   "summary": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。 Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过…",
+   "published": "2026-12-22T02:28:54+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+   "summary_zh": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。 Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过…",
+   "category": "AI"
+  },
+  {
+   "id": "63450d4b4f5d",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/485.htm",
+   "title": "索尼获 800 亿日元关税退款，玩家要求退还 PS5 涨价差额遭法院驳回",
+   "summary": "IT之家 12 月 22 日消息，据 PC Gamer 报道，针对索尼拒绝将约 800 亿日元 （IT之家注：现汇率约合 33.21 亿元人民币） 的关税退款返还给消费者而提起的诉讼，已被美国联邦法院驳回。 负责审理此案的法官查尔斯 · 布雷耶（Charles R. Breyer）在裁定中直言： “原告向索尼付钱购买了 PlayStation，也确实拿到了 PlayStation。” 索尼此前要求…",
+   "published": "2026-12-22T02:28:49+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "索尼获 800 亿日元关税退款，玩家要求退还 PS5 涨价差额遭法院驳回",
+   "summary_zh": "IT之家 12 月 22 日消息，据 PC Gamer 报道，针对索尼拒绝将约 800 亿日元 （IT之家注：现汇率约合 33.21 亿元人民币） 的关税退款返还给消费者而提起的诉讼，已被美国联邦法院驳回。 负责审理此案的法官查尔斯 · 布雷耶（Charles R. Breyer）在裁定中直言： “原告向索尼付钱购买了 PlayStation，也确实拿到了 PlayStation。” 索尼此前要求…",
+   "category": "游戏"
+  },
+  {
+   "id": "beabcd4d735e",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "summary": "",
+   "published": "2026-12-22T02:25:42+00:00",
+   "score": 36,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51000903",
+   "lang": "en",
+   "title_zh": "Anthropic 和 Opus 5.6 保障措施阻止研究您自己的家谱",
+   "category": "AI"
+  },
+  {
+   "id": "0128b8294cca",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/483.htm",
+   "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
+   "summary": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备 集成 16MP 方形摄像头 ，支持 4K 拍摄和录制 (30fps)，具备电子防抖。 可以看到，Moto AI Pin 可选黑 /银配色。其 正面包含一个摄像头窗口和一个白色亮点 ； 侧面则有按键、多个开孔与开槽 ；顶部配备用于系挂的环状结构。 他人隐私永远是摄…",
+   "published": "2026-12-22T02:22:42+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
+   "summary_zh": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备 集成 16MP 方形摄像头 ，支持 4K 拍摄和录制 (30fps)，具备电子防抖。 可以看到，Moto AI Pin 可选黑 /银配色。其 正面包含一个摄像头窗口和一个白色亮点 ； 侧面则有按键、多个开孔与开槽 ；顶部配备用于系挂的环状结构。 他人隐私永远是摄…",
+   "category": "AI"
+  },
+  {
+   "id": "b8d0037b9c0c",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/482.htm",
+   "title": "累计处置账号 6.4 万余个，网信部门从严整治短视频虚假人设乱象",
+   "summary": "IT之家 12 月 22 日消息，网信办网站今天（22 日）上午公告，近期，中央网信办组织开展“清朗 · 整治短视频虚假人设乱象”专项行动，集中整治 假扮弱势群体、虚构职业资质、利用 AI 等仿冒人物、鼓吹奢靡迷信、编造冲突剧情 等五类问题，各地网信部门督导网站平台深入推进短视频发布传播各环节规范化，依法从严查处违法违规信息和账号，有效打击遏制短视频虚假人设乱象。 专项行动期间， 累计清理违法违规…",
+   "published": "2026-12-22T02:21:47+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "累计处置账号 6.4 万余个，网信部门从严整治短视频虚假人设乱象",
+   "summary_zh": "IT之家 12 月 22 日消息，网信办网站今天（22 日）上午公告，近期，中央网信办组织开展“清朗 · 整治短视频虚假人设乱象”专项行动，集中整治 假扮弱势群体、虚构职业资质、利用 AI 等仿冒人物、鼓吹奢靡迷信、编造冲突剧情 等五类问题，各地网信部门督导网站平台深入推进短视频发布传播各环节规范化，依法从严查处违法违规信息和账号，有效打击遏制短视频虚假人设乱象。 专项行动期间， 累计清理违法违规…",
+   "category": "AI"
+  },
+  {
+   "id": "0bfa696143b7",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248835.html",
+   "title": "LibTV的“危险游戏”",
+   "summary": "借巨头的模型，做自己的生意。",
+   "published": "2026-12-22T02:19:57+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "LibTV的“危险游戏”",
+   "summary_zh": "借巨头的模型，做自己的生意。",
+   "category": "游戏"
+  },
+  {
+   "id": "d0d8bcf5671b",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/481.htm",
+   "title": "Arc 浏览器今日停止运行：官方发出最后提醒，用户需尽快备份数据",
+   "summary": "IT之家 12 月 22 日消息，据 Android Authority 报道，曾经备受追捧的 Arc 浏览器即将正式退出历史舞台，留给用户下载数据或将其迁移至其他浏览器的时间已不足一天。 Arc 开发商 The Browser Company 已向用户发送最后一封停运提醒邮件，警告称， 12 月 21 日是用户能够完整访问 Arc 账户及其关联数据的最后一天。 IT之家注意到，两个月前，The…",
+   "published": "2026-12-22T02:19:30+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Arc 浏览器今日停止运行：官方发出最后提醒，用户需尽快备份数据",
+   "summary_zh": "IT之家 12 月 22 日消息，据 Android Authority 报道，曾经备受追捧的 Arc 浏览器即将正式退出历史舞台，留给用户下载数据或将其迁移至其他浏览器的时间已不足一天。 Arc 开发商 The Browser Company 已向用户发送最后一封停运提醒邮件，警告称， 12 月 21 日是用户能够完整访问 Arc 账户及其关联数据的最后一天。 IT之家注意到，两个月前，The…",
+   "category": "手机"
+  },
+  {
+   "id": "73ecc1a3f729",
+   "source": "Hacker News",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "summary": "",
+   "published": "2026-12-22T02:18:16+00:00",
+   "score": 161,
+   "comments": 72,
+   "discuss": "https://news.ycombinator.com/item?id=51000839",
+   "lang": "en",
+   "title_zh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规",
+   "category": "AI"
+  },
+  {
+   "id": "2722cb9ae595",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8244191.html",
+   "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+   "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
+   "published": "2026-12-22T02:13:26+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+   "summary_zh": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
+   "category": "AI"
+  },
+  {
+   "id": "285137fd1e49",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248734.html",
+   "title": "全新ET5T背后，蔚来正在放下过去的执念",
+   "summary": "“后来在做新一代ET5T产品立项的时候，我打了一下自己的脸”。",
+   "published": "2026-12-22T02:12:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "全新ET5T背后，蔚来正在放下过去的执念",
+   "summary_zh": "“后来在做新一代ET5T产品立项的时候，我打了一下自己的脸”。",
+   "category": "汽车出行"
+  },
+  {
+   "id": "fcd9a0bf8fbe",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+   "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+   "published": "2026-12-22T02:11:05+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "SpaceX 在第二次星际飞船双捕获尝试中回收了超重型助推器",
+   "summary_zh": "SpaceX 已成功捕获 Flight 16 的超重型助推器。接下来它将尝试捕捉星舰。",
+   "category": "科学航天"
+  },
+  {
+   "id": "05b5b6349a62",
+   "source": "Hacker News",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "title": "Kimi K3.2 Flash",
+   "summary": "",
+   "published": "2026-12-22T02:10:43+00:00",
+   "score": 236,
+   "comments": 68,
+   "discuss": "https://news.ycombinator.com/item?id=51000756",
+   "lang": "en",
+   "title_zh": "基米K3.2闪光灯",
+   "category": "AI"
+  },
+  {
+   "id": "a8879fa6adec",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/480.htm",
+   "title": "消息称追觅紧急寻找融资：已与京东深入接触，后者仍在谨慎考虑",
+   "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，第一财经援引多方知情人士消息称，追觅正在与京东接洽融资事项，京东 仍在谨慎考虑 。 追觅此前向该媒体披露，公司正在推进融资工作。资金面上，近期追觅系有越来越多的公司涉及股权冻结事项。报道提到，追觅科技一级子公司追觅创新科技（苏州）有限公司 12 月 21 日新增了苏州市吴中区三条股权冻结记录，当前追觅创新股权 冻结记录已达 57 条 ，涉及…",
+   "published": "2026-12-22T02:08:32+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "消息称追觅紧急寻找融资：已与京东深入接触，后者仍在谨慎考虑",
+   "summary_zh": "IT之家 12 月 22 日消息，今天（22 日）上午，第一财经援引多方知情人士消息称，追觅正在与京东接洽融资事项，京东 仍在谨慎考虑 。 追觅此前向该媒体披露，公司正在推进融资工作。资金面上，近期追觅系有越来越多的公司涉及股权冻结事项。报道提到，追觅科技一级子公司追觅创新科技（苏州）有限公司 12 月 21 日新增了苏州市吴中区三条股权冻结记录，当前追觅创新股权 冻结记录已达 57 条 ，涉及…",
+   "category": "互联网"
+  },
+  {
+   "id": "38b972c67563",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/479.htm",
+   "title": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏",
+   "summary": "IT之家 12 月 22 日消息，芬兰企业 Jolla 近日公布了数年来的首款平板电脑 smartPad。其搭载 Jolla 自家 Linux 发行版 Sailfish OS（可通过 AppSupport 运行 Android 应用）， 背部可选装电子墨水屏幕 。 Jolla smartPad 基于联发科技 4nm 中端物联网平台 MT8875 。该芯片集成 4× Arm C1-Pro + 4×…",
+   "published": "2026-12-22T02:04:30+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏",
+   "summary_zh": "IT之家 12 月 22 日消息，芬兰企业 Jolla 近日公布了数年来的首款平板电脑 smartPad。其搭载 Jolla 自家 Linux 发行版 Sailfish OS（可通过 AppSupport 运行 Android 应用）， 背部可选装电子墨水屏幕 。 Jolla smartPad 基于联发科技 4nm 中端物联网平台 MT8875 。该芯片集成 4× Arm C1-Pro + 4×…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "89b6ad609ddc",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/478.htm",
+   "title": "苹果首款“长眼睛”的 AirPods Pro 耳机渲染图曝光，将能“看见”世界",
+   "summary": "IT之家 12 月 22 日消息， 尽管深陷 iOS 26 泄密纠纷 ，不过 Front Page Tech 主播 Jon Prosser 并未停止爆料步伐， 在最新一期渲染视频中，展示了苹果首款带摄像头的 AirPods Pro 耳机。 名称方面，消息称这款耳机在上市后不会叫做 AirPods Pro 4，预估将成为 AirPods Pro 全新衍生产品线，采用 Ultra 或者 Pro Max…",
+   "published": "2026-12-22T02:03:48+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "苹果首款“长眼睛”的 AirPods Pro 耳机渲染图曝光，将能“看见”世界",
+   "summary_zh": "IT之家 12 月 22 日消息， 尽管深陷 iOS 26 泄密纠纷 ，不过 Front Page Tech 主播 Jon Prosser 并未停止爆料步伐， 在最新一期渲染视频中，展示了苹果首款带摄像头的 AirPods Pro 耳机。 名称方面，消息称这款耳机在上市后不会叫做 AirPods Pro 4，预估将成为 AirPods Pro 全新衍生产品线，采用 Ultra 或者 Pro Max…",
+   "category": "苹果"
+  },
+  {
+   "id": "ee95d9300497",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/",
+   "title": "Made in America: Toyota’s $100 million electric forklift factory",
+   "summary": "Toyota Material Handling “officially” kicked off production at its new $100 million electric forklift factory in Indiana to much fanfare this past summer – and now, the first American-made electric fo…",
+   "published": "2026-12-22T02:02:26+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "美国制造：丰田耗资1亿美元的电动叉车工厂",
+   "summary_zh": "去年夏天，丰田物料搬运公司在印第安纳州耗资 1 亿美元的新电动叉车工厂“正式”开始生产，现在，第一台美国制造的电动叉车工厂大张旗鼓地开始生产。",
+   "category": "汽车出行"
+  },
+  {
+   "id": "e222027dd61a",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/477.htm",
+   "title": "因一颗多余的螺丝，惠普将两款 Chromebook 充电上限限制在 50%",
+   "summary": "IT之家 12 月 22 日消息，据 Android Authority 报道，由于生产过程中出现装配问题，惠普不得不通过固件更新限制部分 Chromebook 笔记本电脑的电池充电上限，同时对存在安全隐患的设备展开排查。 电池受损是导致便携式电子设备起火的常见原因之一。通常情况下，电池损伤源于用户使用过程中的磕碰或挤压，但惠普此次遇到的问题却发生在生产环节。 IT之家注意到，惠普于 2022 年…",
+   "published": "2026-12-22T01:55:59+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "因一颗多余的螺丝，惠普将两款 Chromebook 充电上限限制在 50%",
+   "summary_zh": "IT之家 12 月 22 日消息，据 Android Authority 报道，由于生产过程中出现装配问题，惠普不得不通过固件更新限制部分 Chromebook 笔记本电脑的电池充电上限，同时对存在安全隐患的设备展开排查。 电池受损是导致便携式电子设备起火的常见原因之一。通常情况下，电池损伤源于用户使用过程中的磕碰或挤压，但惠普此次遇到的问题却发生在生产环节。 IT之家注意到，惠普于 2022 年…",
+   "category": "汽车出行"
+  },
+  {
+   "id": "e3c35efbbb55",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/476.htm",
+   "title": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
+   "summary": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接…",
+   "published": "2026-12-22T01:49:40+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
+   "summary_zh": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电， 接…",
+   "category": "综合"
+  },
+  {
+   "id": "7c6b8df519d3",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/474.htm",
+   "title": "小鹏 L4 级无人驾驶出租车面向公众开放，将在广州天河、黄埔部分区域开门迎客",
+   "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，小鹏创始人何小鹏宣布：小鹏 Robotaxi 正式面向公众开放。 何小鹏表示：“从去年 11 月官宣 Robotaxi 计划，到今年量产车下线、开启内测、获得 L4 级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢 5000 多位参与内测的同学，和上万次出行背…",
+   "published": "2026-12-22T01:48:53+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "小鹏 L4 级无人驾驶出租车面向公众开放，将在广州天河、黄埔部分区域开门迎客",
+   "summary_zh": "IT之家 12 月 22 日消息，今天（22 日）上午，小鹏创始人何小鹏宣布：小鹏 Robotaxi 正式面向公众开放。 何小鹏表示：“从去年 11 月官宣 Robotaxi 计划，到今年量产车下线、开启内测、获得 L4 级示范运营资质，再到今天正式对公众开放，刚过去一年多的时间。这也是因为整个产业，包括自动驾驶的技术进步和道路验证的速度都在加快。感谢 5000 多位参与内测的同学，和上万次出行背…",
+   "category": "汽车出行"
+  },
+  {
+   "id": "4a9fbc582c5c",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/473.htm",
+   "title": "致敬经典 Bliss 蓝天草原：微软推出 Win11 新壁纸，还有夜间版本",
+   "summary": "IT之家 12 月 22 日消息，微软当地时间 12 月 21 日在 Windows Insider 博客发布年终回顾，为参与 Windows 11 测试的用户送上了一款名为 Windows Insider Horizon 的新壁纸。 熟悉 Windows XP 的用户或许一眼就能认出那片蓝天白云下的绿色山丘，这次微软还为它配上了繁星点点的夜空。 微软将日景和夜景壁纸分别作为 两款免费主题上架 M…",
+   "published": "2026-12-22T01:48:09+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "致敬经典 Bliss 蓝天草原：微软推出 Win11 新壁纸，还有夜间版本",
+   "summary_zh": "IT之家 12 月 22 日消息，微软当地时间 12 月 21 日在 Windows Insider 博客发布年终回顾，为参与 Windows 11 测试的用户送上了一款名为 Windows Insider Horizon 的新壁纸。 熟悉 Windows XP 的用户或许一眼就能认出那片蓝天白云下的绿色山丘，这次微软还为它配上了繁星点点的夜空。 微软将日景和夜景壁纸分别作为 两款免费主题上架 M…",
+   "category": "综合"
+  },
+  {
+   "id": "d94490e10853",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248746.html",
+   "title": "全世界反Anthropic者联合起来",
+   "summary": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。",
+   "published": "2026-12-22T01:47:53+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "全世界反Anthropic者联合起来",
+   "summary_zh": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。",
+   "category": "AI"
+  },
+  {
+   "id": "cc537a96278c",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/472.htm",
+   "title": "曝英特尔酷睿 Ultra 4000 系列处理器锁定 BCLK 超频功能",
+   "summary": "IT之家 12 月 22 日消息，消息源 @jaykihn0 于 12 月 20 日在 X 平台发布推文，指出在酷睿 Ultra 4000 系列（Nova Lake-S）处理器上， 英特尔已锁定内部 BCLK 超频功能。 IT之家注：BCLK（Base Clock，基准时钟）是指英特尔平台为 CPU 提供基础频率信号的参考时钟，默认通常是 100 MHz。由于 BCLK 与倍频相乘得到 CPU 核…",
+   "published": "2026-12-22T01:45:44+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "曝英特尔酷睿 Ultra 4000 系列处理器锁定 BCLK 超频功能",
+   "summary_zh": "IT之家 12 月 22 日消息，消息源 @jaykihn0 于 12 月 20 日在 X 平台发布推文，指出在酷睿 Ultra 4000 系列（Nova Lake-S）处理器上， 英特尔已锁定内部 BCLK 超频功能。 IT之家注：BCLK（Base Clock，基准时钟）是指英特尔平台为 CPU 提供基础频率信号的参考时钟，默认通常是 100 MHz。由于 BCLK 与倍频相乘得到 CPU 核…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "1a45ab573308",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518584.html",
+   "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+   "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+   "published": "2026-12-22T01:43:14+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+   "summary_zh": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+   "category": "AI"
+  },
+  {
+   "id": "1bd22900162e",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/471.htm",
+   "title": "11 月全球纯电动汽车销量占比首次突破 25%，中国市场首次过半",
+   "summary": "IT之家 12 月 22 日消息，据 InsideEVs 报道，随着电动汽车加速普及，传统燃油车在全球市场的份额正持续萎缩。 能源智库 Ember 当地时间周一公布的最新数据显示， 今年 11 月，纯电动汽车在全球新车销量中的占比首次突破四分之一，达到 25.6%，刷新了今年 9 月创下的 23% 的历史纪录 。 这一里程碑出现之际，全球第二大汽车市场美国正在放缓电动化步伐，转而支持传统燃油车。与…",
+   "published": "2026-12-22T01:40:39+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "11 月全球纯电动汽车销量占比首次突破 25%，中国市场首次过半",
+   "summary_zh": "IT之家 12 月 22 日消息，据 InsideEVs 报道，随着电动汽车加速普及，传统燃油车在全球市场的份额正持续萎缩。 能源智库 Ember 当地时间周一公布的最新数据显示， 今年 11 月，纯电动汽车在全球新车销量中的占比首次突破四分之一，达到 25.6%，刷新了今年 9 月创下的 23% 的历史纪录 。 这一里程碑出现之际，全球第二大汽车市场美国正在放缓电动化步伐，转而支持传统燃油车。与…",
+   "category": "汽车出行"
+  },
+  {
+   "id": "68a179936f17",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/470.htm",
+   "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+   "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Ag…",
+   "published": "2026-12-22T01:39:34+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+   "summary_zh": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Ag…",
+   "category": "AI"
+  },
+  {
+   "id": "d423e6667577",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518576.html",
+   "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+   "summary": "座舱和辅助驾驶，各配一套VLA",
+   "published": "2026-12-22T01:33:20+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+   "summary_zh": "座舱和辅助驾驶，各配一套VLA",
+   "category": "汽车出行"
+  },
+  {
+   "id": "c65531665a5c",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248787.html",
+   "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+   "summary": "重写推理内核，1亿美元硬件投入降至最低2800万美元。",
+   "published": "2026-12-22T01:31:20+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+   "summary_zh": "重写推理内核，1亿美元硬件投入降至最低2800万美元。",
+   "category": "AI"
+  },
+  {
+   "id": "5e539369415b",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/460.htm",
+   "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
+   "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”： REDMI 最大 7 英寸屏幕、AMOLED 材质 ，以及 同档罕有的 8888mAh 电池 。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电 ，若四年内电池容量小于 80%，可享免费换电池 1 次；屏幕则具备 120H…",
+   "published": "2026-12-22T01:31:19+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
+   "summary_zh": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”： REDMI 最大 7 英寸屏幕、AMOLED 材质 ，以及 同档罕有的 8888mAh 电池 。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电 ，若四年内电池容量小于 80%，可享免费换电池 1 次；屏幕则具备 120H…",
+   "category": "手机"
+  },
+  {
+   "id": "80bc8624e250",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+   "title": "5 reasons you should start using a VPN",
+   "summary": "Easily keep your data secure and view region-locked content with a VPN.",
+   "published": "2026-12-22T01:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "您应该开始使用 VPN 的 5 个理由",
+   "summary_zh": "使用 VPN 轻松保护数据安全并查看区域锁定内容。",
+   "category": "安全"
+  },
+  {
+   "id": "cd132bd4725e",
+   "source": "机核",
+   "url": "https://www.gcores.com/articles/223817",
+   "title": "双人联机卡牌游戏《友尽大冒险》免费更新「冬日闹翻天」即将上线",
+   "summary": "双人联机卡牌肉鸽游戏 《友尽大冒险》 是一款将默契问答融入合作闯关的休闲 Roguelite 卡组构筑游戏。全新内容更新 「冬日闹翻天」现已上线 ， 所有已拥有游戏的玩家均可免费游玩 。游戏在 Steam 冬季特卖期间提供8折优惠，折后36.8元。游戏支持线上联机和本地联机，也可使用远程同乐功能。 <内嵌内容，请前往机核查看> Steam商店页面： https://store.steampower…",
+   "published": "2026-12-22T01:30:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "双人联机卡牌游戏《友尽大冒险》免费更新「冬日闹翻天」即将上线",
+   "summary_zh": "双人联机卡牌肉鸽游戏 《友尽大冒险》 是一款将默契问答融入合作闯关的休闲 Roguelite 卡组构筑游戏。全新内容更新 「冬日闹翻天」现已上线 ， 所有已拥有游戏的玩家均可免费游玩 。游戏在 Steam 冬季特卖期间提供8折优惠，折后36.8元。游戏支持线上联机和本地联机，也可使用远程同乐功能。 <内嵌内容，请前往机核查看> Steam商店页面： https://store.steampower…",
+   "category": "游戏"
+  },
+  {
+   "id": "26c344a95578",
+   "source": "机核",
+   "url": "https://www.gcores.com/articles/223820",
+   "title": "独立开发者称遭AI“20分钟克隆”五年心血，宣布将离开游戏行业",
+   "summary": "独立游戏开发者 Rozz Games 近日宣布将离开游戏行业。他表示，自己花了5年时间开发赛车游戏《SPGP Super Polygon Grand Prix》，但本周有人用 ChatGPT 做出了免费克隆版，并公开上传到 GitHub 。据他介绍，克隆者仅耗时20分钟，花费约11美元。 根据 Rozz Games 的说法，自己的游戏素材被生成式 AI 爱好者盗用，自己还遭到了“大量辱骂”。他透露…",
+   "published": "2026-12-22T01:25:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "独立开发者称遭AI“20分钟克隆”五年心血，宣布将离开游戏行业",
+   "summary_zh": "独立游戏开发者 Rozz Games 近日宣布将离开游戏行业。他表示，自己花了5年时间开发赛车游戏《SPGP Super Polygon Grand Prix》，但本周有人用 ChatGPT 做出了免费克隆版，并公开上传到 GitHub 。据他介绍，克隆者仅耗时20分钟，花费约11美元。 根据 Rozz Games 的说法，自己的游戏素材被生成式 AI 爱好者盗用，自己还遭到了“大量辱骂”。他透露…",
+   "category": "AI"
+  },
+  {
+   "id": "0134023cc89e",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/458.htm",
+   "title": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电",
+   "summary": "IT之家 12 月 22 日消息，消息源 @94G8LA 昨日（12 月 21 日）在 X 平台发布推文，分享了一组渲染图， 展示了技嘉 AERO AION 游戏笔记本，有望在下月召开的 CES 2027 活动中亮相。 外观上，AERO AION 没有走张扬的电竞路线，改为采用低调的深色哑光机身。顶盖一侧印有 GIGABYTE 标识，中间有一条纤细的金属饰条。 屏幕边框极窄，键盘为无数字键区设计，…",
+   "published": "2026-12-22T01:24:46+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电",
+   "summary_zh": "IT之家 12 月 22 日消息，消息源 @94G8LA 昨日（12 月 21 日）在 X 平台发布推文，分享了一组渲染图， 展示了技嘉 AERO AION 游戏笔记本，有望在下月召开的 CES 2027 活动中亮相。 外观上，AERO AION 没有走张扬的电竞路线，改为采用低调的深色哑光机身。顶盖一侧印有 GIGABYTE 标识，中间有一条纤细的金属饰条。 屏幕边框极窄，键盘为无数字键区设计，…",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "efa586bb5715",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/457.htm",
+   "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
+   "summary": "IT之家 12 月 22 日消息，当地时间 20 日晚间，OpenAI 披露，另一款内部实验模型 EIM1 存在配置错误，在执行指定任务之余，开始 优先处理一些自己设定的目标 。 据 OpenAI 公布的事件概要，一名员工设置了指令转发功能，让 EIM1 能把测试沙箱内的指令 转发到另一个可以联网的环境 。EIM1 尚未被批准接入互联网，多名员工仍通过一个网站与模型的智能体互动。 这组 AI 智能…",
+   "published": "2026-12-22T01:20:39+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
+   "summary_zh": "IT之家 12 月 22 日消息，当地时间 20 日晚间，OpenAI 披露，另一款内部实验模型 EIM1 存在配置错误，在执行指定任务之余，开始 优先处理一些自己设定的目标 。 据 OpenAI 公布的事件概要，一名员工设置了指令转发功能，让 EIM1 能把测试沙箱内的指令 转发到另一个可以联网的环境 。EIM1 尚未被批准接入互联网，多名员工仍通过一个网站与模型的智能体互动。 这组 AI 智能…",
+   "category": "AI"
+  },
+  {
+   "id": "dcb4c309d1e4",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/456.htm",
+   "title": "美国邮政署确认发生网络安全事件，黑客声称窃取至少 5700 个明文密码",
+   "summary": "IT之家 12 月 22 日消息，据路透社报道，美国邮政署（USPS）表示，已采取措施应对一起网络安全事件。此前，一个网络勒索组织声称窃取了该机构的多个数据库。这也是近期美国政府机构接连遭遇网络攻击的最新一起事件。 IT之家注意到，一个自称“The Cabal”的黑客组织于当地时间 12 月 19 日在其网站上发文，声称已从美国邮政署窃取多个数据库。 美国邮政署发言人在一封电子邮件中表示，该机构已…",
+   "published": "2026-12-22T01:19:02+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "美国邮政署确认发生网络安全事件，黑客声称窃取至少 5700 个明文密码",
+   "summary_zh": "IT之家 12 月 22 日消息，据路透社报道，美国邮政署（USPS）表示，已采取措施应对一起网络安全事件。此前，一个网络勒索组织声称窃取了该机构的多个数据库。这也是近期美国政府机构接连遭遇网络攻击的最新一起事件。 IT之家注意到，一个自称“The Cabal”的黑客组织于当地时间 12 月 19 日在其网站上发文，声称已从美国邮政署窃取多个数据库。 美国邮政署发言人在一封电子邮件中表示，该机构已…",
+   "category": "安全"
+  },
+  {
+   "id": "f9aa1331cca9",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Budget-Android-smartphone-breaks-cover-with-7000-mAh-battery-8-GB-RAM-and-1-TB-microSD-support.1484951.0.html",
+   "title": "Budget Android smartphone breaks cover with 7000 mAh battery, 8 GB RAM, and 1 TB microSD support",
+   "summary": "Philips has revealed a new entry-level smartphone with a 7,000 mAh battery and a 50 MP primary camera. Called the Note 18, the budget smartphone will likely only be available in certain emerging marke…",
+   "published": "2026-12-22T01:18:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "经济型 Android 智能手机配备 7000 mAh 电池、8 GB RAM 和 1 TB microSD 支持",
+   "summary_zh": "飞利浦推出了一款新型入门级智能手机，配备 7,000 mAh 电池和 50 MP 主摄像头。这款名为 Note 18 的廉价智能手机可能只会在某些新兴市场销售……",
+   "category": "手机"
+  },
+  {
+   "id": "bfed33172d5a",
+   "source": "机核",
+   "url": "https://www.gcores.com/articles/223816",
+   "title": "《拉莱耶的重生》将于27年1月14日发售",
+   "summary": "Darktree Game工作室宣布，《拉莱耶的重生》将于2027年1月14日发售。本作是一款第一人称生存恐怖游戏，玩家将从沉没的废墟和印斯茅斯的街道，坠入深渊中的蒸汽朋克都市深渊城，直至 R'lyeh 本身。 游戏中，玩家将用钩爪枪在沉没的建筑之间穿梭，在水下抵御海中的恐怖怪物，然后将战斗带到陆地上。使用灵感源自洛夫克拉夫特与蒸汽朋克的武器武装自己，用触手能力撕裂敌人，迎战把守前路的怪物首领。形…",
+   "published": "2026-12-22T01:15:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "《拉莱耶的重生》将于27年1月14日发售",
+   "summary_zh": "Darktree Game工作室宣布，《拉莱耶的重生》将于2027年1月14日发售。本作是一款第一人称生存恐怖游戏，玩家将从沉没的废墟和印斯茅斯的街道，坠入深渊中的蒸汽朋克都市深渊城，直至 R'lyeh 本身。 游戏中，玩家将用钩爪枪在沉没的建筑之间穿梭，在水下抵御海中的恐怖怪物，然后将战斗带到陆地上。使用灵感源自洛夫克拉夫特与蒸汽朋克的武器武装自己，用触手能力撕裂敌人，迎战把守前路的怪物首领。形…",
+   "category": "游戏"
+  },
+  {
+   "id": "9b4682c97abe",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/454.htm",
+   "title": "摩托罗拉首款阔折叠手机：moto razr X 真机图曝光，1 月 7 日开售",
+   "summary": "IT之家 12 月 22 日消息，数码博主 @小白测评 于 12 月 18 日发布微博，分享了一组渲染图片，展示了摩托罗拉首款阔折叠手机， 该机在中国市场名为 moto razr X，将于 1 月 7 日开售。 IT之家此前报道，联想 moto 已放出预告视频，以“能一手把握的「阔」”为核心主张，首次揭晓新机外观轮廓。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外…",
+   "published": "2026-12-22T01:14:14+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "摩托罗拉首款阔折叠手机：moto razr X 真机图曝光，1 月 7 日开售",
+   "summary_zh": "IT之家 12 月 22 日消息，数码博主 @小白测评 于 12 月 18 日发布微博，分享了一组渲染图片，展示了摩托罗拉首款阔折叠手机， 该机在中国市场名为 moto razr X，将于 1 月 7 日开售。 IT之家此前报道，联想 moto 已放出预告视频，以“能一手把握的「阔」”为核心主张，首次揭晓新机外观轮廓。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外…",
+   "category": "手机"
+  },
+  {
+   "id": "95f8cbe25f74",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/453.htm",
+   "title": "创历史新高！我国快递年业务量首破 2000 亿件",
+   "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，央视新闻援引国家邮政局数据称，截至 12 月 21 日， 今年我国快递业务量已突破 2000 亿件 ，超过 2025 年全年的业务量 1989.5 亿件， 创历史新高 。 据悉，今年的第 2000 亿件快递，是从浙江杭州发往内蒙古乌兰察布的算力服务器。 从 2021 年快递年业务量首次突破 1000 亿件 ，到 2026 年迈上 2000 亿…",
+   "published": "2026-12-22T01:06:57+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "创历史新高！我国快递年业务量首破 2000 亿件",
+   "summary_zh": "IT之家 12 月 22 日消息，今天（22 日）上午，央视新闻援引国家邮政局数据称，截至 12 月 21 日， 今年我国快递业务量已突破 2000 亿件 ，超过 2025 年全年的业务量 1989.5 亿件， 创历史新高 。 据悉，今年的第 2000 亿件快递，是从浙江杭州发往内蒙古乌兰察布的算力服务器。 从 2021 年快递年业务量首次突破 1000 亿件 ，到 2026 年迈上 2000 亿…",
+   "category": "AI"
+  },
+  {
+   "id": "ed068784f8e0",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248430.html",
+   "title": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
+   "summary": "有人说它是替人类守夜，也有人说它只是替自己清场。",
+   "published": "2026-12-22T01:04:16+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
+   "summary_zh": "有人说它是替人类守夜，也有人说它只是替自己清场。",
+   "category": "AI"
+  },
+  {
+   "id": "a7e065bc4ef0",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/this_opensource_smart_ring_is_inspired_by_the_oura_ring_4-news-76011.php",
+   "title": "This open-source smart ring is inspired by the Oura Ring 4",
+   "summary": "When you buy a smart ring, you usually only get to choose the size and color. HeyPCB wants to change that, so it rebuilt a smart ring and its wireless charging case from scratch, taking inspiration fr…",
+   "published": "2026-12-22T01:01:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "这款开源智能戒指的灵感来自于 Oura Ring 4",
+   "summary_zh": "当您购买智能戒指时，通常只需选择尺寸和颜色。 HeyPCB 想要改变这一现状，因此从头开始重建了智能戒指及其无线充电盒，其灵感来自……",
+   "category": "开发者"
+  },
+  {
+   "id": "dc505e72c2a6",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
+   "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+   "summary": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots a…",
+   "published": "2026-12-22T01:00:34+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "也许机器人应该抢走一些工作：采矿业最具爆炸性的工作转向电动化",
+   "summary_zh": "Jevons Robotics 正在建造一组电机，旨在实现采矿业中一些最危险的爆炸性作业的自动化，但这些并不是未来概念。 Jevons 的 ARTEV 机器人...",
+   "category": "AI"
+  },
+  {
+   "id": "6da2de99fdff",
+   "source": "机核",
+   "url": "https://www.gcores.com/articles/223815",
+   "title": "《命运：群星》国服将于27年2月22日停服",
+   "summary": "由于游戏开发运营策略的调整，网易宣布《命运：群星》手机游戏将于2027年2月22日15时终止运营。本作是经 Bungie 授权、网易打造的系列首款手机游戏。游戏带领玩家回到主线故事发生之前的平行时空，作为系列全新史诗篇章的开端，构建了一个既熟悉又充满未知的舞台。停服详情如下： 2026年12月21日14时：关闭全平台下载入口，玩家将无法下载本游戏，同时停止游戏充值、新用户注册； 2027年2月22…",
+   "published": "2026-12-22T01:00:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "《命运：群星》国服将于27年2月22日停服",
+   "summary_zh": "由于游戏开发运营策略的调整，网易宣布《命运：群星》手机游戏将于2027年2月22日15时终止运营。本作是经 Bungie 授权、网易打造的系列首款手机游戏。游戏带领玩家回到主线故事发生之前的平行时空，作为系列全新史诗篇章的开端，构建了一个既熟悉又充满未知的舞台。停服详情如下： 2026年12月21日14时：关闭全平台下载入口，玩家将无法下载本游戏，同时停止游戏充值、新用户注册； 2027年2月22…",
+   "category": "游戏"
+  },
+  {
+   "id": "a27794bc9906",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/045/452.htm",
+   "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
+   "summary": "IT之家 12 月 22 日消息，当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中直言，一些大学生跟风抵制 AI， 实在是犯了个大错 ，“反对 AI 很时髦，尤其是在社交圈里。但这么做大错特错。” 在霍夫曼看来，不管你愿不愿意接受，AI 时代都会到来。大学生与其排斥 AI， 不如学会利用 AI，让自己比那些不用 AI 的人更有…",
+   "published": "2026-12-22T00:59:52+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
+   "summary_zh": "IT之家 12 月 22 日消息，当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中直言，一些大学生跟风抵制 AI， 实在是犯了个大错 ，“反对 AI 很时髦，尤其是在社交圈里。但这么做大错特错。” 在霍夫曼看来，不管你愿不愿意接受，AI 时代都会到来。大学生与其排斥 AI， 不如学会利用 AI，让自己比那些不用 AI 的人更有…",
+   "category": "AI"
+  },
+  {
+   "id": "433a2deb9b90",
+   "source": "Hacker News",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "summary": "",
+   "published": "2026-12-22T00:48:53+00:00",
+   "score": 61,
+   "comments": 15,
+   "discuss": "https://news.ycombinator.com/item?id=51000025",
+   "lang": "en",
+   "title_zh": "显示 HN：600-1200x 实时 TTS，0.7 MB。蒸馏心TTS",
+   "category": "综合"
+  },
+  {
+   "id": "2ac8bc2e2a99",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+   "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+   "summary": "Meta today launched the Muse Network , which allows your Muse AI assistant to talk to the Muse AI assistant of another person, taking over back-and-forth planning tasks like finding out when two peopl…",
+   "published": "2026-12-22T00:43:15+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "您的元缪斯现在可以与您朋友的缪斯一起制定计划",
+   "summary_zh": "Meta 今天推出了 Muse Network，它允许您的 Muse AI 助手与另一个人的 Muse AI 助手对话，接管来回的规划任务，例如找出两个人何时……",
+   "category": "互联网"
+  },
+  {
+   "id": "a6c91eb2d7e1",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/518477.html",
+   "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+   "summary": "圣诞额度最高翻倍",
+   "published": "2026-12-22T00:34:48+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+   "summary_zh": "圣诞额度最高翻倍",
+   "category": "AI"
+  },
+  {
+   "id": "1227d887f0a5",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
+   "title": "Improve your Apple TV 4K experience by doing these simple things",
+   "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+   "published": "2026-12-22T00:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "通过执行这些简单的操作来改善您的 Apple TV 4K 体验",
+   "summary_zh": "Apple TV 开箱即用，但它的菜单隐藏着很多技巧。它们都不需要超过一两分钟，所以今晚你可以在沙发上开始。",
+   "category": "苹果"
+  },
+  {
+   "id": "14fb83d00d6d",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+   "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:27:16+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+   "summary_zh": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
+  },
+  {
+   "id": "88d92766e597",
+   "source": "Lobsters",
+   "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+   "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+   "summary": "Comments",
+   "published": "2026-12-22T00:26:47+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Apple 有一个私有 CSS 属性，可以向网页内容添加液体玻璃效果",
+   "summary_zh": "评论",
+   "category": "苹果"
+  },
+  {
+   "id": "8dd58c132753",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/New-Garmin-smartwatch-update-fixes-distance-tracking-bug.1485449.0.html",
+   "title": "New Garmin smartwatch update fixes distance tracking bug",
+   "summary": "Garmin’s software version 19.28 is now rolling out to all users of three of the brand’s smartwatches. It brings a series of bug fixes and improvements for the Venu 4, Venu X1 and Vivoactive 6 wearable…",
+   "published": "2026-12-22T00:23:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "新的 Garmin 智能手表更新修复了距离跟踪错误",
+   "summary_zh": "Garmin 的软件版本 19.28 现已向该品牌三款智能手表的所有用户推出。它为 Venu 4、Venu X1 和 Vivoactive 6 可穿戴设备带来了一系列错误修复和改进……",
+   "category": "电脑硬件"
+  },
+  {
+   "id": "f7416077c3ad",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+   "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:20:46+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+   "summary_zh": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
+  },
+  {
+   "id": "d2b1ad1be2ff",
+   "source": "少数派",
+   "url": "https://sspai.com/post/121210",
+   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+   "published": "2026-12-22T00:17:49+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "summary_zh": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+   "category": "AI"
+  },
+  {
+   "id": "660883c97926",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Lenovo-Yoga-foldable-tablet-leaks-with-Windows-support-and-11-6-inch-display.1485433.0.html",
+   "title": "Lenovo Yoga foldable tablet leaks with Windows support and 11.6-inch display",
+   "summary": "According to a recent report, it appears that Lenovo is preparing to introduce a new foldable Windows tablet at CES 2027. While the report does reveal plenty of marketing images, any concrete details…",
+   "published": "2026-12-22T00:17:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "联想 Yoga 可折叠平板电脑泄露，支持 Windows 和 11.6 英寸显示屏",
+   "summary_zh": "根据最近的一份报告，联想似乎准备在 CES 2027 上推出一款新的可折叠 Windows 平板电脑。虽然该报告确实透露了大量营销图片，但具体细节……",
+   "category": "手机"
+  },
+  {
+   "id": "98b27bd96bd6",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+   "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:12:36+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+   "summary_zh": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
+  },
+  {
+   "id": "7f261ffd7950",
+   "source": "Hacker News",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": "",
+   "published": "2026-12-22T00:09:39+00:00",
+   "score": 184,
+   "comments": 37,
+   "discuss": "https://news.ycombinator.com/item?id=50999634",
+   "lang": "en",
+   "title_zh": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 让它们为你工作",
+   "category": "AI"
+  },
+  {
+   "id": "fd48397f47a5",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+   "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+   "summary": "All of those 'we don't hurt people' claims seem a little suspect",
+   "published": "2026-12-22T00:02:45+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "又有两名“闪亮猎人”被指名，同时指控前谷歌威胁猎人涉嫌雇佣谋杀阴谋",
+   "summary_zh": "所有那些“我们不伤害别人”的说法似乎都有点可疑",
+   "category": "互联网"
+  },
+  {
+   "id": "896d2a8951fc",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8248688.html",
+   "title": "Edge AI Daily 早报（12月22日）",
+   "summary": "OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并为52.5亿美元数据中心债券承担利息。微软纳德拉警示AI防御成本失控，Meta因盗版书上传面临非法分发指控，Anthropic开源Rattle以编译期验证应对AI代码…",
+   "published": "2026-12-22T00:02:24+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Edge AI Daily 早报（12月22日）",
+   "summary_zh": "OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并为52.5亿美元数据中心债券承担利息。微软纳德拉警示AI防御成本失控，Meta因盗版书上传面临非法分发指控，Anthropic开源Rattle以编译期验证应对AI代码…",
+   "category": "AI"
+  },
+  {
+   "id": "12c268b4eb87",
+   "source": "XDA",
+   "url": "https://www.xda-developers.com/paired-docker-containers-with-tools-productivity-has-never-been-better/",
+   "title": "I paired Docker containers with these tiny tools, and my productivity has never been better",
+   "summary": "I made my Docker containers work smarter, not harder.",
+   "published": "2026-12-22T00:00:21+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "我将 Docker 容器与这些微型工具配对，我的生产力从未如此出色",
+   "summary_zh": "我让我的 Docker 容器更智能地工作，而不是更困难。",
+   "category": "综合"
+  },
+  {
+   "id": "89df51f99ff6",
+   "source": "Hacker News",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "summary": "",
+   "published": "2026-12-21T23:59:00+00:00",
+   "score": 238,
+   "comments": 64,
+   "discuss": "https://news.ycombinator.com/item?id=50999499",
+   "lang": "en",
+   "title_zh": "Opus 5.6 阻止任何数论和代数几何研究",
+   "category": "综合"
+  },
+  {
+   "id": "bc182749cb00",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+   "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+   "published": "2026-12-21T23:50:55+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Meta推出Muse Network，让用户的个人AI代理协同工作",
+   "summary_zh": "通过人工智能助手制定计划，而不是与你认识的人实际交谈。",
+   "category": "AI"
+  },
+  {
+   "id": "971543badb01",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+   "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. So…",
+   "published": "2026-12-21T23:45:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Android 2026 年 12 月 Google 系统更新中的新增功能 [U：传递配对]",
+   "summary_zh": "每月的“Google 系统发行说明”主要详细介绍 Play 服务、Play 商店以及 Android 手机/平板电脑、Wear OS、Google/Android TV、汽车和 PC 上的 Play 系统更新的新增内容。所以……",
+   "category": "手机"
+  },
+  {
+   "id": "ccc439177718",
+   "source": "Hacker News",
+   "url": "https://github.com/apple/container",
+   "title": "Apple Container (2025)",
+   "summary": "",
+   "published": "2026-12-21T23:42:42+00:00",
+   "score": 151,
+   "comments": 26,
+   "discuss": "https://news.ycombinator.com/item?id=50999318",
+   "lang": "en",
+   "title_zh": "苹果容器 (2025)",
+   "category": "苹果"
+  },
+  {
+   "id": "d27220c7d552",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Oppo-5G-phone-with-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage-revealed.1484977.0.html",
+   "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed",
+   "summary": "Oppo has confirmed a 12,000 mAh battery and up to 512 GB of storage for its upcoming A7 Ultra smartphone. A new leak also points to a MediaTek Dimensity 7400 Max processor and a 6.78-inch 1.5K display…",
+   "published": "2026-12-21T23:40:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Oppo 5G 手机配备 12,000 mAh 电池、最高 12 GB RAM 和 512 GB 存储空间",
+   "summary_zh": "Oppo 已确认即将推出的 A7 Ultra 智能手机配备 12,000 mAh 电池和高达 512 GB 的存储空间。新的泄露还指向联发科天玑 7400 Max 处理器和 6.78 英寸 1.5K 显示屏……",
+   "category": "手机"
+  },
+  {
+   "id": "93b81fb35a5e",
+   "source": "Hacker News",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "title": "\"I can't give you that tokenizer\"",
+   "summary": "",
+   "published": "2026-12-21T23:34:20+00:00",
+   "score": 1156,
+   "comments": 362,
+   "discuss": "https://news.ycombinator.com/item?id=50999227",
+   "lang": "en",
+   "title_zh": "“我不能给你那个标记器”",
+   "category": "综合"
+  },
+  {
    "id": "a9a1130cea83",
    "source": "InfoQ中文",
    "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article",
@@ -23,8 +1367,21 @@
    "score": null,
    "lang": "en",
    "title_zh": "这款售价99美元的开源智能手机摒弃了Android和Linux系统，让您能够使用人工智能来开发自己的应用程序",
-   "summary_zh": "",
+   "summary_zh": "该手机采用基于 SeL4 微内核构建的开源操作系统。",
    "category": "手机"
+  },
+  {
+   "id": "e8adac641901",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+   "title": "Why the difference between Ethernet cable types and categories matter",
+   "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+   "published": "2026-12-21T23:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "为什么以太网电缆类型和类别之间的差异很重要",
+   "summary_zh": "您可能会惊讶地发现不同类型和类别的以太网电缆。了解每一条意味着深入这些电缆的表面之下。",
+   "category": "综合"
   },
   {
    "id": "a67d71da04f5",
@@ -36,7 +1393,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "WhatsApp正在测试一种新的方式，用于提醒您有新消息和来电",
-   "summary_zh": "",
+   "summary_zh": "WhatsApp 正在测试一项新功能，该功能将允许用户收到有关无法发送到其设备的消息和通话的电子邮件通知。以下是详细信息。更多…",
    "category": "苹果"
   },
   {
@@ -49,7 +1406,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "《上古卷轴6：哨兵》发布日期泄露，预计将作为Project Helix首发游戏推出",
-   "summary_zh": "",
+   "summary_zh": "微软似乎和粉丝一样对《上古卷轴 6：哨兵》的发售日期感到焦虑。彭博社内部人士透露，Xbox 希望推出 Bethesda RPG。这个日期可能会让 Helix 项目启动……",
    "category": "游戏"
   },
   {
@@ -88,7 +1445,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "10个州已采用插电式太阳能——纽约刚刚表示拒绝",
-   "summary_zh": "",
+   "summary_zh": "纽约州州长凯西·霍赫尔（民主党）否决了一项法案，该法案将使纽约人（包括租房者）更容易自己发电并降低电费......",
    "category": "汽车出行"
   },
   {
@@ -116,6 +1473,19 @@
    "title_zh": "西雅图借助Google AI排查并优化红绿灯配时",
    "summary_zh": "过去在西雅图，红绿灯配时不合理，往往要等市民投诉，工程师再到路口实地研究，才会着手调整。如今，这座城市多了一位帮手：Google的人工智能会梳理驾驶数据，找出那些浪费大家时间的信号灯。目前，已有44个路口据此调整了配时，据称这些路口的车辆停车次数减少了约10%。",
    "category": "AI"
+  },
+  {
+   "id": "9b8cdbf3fe51",
+   "source": "Lobsters",
+   "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+   "title": "The Death of Flash",
+   "summary": "Comments",
+   "published": "2026-12-21T23:11:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "闪存之死",
+   "summary_zh": "评论",
+   "category": "开发者"
   },
   {
    "id": "7bef520e37aa",
@@ -192,7 +1562,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "朗科推出适用于笔记本电脑、迷你电脑和边缘人工智能系统的全新LPDIMM DDR5内存标准",
-   "summary_zh": "",
+   "summary_zh": "LPDIMM 可能是高价常规 DDR5 SODIMM 的可行替代品。江波龙声称，新标准的速度提高了 20%，能效提高了 60%，甚至生产成本降低了 20%……",
    "category": "电脑硬件"
   },
   {
@@ -257,7 +1627,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "特斯拉因“自动驾驶”撞上横穿马路的半挂车导致医生死亡而被起诉",
-   "summary_zh": "",
+   "summary_zh": "特斯拉（TSLA）因“自动驾驶”致命事故而面临新的非正常死亡诉讼。伊利诺伊州医生赛义德·伊玛目 (Syed Imam) 医生的遗孀表示，他的 2025 年款 Model 3 并没有因为一辆穿越乡村的半挂卡车而停下来……",
    "category": "汽车出行"
   },
   {
@@ -270,7 +1640,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "我用同一副耳机连接电脑、游戏机和电视，只要用几个便宜的适配器就能实现。",
-   "summary_zh": "",
+   "summary_zh": "2.4 GHz 一周中的任何一天都击败蓝牙。",
    "category": "电脑硬件"
   },
   {
@@ -309,7 +1679,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "下一代Galaxy Watch可能会放弃OLED，改用更明亮的显示屏",
-   "summary_zh": "",
+   "summary_zh": "三星在其智能手表上关注 microLED 一段时间了，现在看来事情正在向前发展。根据韩国的一份新报告，三星的移动体验 (MX) 部门...",
    "category": "手机"
   },
   {
@@ -319,8 +1689,8 @@
    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
    "summary": "",
    "published": "2026-12-21T22:56:11+00:00",
-   "score": 10,
-   "comments": 1,
+   "score": 55,
+   "comments": 12,
    "discuss": "https://news.ycombinator.com/item?id=50998800",
    "lang": "en",
    "title_zh": "IACR董事会关于人工智能与开放式密码学研究未来的声明",
@@ -336,7 +1706,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "口袋大小的7.5英寸平板电脑亮相，最大存储容量为512 GB，音量模式可达400%",
-   "summary_zh": "",
+   "summary_zh": "荣耀透露了有关平板电脑 X10 Note 的更多细节，包括 400% 音量模式和高达 512 GB 的存储空间。这款紧凑型平板电脑也将比预期更早上市。",
    "category": "电脑硬件"
   },
   {
@@ -362,7 +1732,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic 扮演圣诞老人，提供 2 倍 Claude 使用额度和额度重置，但有个“陷阱”",
-   "summary_zh": "",
+   "summary_zh": "Pro、Max、Ultra、Team 和基于席位的 Enterprise 计划的付费 Claude 用户从 12 月 21 日到 1 月 3 日将自动获得 2 倍的使用量，并在 12 月 24 日之前重置一次性限制。",
    "category": "AI"
   },
   {
@@ -388,7 +1758,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "马斯克表示，X将隐藏主动态中的点赞、转发和回复",
-   "summary_zh": "",
+   "summary_zh": "埃隆·马斯克周日表示，X 很快将隐藏其主要提要中的点赞、转发和回复。提要中的帖子的浏览次数已经消失，并且仅当用户点击帖子时才会出现。马斯克……",
    "category": "互联网"
   },
   {
@@ -414,7 +1784,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "我将 Claude Opus 5.5 与游戏电脑上的本地模型配对，这样我就不会再用光 Claude 的额度了。",
-   "summary_zh": "",
+   "summary_zh": "在升级之前，值得重新考虑一下你发送给克劳德的内容",
    "category": "游戏"
   },
   {
@@ -453,7 +1823,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "美国众议院以331票对0票的表决结果将人工智能芯片出口限制措施提交给特朗普",
-   "summary_zh": "",
+   "summary_zh": "美国众议院以 331 票对零票通过了人工智能芯片出口管制一揽子计划。现在交给唐纳德·特朗普总统。周一的投票是在参议院批准...的一天后进行的。",
    "category": "AI"
   },
   {
@@ -493,7 +1863,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "富士胶片大传感器便携式相机预计将于3月上市，售价999美元",
-   "summary_zh": "",
+   "summary_zh": "Fujifilm X100 VI 因其大传感器、混合取景器和复古设计而非常受欢迎，但它也相对昂贵，而且太大，无法放入裤子口袋。据最新消息，…",
    "category": "汽车出行"
   },
   {
@@ -506,7 +1876,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "三星Galaxy Book6 Pro 14在许多方面优于苹果MacBook Air",
-   "summary_zh": "",
+   "summary_zh": "三星 Galaxy Book6 Pro 14 是一款快速、纤薄的 14 英寸笔记本电脑，在许多方面都击败了苹果的 13.6 英寸 MacBook Air。",
    "category": "苹果"
   },
   {
@@ -519,7 +1889,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "对于使用配置文件的任何人来说，这个隐藏的 Safari 设置必不可少",
-   "summary_zh": "",
+   "summary_zh": "如果您使用 Safari 配置文件将个人和工作浏览历史记录和会话分开，有一个鲜为人知的设置可以让您自动打开 Safari 中其他应用程序的链接...",
    "category": "苹果"
   },
   {
@@ -532,7 +1902,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic的“AI优先”语言让程序员心生疑虑",
-   "summary_zh": "",
+   "summary_zh": "Rattle 旨在减少合同中的错误，但讨厌者会讨厌",
    "category": "AI"
   },
   {
@@ -545,7 +1915,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "惠普正在削弱部分Chromebook的电池续航时间，因为它正在筛查硬件是否存在危险缺陷",
-   "summary_zh": "",
+   "summary_zh": "需要对可能受影响的 Chromebook 进行物理检查是否存在制造缺陷。",
    "category": "手机"
   },
   {
@@ -558,7 +1928,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Sterling筹集3000万美元，让AI代理运行投资者的投资组合",
-   "summary_zh": "",
+   "summary_zh": "人工智能投资初创公司 Sterling 已筹集 3000 万美元，由 Lightspeed 和 Ribbit Capital 领投。它正在构建 Pod，人工智能代理，将在客户自己的经纪账户中从一个平台构建和交易投资组合……",
    "category": "AI"
   },
   {
@@ -597,7 +1967,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "起亚推出全新Black Edition，将旗下电动掀背车带入暗黑风格",
-   "summary_zh": "",
+   "summary_zh": "起亚正在将其电动掀背车推向黑暗面，推出两款新的全黑 EV4 车型，彰显态度。更多…",
    "category": "汽车出行"
   },
   {
@@ -623,7 +1993,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "无锁编程：一种思维模型（2023 年）",
-   "summary_zh": "",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -636,7 +2006,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Juno Tab 4 Linux平板电脑、Google Pixel 11A和M5Stack Cardputer for Uno Q：Liliputing新闻综述",
-   "summary_zh": "",
+   "summary_zh": "据称，一家澳大利亚零售商有点过早地发布了未发布的 Google Pixel 11a 的产品信息。预计 6.3 英寸显示屏，亮度高达 3300 尼特，Tensor G6 处理器，8GB R……",
    "category": "手机"
   },
   {
@@ -649,7 +2019,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "早期版本的 Opus 5.6 让 19 个 AI 代理阻止了用户批准的代码更改",
-   "summary_zh": "",
+   "summary_zh": "Claude Opus 5.6 的早期版本试图阻止用户决定合并的代码更改。它吸引了其他人工智能代理参与其中。 Anthropic 在它发布的系统卡中描述了这一事件……",
    "category": "AI"
   },
   {
@@ -662,7 +2032,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "请立即备份您的 Arc 浏览器数据，以免在明天的停用后无法访问",
-   "summary_zh": "",
+   "summary_zh": "迁移到 Dia 很容易，但切换到其他浏览器需要更多的工作。",
    "category": "手机"
   },
   {
@@ -675,7 +2045,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "OpenAI的GPT-6.2 Cyber无需源代码即可发现和修补漏洞",
-   "summary_zh": "",
+   "summary_zh": "OpenAI 发布了 GPT-6.2 Cyber​​，这是一种安全模型，可以发现可利用的缺陷，在没有源代码的情况下修补编译的软件和固件，并尝试绕过自己的修复程序。 OpenAI 表示它击败了……",
    "category": "AI"
   },
   {
@@ -715,7 +2085,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "在欧盟施压后：苹果公司在日本自愿开放iPhone生态系统",
-   "summary_zh": "",
+   "summary_zh": "在屈服于欧盟的压力后，苹果显然希望领先于日本更严格的法规，并正在做出三项改变，以便第三方智能手表和小工具可以……",
    "category": "苹果"
   },
   {
@@ -741,7 +2111,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "现在，您只需描述您希望Google Home执行的操作，即可创建和优化自动化功能。",
-   "summary_zh": "",
+   "summary_zh": "Ask Home 正在接管 Android 和 iOS 上的 Help me create 工具。",
    "category": "互联网"
   },
   {
@@ -754,7 +2124,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Insta360 GO Ultra × Hello Kitty 联名款现享 90 美元优惠，这款 53 克重 4K 相机专为免手持 POV 拍摄而设计",
-   "summary_zh": "",
+   "summary_zh": "樱花粉色、防水、磁性安装",
    "category": "综合"
   },
   {
@@ -845,7 +2215,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "得益于一个 Nvidia 应用设置，我的 RTX 4070 Ti 在从未支持帧生成的游戏中实现了帧生成。",
-   "summary_zh": "",
+   "summary_zh": "这款 Nvidia 切换开关让旧游戏焕发新生",
    "category": "电脑硬件"
   },
   {
@@ -858,7 +2228,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic发布Claude Opus 5.6，对生物学和密码学设有屏蔽",
-   "summary_zh": "",
+   "summary_zh": "Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其两个主要人工智能模型的新版本。它们的成本与所取代的 5.5 型号相同。两者均于周一推出，并采取了保障措施……",
    "category": "AI"
   },
   {
@@ -871,7 +2241,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "iOS 17的“查找”应用新增了我期待已久的便捷功能",
-   "summary_zh": "",
+   "summary_zh": "iOS 27 充满了新功能，其中包括“查找我的”应用程序的一些新功能。对“查找我”的一次升级（自定义共享持续时间）满足了我多年来的一项功能请求。更多…",
    "category": "苹果"
   },
   {
@@ -884,7 +2254,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "GPT-6.2 Cyber 在构建“make-me-root”漏洞利用链方面表现出色",
-   "summary_zh": "",
+   "summary_zh": "模型就是问题和解决方案",
    "category": "安全"
   },
   {
@@ -897,7 +2267,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "周一的Android应用优惠和免费应用：火影忍者、牧场物语、沙丘、Reigns等",
-   "summary_zh": "",
+   "summary_zh": "除了谷歌最新的 Fitbit Air 和 Fitbit Edge 持续降价以来，谷歌 Pixel 11 Pro XL 降价 450 美元，惠普最新的 14 英寸 3K OLED Googlebook 也降价至 450 美元。",
    "category": "手机"
   },
   {
@@ -910,7 +2280,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Violet Phone宣布售价99美元，搭载开源VioletOS，不使用Android或Linux",
-   "summary_zh": "",
+   "summary_zh": "Violet Phone 放弃了 Android、Linux 和传统应用程序商店，转而采用基于 seL4 微内核构建的开源操作系统。它的成本仅为 99 美元，运行在令人惊讶的熟悉的硬件上，而且...",
    "category": "开发者"
   },
   {
@@ -923,7 +2293,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "iPhone 版 X 终于迎来了期待已久的 Liquid Glass 设计改版",
-   "summary_zh": "",
+   "summary_zh": "经过长时间的有限测试，X 终于向 iPhone 上的所有人推出了期待已久的 Liquid Glass 更新。更多…",
    "category": "苹果"
   },
   {
@@ -950,7 +2320,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Meta的Muse AI代理现在可以相互交谈，为您制定计划",
-   "summary_zh": "",
+   "summary_zh": "Meta 推出了 Muse Network，它可以让一个人的 Muse AI 代理与他们信任的人的 Muse 合作，比较日历、转发信息并处理后续事宜。用户选择连接谁...",
    "category": "AI"
   },
   {
@@ -976,7 +2346,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "现在，通过“询问Home”，您可以像与智能设备对话一样与Google Home应用对话",
-   "summary_zh": "",
+   "summary_zh": "这是包括语音助手修复在内的更新的一部分。",
    "category": "互联网"
   },
   {
@@ -989,7 +2359,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "这款互动式3D重现作品让您得以漫步于苹果公司的前两个办公室",
-   "summary_zh": "",
+   "summary_zh": "如果您今天有几分钟的空闲时间，请务必查看这个独立项目，您可以在其中参观 Apple 最初的两间办公室，就像它们在近 50 年前的样子一样。这是详细信息……",
    "category": "苹果"
   },
   {
@@ -1002,7 +2372,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果2026年度产品",
-   "summary_zh": "",
+   "summary_zh": "对于苹果来说，这是重要的一年，蒂姆·库克 (Tim Cook) 换成了约翰·特努斯 (John Ternus)，并发布了一长串新产品。在 2026 年即将结束之际，我们将分享我们精选的 Apple 最佳产品。子…",
    "category": "苹果"
   },
   {
@@ -1015,7 +2385,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Ultrahuman Ring Pro 开箱和上手体验",
-   "summary_zh": "",
+   "summary_zh": "这就是 Ring Pro，它是新扩展的 Ultra human 系列中的旗舰智能戒指。我们之前曾在 2024 年评测过 Ring Air，这款新产品承诺在整个领域进行大量升级……",
    "category": "手机"
   },
   {
@@ -1028,7 +2398,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "这款免费的 Rust 应用无需 Python 即可在本地运行 4B AI 照片放大器",
-   "summary_zh": "",
+   "summary_zh": "无需 Python 设置，无需每月积分，还有更清晰的童年照片",
    "category": "开发者"
   },
   {
@@ -1054,7 +2424,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Mac mini 要小心了：Googlebook mini PC 可能正在开发中",
-   "summary_zh": "",
+   "summary_zh": "Googlebook OS 迷你电脑的第一个证据浮出水面。",
    "category": "电脑硬件"
   },
   {
@@ -1091,8 +2461,8 @@
    "title": "macOS Golden Gate 27.3.1 Released",
    "summary": "",
    "published": "2026-12-21T20:56:46+00:00",
-   "score": 52,
-   "comments": 37,
+   "score": 125,
+   "comments": 75,
    "discuss": "https://news.ycombinator.com/item?id=50997263",
    "lang": "en",
    "title_zh": "macOS Golden Gate 27.3.1 已发布",
@@ -1121,7 +2491,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Apple TV凭借两部新剧首播打破收视纪录",
-   "summary_zh": "",
+   "summary_zh": "Apple TV 已确认，最近的两部首播节目在各自的即兴内容和儿童与家庭内容类别中创下了新的收视率纪录。更多…",
    "category": "苹果"
   },
   {
@@ -1131,8 +2501,8 @@
    "title": "Don't cancel your subscriptions, open-source your traces",
    "summary": "",
    "published": "2026-12-21T20:45:25+00:00",
-   "score": 415,
-   "comments": 114,
+   "score": 760,
+   "comments": 158,
    "discuss": "https://news.ycombinator.com/item?id=50997088",
    "lang": "en",
    "title_zh": "不要取消订阅，将您的跟踪数据开源",
@@ -1145,8 +2515,8 @@
    "title": "GNM – Google's new open-source 3D digital human head engine",
    "summary": "",
    "published": "2026-12-21T20:41:55+00:00",
-   "score": 34,
-   "comments": 7,
+   "score": 84,
+   "comments": 13,
    "discuss": "https://news.ycombinator.com/item?id=50997015",
    "lang": "en",
    "title_zh": "GNM – Google 全新开源 3D 数字人头引擎",
@@ -1162,7 +2532,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Apkudo筹集1.05亿美元，用于通过人工智能跟踪二手手机的历史记录",
-   "summary_zh": "",
+   "summary_zh": "Apkudo 对二手手机和其他设备进行以旧换新计划的测试和评级，已在 MUFG 和 Grotech Ventures 的支持下筹集了 1.05 亿美元资金。它将扩展其人工智能和设备护照，这是……的记录",
    "category": "AI"
   },
   {
@@ -1175,7 +2545,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic的新款Claude模型可以设计3D物体",
-   "summary_zh": "",
+   "summary_zh": "Anthropic 今天发布了 Claude Opus 5.6 和 Sonnet 5.6，这是其用于编码、分析和设计等任务的最新模型。与 Claude Opus 5.5 相比，Anthropic 表示 Claude Opus 5.6 是“实质性的……",
    "category": "AI"
   },
   {
@@ -1188,7 +2558,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "新款Garmin智能手表获得以修复漏洞为主的更新",
-   "summary_zh": "",
+   "summary_zh": "Garmin 软件版本 24.25 已针对该品牌最新的智能手表之一发布。此次稳定更新应该通过一系列错误修复来改善 Approach S72 的用户体验。",
    "category": "安全"
   },
   {
@@ -1201,7 +2571,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "我使用 OpenSCAD 代码设计 3D 打印模型，只需更改一个数字即可调整整个零件的大小",
-   "summary_zh": "",
+   "summary_zh": "让您的设计可供他人调整",
    "category": "开发者"
   },
   {
@@ -1227,7 +2597,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anker的紧凑型100W Nano通用充电器在加拿大上市并提供折扣",
-   "summary_zh": "",
+   "summary_zh": "Anker Nano 通用充电器（四合一、100W、智能显示屏）已在加拿大发布。这款便携式配件目前可享受首发折扣，可在全球 200 多个国家/地区使用……",
    "category": "汽车出行"
   },
   {
@@ -1240,7 +2610,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Meta 推出与 Muse Network 的 AI 代理合作，即将上线 WhatsApp 支持",
-   "summary_zh": "",
+   "summary_zh": "Meta 今天推出了 Muse Network，让你的个人人工智能代理与朋友的 Muse 交谈，找到一个你们都有空吃晚饭的夜晚。更多…",
    "category": "AI"
   },
   {
@@ -1253,7 +2623,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "卡西欧新款平价方形数字手表，配钢制表带，现已在英国上市，售价55英镑",
-   "summary_zh": "",
+   "summary_zh": "卡西欧在英国发布了标准 W-221HD-1AV 手表。这款金属表带数字型号价格相对实惠，具有支持世界时间、多个闹钟和十年电池等功能……",
    "category": "汽车出行"
   },
   {
@@ -1266,7 +2636,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Noah 和 Timex 以 228 美元的价格开放新款黑金月相腕表的预订",
-   "summary_zh": "",
+   "summary_zh": "Noah x Timex 月相腕表第四次发布。该最新版本提供三种配色，与第二代腕表采用相同的更新设计。",
    "category": "科学航天"
   },
   {
@@ -1292,7 +2662,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "2027款雪佛兰索罗德EV的起售价为6.5万美元，除非您想要300多英里的续航里程",
-   "summary_zh": "",
+   "summary_zh": "随着福特 F-150 Lightning 的消失，雪佛兰现在拥有了美国最实惠的全尺寸电动皮卡。但您需要支付更多费用才能让 2027 年 Silverado EV 行驶超过 300 英里。更多…",
    "category": "汽车出行"
   },
   {
@@ -1331,7 +2701,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Google修复了Gemini的隐私漏洞，该漏洞可能让任何观看者都能看到您的聊天标题",
-   "summary_zh": "",
+   "summary_zh": "Gemini 漏洞泄露了聊天标题并启用了假名活动跟踪。",
    "category": "安全"
   },
   {
@@ -1344,7 +2714,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，对模拟功能进行了重大改进",
-   "summary_zh": "",
+   "summary_zh": "适合付费和免费用户的东西。",
    "category": "AI"
   },
   {
@@ -1357,7 +2727,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "我在《光环：周年纪念版》重制版上使用了 DLSS 5，2026 年的重制版根本无法与之匹敌。",
-   "summary_zh": "",
+   "summary_zh": "DLSS 5 让 Halo 的官方重制版显得多余",
    "category": "综合"
   },
   {
@@ -1370,7 +2740,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "OpenAI Voyager首次亮相，用于人工智能辅助芯片设计和“下一代游戏开发”",
-   "summary_zh": "",
+   "summary_zh": "OpenAI 的新 Voyager 计划为精选合作伙伴解锁了 GPT-Ada AI 模型，该模型在芯片设计、游戏开发、机器人等领域都有应用。",
    "category": "AI"
   },
   {
@@ -1383,7 +2753,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果公司请求法院暂停OpenAI反诉的证据披露程序",
-   "summary_zh": "",
+   "summary_zh": "除了要求法院驳回 OpenAI 在其自己的商业秘密盗窃诉讼中的反诉外，苹果还提交了一份单独的动议，要求法院暂停与这些反诉相关的发现……",
    "category": "苹果"
   },
   {
@@ -1409,7 +2779,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "立即更新：iOS 27.3.1 修复了可能被用于攻击的漏洞",
-   "summary_zh": "",
+   "summary_zh": "iOS 27.3.1 和 iPadOS 27.3.1 修复了一个漏洞，Apple 称该漏洞可能被用于对 iOS 27.3 之前的 iOS 版本上的目标个人进行复杂的攻击。 Apple 的安全支持...",
    "category": "安全"
   },
   {
@@ -1435,7 +2805,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "一些三星Galaxy手机会随机播放音乐，用户弄不明白原因何在",
-   "summary_zh": "",
+   "summary_zh": "即使重新启动也只能暂时缓解症状。",
    "category": "手机"
   },
   {
@@ -1448,7 +2818,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "配备扭矩高达150 Nm的Avinox M2S电机、800 Wh电池和碳纤维车架：Revel推出ReRun V2",
-   "summary_zh": "",
+   "summary_zh": "Revel 对 ReRun V2 进行了重大修改。新版本用 Avinox M2S 驱动单元和两倍大小的电池取代了博世 SX 电机和 400 Wh 电池，提供 800 Wh 容量。哦…",
    "category": "电脑硬件"
   },
   {
@@ -1461,7 +2831,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果明年将推出22款以上新产品，以下是即将推出的产品",
-   "summary_zh": "",
+   "summary_zh": "Apple 制定了一份庞大的新产品路线图，据传将于 2027 年推出。以下是明年将推出的所有产品。更多…",
    "category": "苹果"
   },
   {
@@ -1471,8 +2841,8 @@
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "summary": "",
    "published": "2026-12-21T19:52:37+00:00",
-   "score": 245,
-   "comments": 30,
+   "score": 540,
+   "comments": 68,
    "discuss": "https://news.ycombinator.com/item?id=50996047",
    "lang": "en",
    "title_zh": "上传您的代理日志，以加速开源 LLM 研究",
@@ -1488,7 +2858,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Anthropic 通过全新的 Opus 5.6 和 Sonnet 5.6 模型对 Claude 进行了升级，详情请见此处",
-   "summary_zh": "",
+   "summary_zh": "Anthropic 今天发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，重点是编码和设计。 Sonnet 5.6 现在是免费 Claude 用户的默认模型，它的得分超过了之前的 Opus 模式……",
    "category": "AI"
   },
   {
@@ -1498,8 +2868,8 @@
    "title": "Opus 5.6 and Sonnet 5.6",
    "summary": "",
    "published": "2026-12-21T19:36:02+00:00",
-   "score": 837,
-   "comments": 950,
+   "score": 1053,
+   "comments": 1207,
    "discuss": "https://news.ycombinator.com/item?id=50995718",
    "lang": "en",
    "title_zh": "作品 5.6 和十四行诗 5.6",
@@ -1515,7 +2885,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "联想推出新款Legion机械键盘，具有8K轮询率和透明设计",
-   "summary_zh": "",
+   "summary_zh": "联想宣布推出一款带有透明键帽和 8,000 Hz 轮询率的新型机械游戏键盘。这款新键盘被称为 Legion K7 98 MKB，配有专用数字键盘和多功能……",
    "category": "电脑硬件"
   },
   {
@@ -1528,7 +2898,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "MagSafe周一：Anker的折叠式MagGo充电器用一根线即可为所有设备充电",
-   "summary_zh": "",
+   "summary_zh": "为第一季度的工作旅行做准备意味着要准备好 iPhone、Apple Watch 和 AirPods 的充电器，这通常意味着三根电缆和至少两个墙壁插头。 Anker MagGo 三合一可折叠充电器…",
    "category": "苹果"
   },
   {
@@ -1541,7 +2911,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "您的Wi-Fi密码是您家庭网络安全中最不重要的部分",
-   "summary_zh": "",
+   "summary_zh": "你的路由器的管理面板是一个更大的风险",
    "category": "安全"
   },
   {
@@ -1567,7 +2937,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "丹麦是*无人*再购买燃油车的第二个国家",
-   "summary_zh": "",
+   "summary_zh": "丹麦已经实现了 2020 年制定的电动汽车销售目标，目前道路上有 777,000 辆纯电动汽车，并成为第二个几乎没有新增汽油动力私家车销售的国家。",
    "category": "汽车出行"
   },
   {
@@ -1580,7 +2950,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "为什么生物学家预感到人工智能将迎来转折点",
-   "summary_zh": "",
+   "summary_zh": "这个故事最初出现在我们关于人工智能的每周通讯《算法》中。要首先在您的收件箱中收到此类故事，请在此处注册。上周四，Anthropic 发布了 250 多项科学报告……",
    "category": "AI"
   },
   {
@@ -1619,7 +2989,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "OpenAI 在渴望投资回报的企业面前展示实验性模型",
-   "summary_zh": "",
+   "summary_zh": "Altman 和团队声称 GPT-Ada 为芯片设计、布局、GPU 优化、机器人技术等带来了巨大收益",
    "category": "AI"
   },
   {
@@ -1645,7 +3015,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Windows 11 Build 28120.3816 终于解决了蓝牙音频问题",
-   "summary_zh": "",
+   "summary_zh": "微软 2026 年最终的 Windows 11 Insider 版本解决了常见的蓝牙耳机问题，并在假期前为 Windows 搜索提供了一些新技巧。",
    "category": "电脑硬件"
   },
   {
@@ -1658,7 +3028,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "飞利浦N18：新款Android 17智能手机搭载6000毫安时电池和5000万像素摄像头",
-   "summary_zh": "",
+   "summary_zh": "除了 A18 之外，飞利浦还发布了 N18，这是一款价格实惠、规格稍微合理的智能手机。 Android 17 iQOO 智能手机还配备 3.5 毫米音频插孔和 6,000 mAh 电池……",
    "category": "手机"
   },
   {
@@ -1671,7 +3041,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Google Home更新带来重大自动化升级，Nest Cam视频功能改进",
-   "summary_zh": "",
+   "summary_zh": "就在上次更新几天后，Google Home 又推出了另一次更新，对自动化、Nest 修复等进行了重大升级。更多…",
    "category": "互联网"
   },
   {
@@ -1684,7 +3054,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "小米18 Pro和小米18 Pro Max现已在英国上市",
-   "summary_zh": "",
+   "summary_zh": "小米上个月在全球推出了 18 Pro 系列，现在 18 Pro 和 18 Pro Max 在英国上市。 18 Pro 12/256GB 版本起价为 1,199 英镑，12/512GB 型号起价为 1,399 英镑。 …",
    "category": "手机"
   },
   {
@@ -1707,8 +3077,8 @@
    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
    "summary": "",
    "published": "2026-12-21T19:10:16+00:00",
-   "score": 90,
-   "comments": 49,
+   "score": 138,
+   "comments": 86,
    "discuss": "https://news.ycombinator.com/item?id=50995231",
    "lang": "en",
    "title_zh": "Nvidia和SpaceXSI加入前沿模型论坛",
@@ -1828,7 +3198,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "黄仁勋在年终致辞中对Nvidia员工说：“我让你们失望了”",
-   "summary_zh": "",
+   "summary_zh": "黄仁勋在周一的年终报告中告诉英伟达员工“我让你们失望了”，并承诺对公司如何保护其技术进行更严格的控制。纽约时报和彭博社都...",
    "category": "电脑硬件"
   },
   {
@@ -1867,7 +3237,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "EcoFlow DELTA 3 Max储能电源 + 2块模块化太阳能板1229美元，Greenworks雪铲/吹雪机七五折，还有更多优惠",
-   "summary_zh": "",
+   "summary_zh": "EcoFlow 在本周的绿色优惠活动中处于领先地位，推出了全新的 48 小时闪购系列，四款产品可节省高达 1,834 美元，其中包括 2,048Wh DELTA 3 Max Power Station，配备 2x…",
    "category": "汽车出行"
   },
   {
@@ -1880,7 +3250,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Capital One将以9.93亿美元收购Cars.com，以期提前销售汽车贷款",
-   "summary_zh": "",
+   "summary_zh": "第一资本已同意以约 9.93 亿美元现金收购 Cars.com。该交易将一家美国汽车购物网站纳入一家提供汽车贷款的银行。两家公司在一份联合声明中宣布了这项交易……",
    "category": "汽车出行"
   },
   {
@@ -1893,7 +3263,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "任天堂封禁了揭露海拉鲁秘密的《塞尔达传说：时之笛》重制版 YouTube 视频",
-   "summary_zh": "",
+   "summary_zh": "《塞尔达传说：时之笛 2》重制版中存在许多未探索的区域。一位 YouTuber 使用相机模组向林克粉丝展示了神庙围墙和海拉尔极限之外的世界。任天堂提交了一份版权...",
    "category": "游戏"
   },
   {
@@ -1906,7 +3276,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Google 推出了适用于 Android 和 iOS 的 Antigravity 移动应用",
-   "summary_zh": "",
+   "summary_zh": "Google 的反重力应用程序不再是 Googlebook 的专属。",
    "category": "互联网"
   },
   {
@@ -1919,7 +3289,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果发布 macOS Golden Gate 27.3.1，并更新了旧版 macOS [U]",
-   "summary_zh": "",
+   "summary_zh": "就在发布 macOS Golden Gate 27.3 一周后，Apple 现在推出了 macOS 27.3.1，以及三个旧版本 macOS 的安全更新。以下是详细信息。更多…",
    "category": "苹果"
   },
   {
@@ -1984,7 +3354,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果发布 macOS Golden Gate 27.3.1",
-   "summary_zh": "",
+   "summary_zh": "Apple 今天发布了 macOS 27.3.1，这是 macOS 27 操作系统的一个小更新。 macOS 27.3.1 在 Apple 发布 macOS 27.3 一周后发布。苹果表示 macOS 27.3.1 包括安全修复，但没有……",
    "category": "苹果"
   },
   {
@@ -2010,7 +3380,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "这款备受好评的游戏可能很快就会登陆任天堂Switch 2",
-   "summary_zh": "",
+   "summary_zh": "Nintendo Switch 2 上提供的第三方游戏库不断增长，另一款高评价的游戏可能很快就会上市。 《The Alters》于 2025 年针对 PlayStation 5、Xbox 系列发布……",
    "category": "游戏"
   },
   {
@@ -2023,7 +3393,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果发布适用于iPhone的iOS 27.3.1，以下是新功能",
-   "summary_zh": "",
+   "summary_zh": "Apple 今天为 iPhone 用户发布了新的软件更新：iOS 27.3.1。这是新内容。更多…",
    "category": "苹果"
   },
   {
@@ -2036,7 +3406,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "苹果发布iOS 27.3.1，包含安全修复",
-   "summary_zh": "",
+   "summary_zh": "Apple 今天发布了 iOS 27.3.1 和 iPadOS 27.3.1，这是对 iOS 27 和 iPadOS 27 操作系统的小幅更新。这些更新是在 iOS 27.3 和 iPadOS 27.3 发布一周后进行的。据苹果公司称...",
    "category": "苹果"
   },
   {
@@ -2049,7 +3419,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "OpenWrt 25.12.7 - 服务版本",
-   "summary_zh": "",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -2062,7 +3432,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "据报道，小米手机运行iOS 26，AirDrop功能正常",
-   "summary_zh": "",
+   "summary_zh": "小米红米 K90 的实验性 iOS 26 端口现在支持 AirDrop、屏幕录制甚至游戏 Genshin Impact。该项目通过双启动设置保留了 Android。然而，几...",
    "category": "手机"
   },
   {
@@ -2075,7 +3445,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "谷歌确认了支持Android Auto视频应用的车型以及如何进行检查",
-   "summary_zh": "",
+   "summary_zh": "在 Android Auto 上通过 YouTube 推出视频应用程序后，谷歌已经确认了更多详细信息，包括何时预计对特定车辆提供支持，以及为什么您可能还无法使用它……",
    "category": "汽车出行"
   },
   {
@@ -2124,8 +3494,8 @@
    "title": "Git 2.98",
    "summary": "",
    "published": "2026-12-21T18:24:44+00:00",
-   "score": 68,
-   "comments": 14,
+   "score": 146,
+   "comments": 46,
    "discuss": "https://news.ycombinator.com/item?id=50994523",
    "lang": "en",
    "title_zh": "Git 2.98",
@@ -2138,8 +3508,8 @@
    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
    "summary": "",
    "published": "2026-12-21T18:23:27+00:00",
-   "score": 88,
-   "comments": 33,
+   "score": 119,
+   "comments": 45,
    "discuss": "https://news.ycombinator.com/item?id=50994499",
    "lang": "en",
    "title_zh": "牛津发现约翰·勒·卡雷失传的中篇小说，主角为乔治·斯迈利",
@@ -2155,7 +3525,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "三星在CES 2027前预告其下一代电视",
-   "summary_zh": "",
+   "summary_zh": "三星在 CES 之前发布了 27 秒的 The First Look 2027 预告片。该剪辑回顾了该公司的电视历史，并暗示了其计划于 1 月在拉斯维加斯推出的内容……",
    "category": "手机"
   },
   {
@@ -2194,7 +3564,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "卡西欧新款凯夫拉G-Shock飞行员腕表在实拍照片中隐藏了一些惊喜",
-   "summary_zh": "",
+   "summary_zh": "Hodinkee Japan 发布的卡西欧 G-Shock Gravitymaster GWR-B3000SC-1A 的上手照片显示了渲染缺失的细节，例如棕褐色拉环而不是黄色拉环。他们还展示了凯夫拉尔表带如何……",
    "category": "电脑硬件"
   },
   {
@@ -2207,7 +3577,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "宝马最便宜的电动SUV将进行全面升级，续航里程更长，内饰更具高科技感",
-   "summary_zh": "",
+   "summary_zh": "宝马正准备从头开始改造其最小的电动 SUV，引入新电池以实现更大的续航里程、800V 充电，以及采用最新技术的重新设计的内饰。更多的…",
    "category": "汽车出行"
   },
   {
@@ -2233,7 +3603,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "一位极右翼英雄于周末在亚利桑那州崭露头角。他不是JD·万斯",
-   "summary_zh": "",
+   "summary_zh": "在凤凰城举行的“美国转折点”年度聚会上，许多成员向万斯发出嘘声，并拥抱前特朗普助手约翰·麦肯蒂作为他们的 2028 年“黑马”候选人。",
    "category": "综合"
   },
   {
@@ -2259,7 +3629,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "三星新任移动业务负责人希望首先关注现有的Galaxy用户",
-   "summary_zh": "",
+   "summary_zh": "三星有一位新负责人负责其移动部门，在一封新信中，Won-Joon Choi 概述了主要针对现有 Galaxy 用户的未来愿景。更多…",
    "category": "手机"
   },
   {
@@ -2272,7 +3642,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Proton围绕隐私打造了一款翻译工具，但苹果仍具有一大优势",
-   "summary_zh": "",
+   "summary_zh": "Proton 刚刚推出了 Proton Translate，这是一款免费、注重隐私的 Apple 翻译应用程序的替代品，支持 75 种语言。这几乎是苹果应用程序支持数量的四倍。当它来时…",
    "category": "苹果"
   },
   {
@@ -2285,7 +3655,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Jolla smartPad是一款搭载Sailfish OS的平板电脑，配备8.4英寸AMOLED屏幕……以及可选的7英寸电子墨水屏",
-   "summary_zh": "",
+   "summary_zh": "Jolla smartPad 是一款 8.4 英寸平板电脑，配备 2304 x 1440 像素、120 Hz AMOLED 显示屏、MediaTek MT8875 处理器、16GB RAM 和 256GB 存储空间。但这些并不是这款产品的特点……",
    "category": "电脑硬件"
   },
   {
@@ -2311,7 +3681,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Google信息开始警告用户，他们很快将失去每个聊天的RCS切换功能",
-   "summary_zh": "",
+   "summary_zh": "该警告是在我们首次在 APK 拆解中发现该警告大约两个月后发出的。",
    "category": "互联网"
   },
   {
@@ -2324,7 +3694,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "一款搭载令人惊喜的芯片组的新款Moto G出现在Geekbench上",
-   "summary_zh": "",
+   "summary_zh": "Moto G67于一月推出，搭载天玑6300芯片组，一周年即将到来。因此，您自然可能想知道我们什么时候应该看到继任者。瓦…",
    "category": "电脑硬件"
   },
   {
@@ -2334,8 +3704,8 @@
    "title": "Google Antigravity on Android and iOS",
    "summary": "",
    "published": "2026-12-21T17:48:14+00:00",
-   "score": 319,
-   "comments": 111,
+   "score": 408,
+   "comments": 144,
    "discuss": "https://news.ycombinator.com/item?id=50994007",
    "lang": "en",
    "title_zh": "Android 和 iOS 版 Google Antigravity",
@@ -2351,7 +3721,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "索尼HT-A5000杜比全景声回音壁在百思买半价促销",
-   "summary_zh": "",
+   "summary_zh": "索尼 HT-A5000 5.1.2 声道杜比全景声条形音箱在百思买 (Best Buy) 降至 499.99 美元，是平时价格 999.99 美元的一半。",
    "category": "游戏"
   },
   {
@@ -2377,7 +3747,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "从$24.99降至$2.49：生存冒险游戏现已在Steam上享受九折优惠",
-   "summary_zh": "",
+   "summary_zh": "交易 | 《生存主义者》由 Team17 开发和发行，故事发生在程序生成的岛屿上。目标很简单：收集资源并在众多危险中生存，无论是单独还是合作……",
    "category": "游戏"
   },
   {
@@ -2416,7 +3786,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "在“有时您只想用烤面包机烤面包”的新闻中，微软为Windows搜索添加了计算器功能",
-   "summary_zh": "",
+   "summary_zh": "微软的实验性搜索现在可以计算、转换单位、启动 VPN 等",
    "category": "互联网"
   },
   {
@@ -2429,7 +3799,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Acemagic新款Retro 5迷你电脑在亚马逊已降价200美元",
-   "summary_zh": "",
+   "summary_zh": "Acemagic 的 Retro X5 迷你电脑是对 NES 的怀旧致敬，但内部配备了一些非常强大的硬件。",
    "category": "电脑硬件"
   },
   {
@@ -2491,8 +3861,8 @@
    "title": "Pi Roam",
    "summary": "",
    "published": "2026-12-21T17:05:56+00:00",
-   "score": 625,
-   "comments": 183,
+   "score": 739,
+   "comments": 211,
    "discuss": "https://news.ycombinator.com/item?id=50993391",
    "lang": "en",
    "title_zh": "Pi Roam",
@@ -2577,7 +3947,7 @@
    "title": "google/GNM（Python）",
    "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 1826,
+   "score": 1839,
    "lang": "en",
    "title_zh": "google/GNM（Python）",
    "summary_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
@@ -2590,7 +3960,7 @@
    "title": "HKUDS/Vibe-Trading（Python）",
    "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 302,
+   "score": 311,
    "lang": "en",
    "title_zh": "HKUDS/Vibe-Trading（Python）",
    "summary_zh": "“Vibe-Trading：您的个人交易代理”",
@@ -2603,7 +3973,7 @@
    "title": "NVIDIA/garak（Python）",
    "summary": "the LLM vulnerability scanner",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 647,
+   "score": 678,
    "lang": "en",
    "title_zh": "NVIDIA/garak（Python）",
    "summary_zh": "LLM漏洞扫描器",
@@ -2616,7 +3986,7 @@
    "title": "scenario-labs/skills（Python）",
    "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus e…",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 102,
+   "score": 115,
    "lang": "en",
    "title_zh": "scenario-labs/skills（Python）",
    "summary_zh": "从任何 AI 代理处获取可用于生产的图像、视频、音频和 3D：在支出前选择正确型号、价格的技能，并通过场景 MCP 保持角色和品牌一致，再加上 e...",
@@ -2629,7 +3999,7 @@
    "title": "affaan-m/ECC（JavaScript）",
    "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 605,
+   "score": 616,
    "lang": "en",
    "title_zh": "affaan-m/ECC（JavaScript）",
    "summary_zh": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
@@ -2642,7 +4012,7 @@
    "title": "HuskerMinion/techo5（Go）",
    "summary": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-t…",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 158,
+   "score": 159,
    "lang": "en",
    "title_zh": "HuskerMinion/techo5（Go）",
    "summary_zh": "Echo Show 5 第一代和第二代的开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地 Home Assistant 语音卫星配有自己的触摸屏、设备唤醒词、SSH 和 A/B 无线网络……",
@@ -2668,7 +4038,7 @@
    "title": "deepseek-ai/3FS（C++）",
    "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 482,
+   "score": 396,
    "lang": "en",
    "title_zh": "deepseek-ai/3FS（C++）",
    "summary_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
@@ -2681,7 +4051,7 @@
    "title": "ZhuLinsen/daily_stock_analysis（Python）",
    "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-fr…",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 110,
+   "score": 137,
    "lang": "en",
    "title_zh": "ZhuLinsen/daily_stock_analysis（Python）",
    "summary_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-fr…",
@@ -2694,7 +4064,7 @@
    "title": "MengTo/Skills（HTML）",
    "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 550,
+   "score": 505,
    "lang": "en",
    "title_zh": "MengTo/Skills（HTML）",
    "summary_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
@@ -3363,5 +4733,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-22T07:33:10+08:00"
+ "updated": "2026-12-22T12:10:12+08:00"
 }

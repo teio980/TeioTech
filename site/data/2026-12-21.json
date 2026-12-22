@@ -21,8 +21,8 @@
    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "summary": "",
    "published": "2026-12-21T15:50:02+00:00",
-   "score": 252,
-   "comments": 82,
+   "score": 286,
+   "comments": 87,
    "discuss": "https://news.ycombinator.com/item?id=50992330",
    "lang": "en",
    "title_zh": "Skills.sh 上的 4k 恶意代理技能提供了 Windows 信息窃取者",
@@ -1432,8 +1432,8 @@
    "title": "OpenAI Voyager",
    "summary": "",
    "published": "2026-12-21T13:58:01+00:00",
-   "score": 499,
-   "comments": 368,
+   "score": 573,
+   "comments": 400,
    "discuss": "https://news.ycombinator.com/item?id=50990681",
    "lang": "en",
    "title_zh": "OpenAI Voyager",
@@ -1446,8 +1446,8 @@
    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
    "summary": "",
    "published": "2026-12-21T13:56:21+00:00",
-   "score": 315,
-   "comments": 145,
+   "score": 349,
+   "comments": 163,
    "discuss": "https://news.ycombinator.com/item?id=50990663",
    "lang": "en",
    "title_zh": "GPT‑Ada 帮助物理学家在数十年历史的问题上取得进展",
@@ -1851,8 +1851,8 @@
    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
    "summary": "",
    "published": "2026-12-21T12:54:46+00:00",
-   "score": 300,
-   "comments": 117,
+   "score": 338,
+   "comments": 132,
    "discuss": "https://news.ycombinator.com/item?id=50989948",
    "lang": "en",
    "title_zh": "研究发现大脑几乎立即适应机器人的“第三拇指”",
@@ -3617,6 +3617,20 @@
    "title_zh": "读书与闲聊：特里·普拉切特短篇《死神与哲学家》，录音笔VOL.851",
    "summary_zh": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
    "category": "游戏"
+  },
+  {
+   "id": "33574f69e792",
+   "source": "Hacker News",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "summary": "",
+   "published": "2026-12-21T08:55:01+00:00",
+   "score": 32,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=50987780",
+   "lang": "en",
+   "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
+   "category": "开发者"
   },
   {
    "id": "67132d0324c9",
@@ -5584,7 +5598,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Readwise 书籍",
-   "summary_zh": "",
+   "summary_zh": "在一个美丽的地方购买、阅读和跟踪您的所有书籍关联",
    "category": "新产品"
   },
   {
@@ -6967,6 +6981,20 @@
    "category": "苹果"
   },
   {
+   "id": "257d7ee4fd5e",
+   "source": "Hacker News",
+   "url": "https://github.com/vjeux/slean",
+   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "summary": "",
+   "published": "2026-12-20T22:13:35+00:00",
+   "score": 22,
+   "comments": 7,
+   "discuss": "https://news.ycombinator.com/item?id=50982424",
+   "lang": "en",
+   "title_zh": "slean：一个更快、更简单、可以正常工作的 Lean 4 工具链",
+   "category": "综合"
+  },
+  {
    "id": "9e38ed5291cb",
    "source": "XDA",
    "url": "https://www.xda-developers.com/reduce-ads-on-pixel-phone/",
@@ -7360,6 +7388,19 @@
    "category": "AI"
   },
   {
+   "id": "b47bdf594699",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/lomra",
+   "title": "Lomra",
+   "summary": "Local-first AI canvas for image, video, and 3D workflows Discussion | Link",
+   "published": "2026-12-20T19:49:21+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "洛姆拉",
+   "summary_zh": "用于图像、视频和 3D 工作流程的本地优先 AI 画布链接",
+   "category": "新产品"
+  },
+  {
    "id": "8b6b5bb33344",
    "source": "Engadget",
    "url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
@@ -7497,7 +7538,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 1919,
+   "score": 1926,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -7510,7 +7551,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 791,
+   "score": 793,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -8500,5 +8541,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-22T07:33:10+08:00"
+ "updated": "2026-12-22T12:10:12+08:00"
 }
