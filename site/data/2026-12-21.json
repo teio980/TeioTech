@@ -15,6 +15,19 @@
    "category": "苹果"
   },
   {
+   "id": "b0f2fe518726",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/matty-2",
+   "title": "Matty",
+   "summary": "Open-source chat client for desktop and web Discussion | Link",
+   "published": "2026-12-21T15:56:52+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "马蒂",
+   "summary_zh": "适用于桌面和 Web 的开源聊天客户端链接",
+   "category": "开发者"
+  },
+  {
    "id": "515dc3851df4",
    "source": "Hacker News",
    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
@@ -183,6 +196,19 @@
    "title_zh": "购买 TCL NXTPAPER 11 Plus 可节省 130 美元，包括手写笔和保护套",
    "summary_zh": "TCL NXTPAPER 11 Plus 在亚马逊上现价 239.97 美元，含手写笔和翻盖保护套。",
    "category": "手机"
+  },
+  {
+   "id": "5e961cd01fed",
+   "source": "机核",
+   "url": "https://www.gcores.com/radios/223831",
+   "title": "奇幻|哈利波特剧版映前预热（刻梦回归）",
+   "summary": "哈利波特剧版即将上线，本期节目没停在剧情八卦，而是把魔法世界当成一面镜子照向现实科技：霍格沃茨一边屏蔽麻瓜信号，一边悄悄用上蒸汽火车和灯罩；纯血统对麻瓜物品的排斥，像极了今天面对新技术时的保守心态。主播随后把AI与魔法逐条对照——魔法能直接改变现实，AI却仍困在虚拟世界，缺的正是对物理世界的理解；又借一部科幻小说设想知识被少数人垄断的未来。奇幻迷、科幻迷，以及好奇AI走向的人，都值得戴耳机听一期。…",
+   "published": "2026-12-21T15:36:21+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "奇幻|哈利波特剧版映前预热（刻梦回归）",
+   "summary_zh": "哈利波特剧版即将上线，本期节目没停在剧情八卦，而是把魔法世界当成一面镜子照向现实科技：霍格沃茨一边屏蔽麻瓜信号，一边悄悄用上蒸汽火车和灯罩；纯血统对麻瓜物品的排斥，像极了今天面对新技术时的保守心态。主播随后把AI与魔法逐条对照——魔法能直接改变现实，AI却仍困在虚拟世界，缺的正是对物理世界的理解；又借一部科幻小说设想知识被少数人垄断的未来。奇幻迷、科幻迷，以及好奇AI走向的人，都值得戴耳机听一期。…",
+   "category": "游戏"
   },
   {
    "id": "16f982fa064b",
@@ -626,6 +652,19 @@
    "title_zh": "双重数据泄露导致数百万客户数据泄露后，美国各州从 AT&T 获得了 5900 万美元的赔偿",
    "summary_zh": "TechCrunch 报道 2024 年发生的两起 AT&T 数据泄露事件之一后，约 43 名美国总检察长为消费者获得了数百万美元的赔偿。",
    "category": "安全"
+  },
+  {
+   "id": "69d276b38b4d",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/gpt-ada",
+   "title": "GPT-Ada",
+   "summary": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
+   "published": "2026-12-21T14:55:25+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "GPT-阿达",
+   "summary_zh": "OpenAI 芯片、代码和机器人的新前沿模型 讨论 |链接",
+   "category": "AI"
   },
   {
    "id": "1b2587c31743",
@@ -1701,6 +1740,19 @@
    "category": "AI"
   },
   {
+   "id": "00cbcabcc8c8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/t3-air",
+   "title": "T3 Air",
+   "summary": "Free cloud agents for T3 Code Discussion | Link",
+   "published": "2026-12-21T13:17:55+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "T3航空",
+   "summary_zh": "T3 代码讨论的免费云代理 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "fa1f88bb4fc3",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/045/372.htm",
@@ -2369,6 +2421,20 @@
    "category": "AI"
   },
   {
+   "id": "434a5cd41073",
+   "source": "Hacker News",
+   "url": "https://hitogata.neocities.org/Logo",
+   "title": "I'm in Love with the Logo",
+   "summary": "",
+   "published": "2026-12-21T12:00:13+00:00",
+   "score": 39,
+   "comments": 6,
+   "discuss": "https://news.ycombinator.com/item?id=50989360",
+   "lang": "en",
+   "title_zh": "我爱上了这个标志",
+   "category": "综合"
+  },
+  {
    "id": "590a5bff973c",
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
@@ -2549,6 +2615,19 @@
    "title_zh": "欧洲制造：Polaroid Go 将于 2027 年开始在波兰制造",
    "summary_zh": "宝丽来预计最早将于 2027 年开始在欧洲生产相机，首先是紧凑型宝丽来 Go。该公司正在波兰开设第一家自己的相机工厂，因此它不会……",
    "category": "电脑硬件"
+  },
+  {
+   "id": "96e12507b731",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/flytrap-2",
+   "title": "Flytrap",
+   "summary": "The open-source firewall for AI hacking agents Discussion | Link",
+   "published": "2026-12-21T11:48:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "捕蝇草",
+   "summary_zh": "The open-source firewall for AI hacking agents Discussion |链接",
+   "category": "AI"
   },
   {
    "id": "a662f36c2a9c",
@@ -3017,6 +3096,20 @@
    "title_zh": "这周你在做什么？",
    "summary_zh": "这周你在做什么？欢迎分享！请记住，什么都不做也可以。",
    "category": "开发者"
+  },
+  {
+   "id": "94dd0b5f18bf",
+   "source": "Hacker News",
+   "url": "https://www.virtu.is/p/simulated-violin",
+   "title": "Simulated Violin",
+   "summary": "",
+   "published": "2026-12-21T10:33:00+00:00",
+   "score": 18,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=50988579",
+   "lang": "en",
+   "title_zh": "模拟小提琴",
+   "category": "综合"
   },
   {
    "id": "5038506d0040",
@@ -3625,8 +3718,8 @@
    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
    "summary": "",
    "published": "2026-12-21T08:55:01+00:00",
-   "score": 32,
-   "comments": 1,
+   "score": 198,
+   "comments": 34,
    "discuss": "https://news.ycombinator.com/item?id=50987780",
    "lang": "en",
    "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
@@ -6406,6 +6499,20 @@
    "category": "AI"
   },
   {
+   "id": "3799ba74c692",
+   "source": "Hacker News",
+   "url": "https://bucket.colo.to/mcc.pdf",
+   "title": "From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]",
+   "summary": "",
+   "published": "2026-12-20T23:48:41+00:00",
+   "score": 10,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=50983190",
+   "lang": "en",
+   "title_zh": "从现代炼金术到新文艺复兴 – MCC (1986) [pdf]",
+   "category": "综合"
+  },
+  {
    "id": "1882f7137ce3",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/044/857.htm",
@@ -7538,7 +7645,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 1926,
+   "score": 1932,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -7551,7 +7658,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 793,
+   "score": 803,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -8541,5 +8648,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-22T12:10:12+08:00"
+ "updated": "2026-12-22T19:39:51+08:00"
 }
