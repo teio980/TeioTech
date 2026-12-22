@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-22T19:39:51+08:00",
+ "updated": "2026-12-23T02:18:09+08:00",
  "dates": [
   {
+   "date": "2026-12-23",
+   "count": 78
+  },
+  {
    "date": "2026-12-22",
-   "count": 613
+   "count": 821
   },
   {
    "date": "2026-12-21",
-   "count": 662
+   "count": 664
   },
   {
    "date": "2026-12-20",
@@ -149,15 +153,15 @@
   },
   "极客公园": {
    "count": 0,
-   "error": "ConnectTimeout: timed out"
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.geekpark.net/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   "雷锋网": {
    "count": 20,
    "error": null
   },
   "量子位": {
-   "count": 0,
-   "error": "ConnectTimeout: timed out"
+   "count": 10,
+   "error": null
   },
   "InfoQ中文": {
    "count": 20,
@@ -176,7 +180,7 @@
    "error": null
   },
   "GitHub Trending": {
-   "count": 21,
+   "count": 20,
    "error": null
   },
   "Product Hunt": {

@@ -614,6 +614,20 @@
    "category": "游戏"
   },
   {
+   "id": "adab85d47571",
+   "source": "Hacker News",
+   "url": "https://www.strandmark.net/noquant.html",
+   "title": "Quantifier Elimination",
+   "summary": "",
+   "published": "2026-12-21T14:58:50+00:00",
+   "score": 46,
+   "comments": 8,
+   "discuss": "https://news.ycombinator.com/item?id=50991524",
+   "lang": "en",
+   "title_zh": "量词消去",
+   "category": "综合"
+  },
+  {
    "id": "967d79308374",
    "source": "The Next Web",
    "url": "https://thenextweb.com/news/check-point-sase-retire-corporate-vpn-zero-trust",
@@ -3104,8 +3118,8 @@
    "title": "Simulated Violin",
    "summary": "",
    "published": "2026-12-21T10:33:00+00:00",
-   "score": 18,
-   "comments": 3,
+   "score": 178,
+   "comments": 38,
    "discuss": "https://news.ycombinator.com/item?id=50988579",
    "lang": "en",
    "title_zh": "模拟小提琴",
@@ -3718,8 +3732,8 @@
    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
    "summary": "",
    "published": "2026-12-21T08:55:01+00:00",
-   "score": 198,
-   "comments": 34,
+   "score": 302,
+   "comments": 53,
    "discuss": "https://news.ycombinator.com/item?id=50987780",
    "lang": "en",
    "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
@@ -7075,6 +7089,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "4af2a7a786be",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
+   "title": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+   "summary": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundred…",
+   "published": "2026-12-20T22:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "周日调查：您希望在这个节日季拆开什么礼物？",
+   "summary_zh": "",
+   "category": "汽车出行"
+  },
+  {
    "id": "257666be61b1",
    "source": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
@@ -8648,5 +8675,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-22T19:39:51+08:00"
+ "updated": "2026-12-23T02:18:09+08:00"
 }
