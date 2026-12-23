@@ -21,8 +21,8 @@
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "summary": "",
    "published": "2026-12-22T15:58:09+00:00",
-   "score": 1343,
-   "comments": 272,
+   "score": 1509,
+   "comments": 309,
    "discuss": "https://news.ycombinator.com/item?id=51008586",
    "lang": "en",
    "title_zh": "Mistral Discovery：尖端人工智能掌握在科学家手中",
@@ -67,6 +67,20 @@
    "lang": "en",
    "title_zh": "Show HN：原生 macOS Immich 应用",
    "category": "苹果"
+  },
+  {
+   "id": "eb128fb23135",
+   "source": "Hacker News",
+   "url": "https://random.earth/",
+   "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+   "summary": "",
+   "published": "2026-12-22T15:53:07+00:00",
+   "score": 25,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51008513",
+   "lang": "en",
+   "title_zh": "Show HN：随机地球 – 旋转地球仪并放大地球上的随机位置",
+   "category": "综合"
   },
   {
    "id": "3dfe165e1bdc",
@@ -374,8 +388,8 @@
    "title": "Ask HN: Best book you read in 2026?",
    "summary": "",
    "published": "2026-12-22T15:24:53+00:00",
-   "score": 252,
-   "comments": 398,
+   "score": 411,
+   "comments": 570,
    "discuss": "https://news.ycombinator.com/item?id=51008021",
    "lang": "en",
    "title_zh": "问 HN：2026 年你读过的最好的书是什么？",
@@ -1437,6 +1451,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "d2823e902de6",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/speechless-2",
+   "title": "Speechless",
+   "summary": "Silent dictation with just your Mac’s camera Discussion | Link",
+   "published": "2026-12-22T13:45:16+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "无语",
+   "summary_zh": "只需使用 Mac 相机即可进行无声听写链接",
+   "category": "新产品"
+  },
+  {
    "id": "7aa919ddfcae",
    "source": "Engadget",
    "url": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
@@ -1892,6 +1919,19 @@
    "title_zh": "在苹果产品价格普遍上涨的一年里，AirPods 5令人惊喜地以更低的价格提供了更多功能",
    "summary_zh": "今年是苹果客户真正感受到 RAM 末日的一年，iPhone、Mac、iPad 多次涨价，甚至 Apple TV 和 HomePod 系列也出现大幅涨价。何…",
    "category": "苹果"
+  },
+  {
+   "id": "15595dc74a94",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hnpeek",
+   "title": "HNPeek",
+   "summary": "A friendlier way to read Hacker News’s comment section Discussion | Link",
+   "published": "2026-12-22T12:57:08+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "汉普克",
+   "summary_zh": "以更友好的方式阅读 Hacker News 的评论部分链接",
+   "category": "新产品"
   },
   {
    "id": "87a1225ed45e",
@@ -2502,6 +2542,19 @@
    "title_zh": "《亚瑟王：骑士传说》焕然一新：黑暗奇幻RPG首次降价至2美元以下",
    "summary_zh": "交易 |受污染的圣杯：征服是基于亚瑟王的传说。然而，那些期待圆桌骑士和传奇之剑 Excalibur 的人可能会感到惊讶。 RPG 提供了它自己的……",
    "category": "电脑硬件"
+  },
+  {
+   "id": "1f0e0419a389",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/starship-tracker",
+   "title": "Starship Tracker",
+   "summary": "See where SpaceX's Starship is and replay every flight Discussion | Link",
+   "published": "2026-12-22T11:56:36+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "星舰追踪器",
+   "summary_zh": "查看 SpaceX 星际飞船的位置并重播每次飞行链接",
+   "category": "新产品"
   },
   {
    "id": "9d8cbdf8c407",
@@ -3161,6 +3214,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "26ceb9041f3a",
+   "source": "Hacker News",
+   "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+   "title": "WebAssembly components define a canonical ABI for cross-language values",
+   "summary": "",
+   "published": "2026-12-22T10:58:09+00:00",
+   "score": 41,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=51004801",
+   "lang": "en",
+   "title_zh": "WebAssembly 组件为跨语言值定义规范的 ABI",
+   "category": "综合"
+  },
+  {
    "id": "d6f4a20df406",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Entry-level-Android-smartphone-with-120-Hz-display-6000-mAh-battery-and-microSD-support-arrives-on-shelves.1485383.0.html",
@@ -3654,6 +3721,19 @@
    "title_zh": "GTA 6 在 Steam Deck 上的运行速度高达 45 FPS – 有所妥协，但本质上",
    "summary_zh": "Steam Deck 推出近五年后，仍然有一些惊喜。 As a recent gameplay video demonstrates, GTA 6 can run natively on Valve's handheld at up to 45 FPS – albeit…",
    "category": "游戏"
+  },
+  {
+   "id": "8cfb14e5c7d1",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/musicxml-singer",
+   "title": "MusicXML Singer",
+   "summary": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
+   "published": "2026-12-22T10:03:41+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "音乐XML歌手",
+   "summary_zh": "聆听您或您的 AI 代理演唱的每个合唱部分链接",
+   "category": "AI"
   },
   {
    "id": "fd75f56abdc9",
@@ -5065,6 +5145,19 @@
    "title_zh": "Blurams HelioCam 360 4G LTE 安全摄像头免费提供关键功能",
    "summary_zh": "Blurams HelioCam 360 4G LTE 安防摄像头提供 2.5K 视频录制、AI 检测和太阳能供电操作，无需 Wi-Fi。售价 199 美元，包含终身免费 4G 服务（60 分钟）",
    "category": "安全"
+  },
+  {
+   "id": "ec413ad029a6",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/playyy",
+   "title": "Playyy",
+   "summary": "Create editable designs, decks & sites on one AI canvas Discussion | Link",
+   "published": "2026-12-22T07:01:36+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Playyy",
+   "summary_zh": "在一张 AI 画布上创建可编辑的设计、平台和网站链接",
+   "category": "新产品"
   },
   {
    "id": "5510ddbcbedd",
@@ -7391,6 +7484,20 @@
    "category": "游戏"
   },
   {
+   "id": "4e44f3c8bdcc",
+   "source": "Hacker News",
+   "url": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
+   "title": "Curling Particles – Procedural GPU Patterns",
+   "summary": "",
+   "published": "2026-12-21T23:23:01+00:00",
+   "score": 11,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=50999095",
+   "lang": "en",
+   "title_zh": "卷曲粒子 – 程序 GPU 模式",
+   "category": "电脑硬件"
+  },
+  {
    "id": "484b8c16d14b",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8248578.html",
@@ -7841,8 +7948,8 @@
    "title": "New York governor vetoes threat to the open web",
    "summary": "",
    "published": "2026-12-21T22:11:36+00:00",
-   "score": 338,
-   "comments": 91,
+   "score": 458,
+   "comments": 114,
    "discuss": "https://news.ycombinator.com/item?id=50998293",
    "lang": "en",
    "title_zh": "纽约州州长否决对开放网络的威胁",
@@ -10743,6 +10850,19 @@
    "category": "游戏"
   },
   {
+   "id": "5844909b7fb4",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/mistral-7b",
+   "title": "Mistral 5",
+   "summary": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
+   "published": "2026-12-21T16:03:01+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "米斯特拉尔5号",
+   "summary_zh": "适用于代理和编码工作负载的开放权重前沿模型链接",
+   "category": "AI"
+  },
+  {
    "id": "711e0e9e0274",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/HP-Omen-Transcend-14-mini-gaming-laptop-leaks-with-ARM-chip.1485390.0.html",
@@ -10821,5 +10941,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-23T11:28:50+08:00"
+ "updated": "2026-12-23T18:46:48+08:00"
 }

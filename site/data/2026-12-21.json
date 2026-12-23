@@ -5821,11 +5821,12 @@
    "title": "We're probably looking at the end of running \"stable versions\"",
    "summary": "Comments",
    "published": "2026-12-21T02:13:03+00:00",
-   "score": null,
+   "score": 91,
    "lang": "en",
    "title_zh": "我们可能正在考虑运行“稳定版本”的结束",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 56
   },
   {
    "id": "305e0e084d57",
@@ -8728,5 +8729,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-23T11:28:50+08:00"
+ "updated": "2026-12-23T18:46:48+08:00"
 }
