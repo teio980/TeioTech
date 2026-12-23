@@ -341,6 +341,20 @@
    "category": "汽车出行"
   },
   {
+   "id": "fa9c92b54aa5",
+   "source": "Hacker News",
+   "url": "https://github.com/rdaum/rekursiv",
+   "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+   "summary": "",
+   "published": "2026-12-21T15:17:50+00:00",
+   "score": 12,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=50991783",
+   "lang": "en",
+   "title_zh": "用 FPGA 重建 20 世纪 80 年代“Rekursiv”面向对象计算机",
+   "category": "综合"
+  },
+  {
    "id": "f685f654e839",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
@@ -3870,6 +3884,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "abcce2d4a5c4",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/pitchpop",
+   "title": "PitchPop",
+   "summary": "Real-time vocal pitch monitor & 98 guided singing lessons Discussion | Link",
+   "published": "2026-12-21T08:09:23+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "流行音乐",
+   "summary_zh": "实时音高监控和 98 个指导歌唱课程讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "563a39880d77",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/openai-internal-model-rogue-wrote-poetry-raised-daughter-model-threw-wedding-3748585/",
@@ -4171,6 +4198,19 @@
    "title_zh": "Khadas Mind Pro 迷你主机 388H + 96GB 版国行预售，到手价 28499 元",
    "summary_zh": "IT之家 12 月 21 日消息，Khadas 今日启动 Mind Pro 迷你主机高配预售。其包含英特尔酷睿 Ultra X9 处理器 388H、96GB LPDDR5X-9600 内存、2TB M.2 PCIe Gen4 SSD 存储， 预售价 28,499 元 。 作为参考，该配置在本月初的海外预售价为 3,799 美元 （IT之家注：现汇率约合 25,485 元人民币） ；Mind Pro…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "9992cca91e9a",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/pointy-3",
+   "title": "Pointy",
+   "summary": "Point at anything on your Mac and ask Claude or ChatGPT Discussion | Link",
+   "published": "2026-12-21T07:15:09+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "尖尖的",
+   "summary_zh": "指向 Mac 上的任何内容并询问 Claude 或 ChatGPT 讨论 |链接",
+   "category": "AI"
   },
   {
    "id": "7b6bac62cf50",
@@ -7685,7 +7725,7 @@
    "title": "Leonxlnx/cinetic（TypeScript）",
    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 1932,
+   "score": 1949,
    "lang": "en",
    "title_zh": "Leonxlnx/cinetic（TypeScript）",
    "summary_zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
@@ -7698,7 +7738,7 @@
    "title": "fastrepl/anarlog（Rust）",
    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "published": "2026-12-20T18:55:28+00:00",
-   "score": 803,
+   "score": 802,
    "lang": "en",
    "title_zh": "fastrepl/anarlog（Rust）",
    "summary_zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
@@ -8688,5 +8728,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-23T07:22:25+08:00"
+ "updated": "2026-12-23T11:28:50+08:00"
 }
