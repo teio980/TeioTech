@@ -1124,6 +1124,19 @@
    "category": "苹果"
   },
   {
+   "id": "a580ceccb67c",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+   "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+   "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+   "published": "2026-12-22T14:12:21+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "“变态眼镜”只是可穿戴监控噩梦的开始",
+   "summary_zh": "公司正在努力让智能眼镜不那么令人毛骨悚然。但它们并不是唯一记录你周围一切的设备。",
+   "category": "综合"
+  },
+  {
    "id": "67dc47954c5b",
    "source": "The Verge",
    "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
@@ -2089,6 +2102,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "c2a5d2cb26ce",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/perplexity-ai",
+   "title": "Perplexity Search API",
+   "summary": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
+   "published": "2026-12-22T12:40:21+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "困惑度搜索 API",
+   "summary_zh": "快速网络搜索 AI 代理，基于 100B+ 文档重建链接",
+   "category": "开发者"
+  },
+  {
    "id": "9b98f6c1c5d1",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/045/936.htm",
@@ -2724,7 +2750,7 @@
    "title": "NVIDIA/NOCA（Python）",
    "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 2518,
+   "score": 2976,
    "lang": "en",
    "title_zh": "NVIDIA/NOCA（Python）",
    "summary_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
@@ -2750,7 +2776,7 @@
    "title": "google/skills（Python）",
    "summary": "Agent Skills for Google products and technologies",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 117,
+   "score": 430,
    "lang": "en",
    "title_zh": "google/skills（Python）",
    "summary_zh": "Google 产品和技术的代理技能",
@@ -2763,7 +2789,7 @@
    "title": "alibaba/open-code-review（Go）",
    "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,…",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 63,
+   "score": 419,
    "lang": "en",
    "title_zh": "alibaba/open-code-review（Go）",
    "summary_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，...",
@@ -2776,7 +2802,7 @@
    "title": "twbs/bootstrap（JavaScript）",
    "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 22,
+   "score": 310,
    "lang": "en",
    "title_zh": "twbs/bootstrap（JavaScript）",
    "summary_zh": "最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。",
@@ -2789,7 +2815,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 432,
+   "score": 1255,
    "lang": "en",
    "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
@@ -2802,7 +2828,7 @@
    "title": "earendil-works/pi（TypeScript）",
    "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 321,
+   "score": 534,
    "lang": "en",
    "title_zh": "earendil-works/pi（TypeScript）",
    "summary_zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
@@ -2815,7 +2841,7 @@
    "title": "Jakubantalik/transitions.dev（HTML）",
    "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 127,
+   "score": 495,
    "lang": "en",
    "title_zh": "Jakubantalik/transitions.dev（HTML）",
    "summary_zh": "UI 动作代理，一个包含 43 多个精心制作的过渡的库，是一项适合您的工作流程的技能。",
@@ -2828,7 +2854,7 @@
    "title": "vitejs/vite（TypeScript）",
    "summary": "Next generation frontend tooling. It's fast!",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 42,
+   "score": 291,
    "lang": "en",
    "title_zh": "vitejs/vite（TypeScript）",
    "summary_zh": "下一代前端工具。速度很快！",
@@ -2841,7 +2867,7 @@
    "title": "hacksider/Deep-Live-Cam（Python）",
    "summary": "real time face swap and one-click video deepfake with only a single image",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 417,
+   "score": 858,
    "lang": "en",
    "title_zh": "hacksider/Deep-Live-Cam（Python）",
    "summary_zh": "仅使用单个图像进行实时换脸和一键视频深度换脸",
@@ -3682,6 +3708,19 @@
    "title_zh": "日本福岛第一核电站报废进度滞后：约 880 吨核燃料残渣待处理，2051 年完工目标面临不确定性",
    "summary_zh": "IT之家 12 月 22 日消息，日本政府计划最迟于 2027 年夏季前后修订福岛第一核电站报废计划。由于核燃料残渣取出工作进度明显滞后，原定于 2051 年完成核电站报废作业的目标面临不确定性。 据央视新闻今日报道，日本政府召开福岛第一核电站报废及处理水相关部长级会议。日本内阁官房长官木原稔指示经济产业大臣赤泽亮正牵头，争取在 2027 年夏季前后完成现行报废工程表的修订。 按照日本政府和东京电…",
    "category": "综合"
+  },
+  {
+   "id": "42e53209fed1",
+   "source": "Lobsters",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "title": "Investigating Pangram's false positives and building my own AI detector",
+   "summary": "Comments",
+   "published": "2026-12-22T10:13:44+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "调查 Pangram 的误报并构建我自己的 AI 探测器",
+   "summary_zh": "评论",
+   "category": "AI"
   },
   {
    "id": "ca95ce27a284",
@@ -4660,6 +4699,20 @@
    "title_zh": "《致命躯壳 II》将于 2027 年初更新，销量突破 100 万份",
    "summary_zh": "Mortal Shell II 的销量已经达到了一个重要的里程碑，Cold Symmetry 已经在展望未来。对于尚未玩这款游戏的人来说，还有一个好消息。",
    "category": "游戏"
+  },
+  {
+   "id": "307e020329c0",
+   "source": "Hacker News",
+   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+   "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+   "summary": "",
+   "published": "2026-12-22T08:37:11+00:00",
+   "score": 27,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51003493",
+   "lang": "en",
+   "title_zh": "兽医在曼图亚附近买了一块田地，把它变成了水鸟的天堂",
+   "category": "综合"
   },
   {
    "id": "b81ecafcd452",
@@ -5748,6 +5801,20 @@
    "category": "开发者"
   },
   {
+   "id": "f2161fc27692",
+   "source": "Hacker News",
+   "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+   "title": "Rust Tokio Mutex vs. Std Mutex",
+   "summary": "",
+   "published": "2026-12-22T05:37:13+00:00",
+   "score": 63,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51002242",
+   "lang": "en",
+   "title_zh": "Rust Tokio Mutex 与 Std Mutex",
+   "category": "开发者"
+  },
+  {
    "id": "eaefc8db30cc",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/518752.html",
@@ -5798,6 +5865,20 @@
    "title_zh": "新的开源黑客技术让 5 美元的 Wi-Fi 芯片无需调制解调器或 SIM 卡即可连接到 4G，但有一个问题",
    "summary_zh": "NoModem 是一个开源项目，它将 5 美元的 ESP32-S3 的 Wi-Fi 无线电转变为带有 SoftSIM、无调制解调器芯片和 SIM 卡的软件定义 LTE 设备。它在 24 次测试中签到了 24 次，但只有……",
    "category": "电脑硬件"
+  },
+  {
+   "id": "e2695a1352bb",
+   "source": "Hacker News",
+   "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+   "title": "Learn You Galois Fields for Great Good",
+   "summary": "",
+   "published": "2026-12-22T05:10:47+00:00",
+   "score": 108,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=51002059",
+   "lang": "en",
+   "title_zh": "为伟大的利益而学习伽罗华域",
+   "category": "综合"
   },
   {
    "id": "ab62a725768f",
@@ -6480,11 +6561,12 @@
    "title": "C Appreciation: curl",
    "summary": "Comments",
    "published": "2026-12-22T02:51:18+00:00",
-   "score": null,
+   "score": 87,
    "lang": "en",
    "title_zh": "C欣赏：卷曲",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 12
   },
   {
    "id": "4d26007d3755",
@@ -10129,7 +10211,7 @@
    "title": "google/GNM（Python）",
    "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 2312,
+   "score": 1059,
    "lang": "en",
    "title_zh": "google/GNM（Python）",
    "summary_zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
@@ -10142,7 +10224,7 @@
    "title": "HKUDS/Vibe-Trading（Python）",
    "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 838,
+   "score": 744,
    "lang": "en",
    "title_zh": "HKUDS/Vibe-Trading（Python）",
    "summary_zh": "“Vibe-Trading：您的个人交易代理”",
@@ -10155,7 +10237,7 @@
    "title": "NVIDIA/garak（Python）",
    "summary": "the LLM vulnerability scanner",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 1025,
+   "score": 508,
    "lang": "en",
    "title_zh": "NVIDIA/garak（Python）",
    "summary_zh": "LLM漏洞扫描器",
@@ -10220,7 +10302,7 @@
    "title": "deepseek-ai/3FS（C++）",
    "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 568,
+   "score": 494,
    "lang": "en",
    "title_zh": "deepseek-ai/3FS（C++）",
    "summary_zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
@@ -10246,7 +10328,7 @@
    "title": "MengTo/Skills（HTML）",
    "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "published": "2026-12-21T17:05:51+00:00",
-   "score": 920,
+   "score": 571,
    "lang": "en",
    "title_zh": "MengTo/Skills（HTML）",
    "summary_zh": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
@@ -10941,5 +11023,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-23T18:46:48+08:00"
+ "updated": "2026-12-24T01:38:31+08:00"
 }
