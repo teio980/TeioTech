@@ -1269,6 +1269,20 @@
    "category": "苹果"
   },
   {
+   "id": "5e8123047fa4",
+   "source": "Hacker News",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "summary": "",
+   "published": "2026-12-22T13:59:05+00:00",
+   "score": 93,
+   "comments": 12,
+   "discuss": "https://news.ycombinator.com/item?id=51006769",
+   "lang": "en",
+   "title_zh": "汤加为何押注水下火山发电",
+   "category": "综合"
+  },
+  {
    "id": "c5992d974327",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1592092.htm",
@@ -2763,7 +2777,7 @@
    "title": "kalil0321/reverse-api-engineer（Python）",
    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 324,
+   "score": 851,
    "lang": "en",
    "title_zh": "kalil0321/reverse-api-engineer（Python）",
    "summary_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
@@ -4707,8 +4721,8 @@
    "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
    "summary": "",
    "published": "2026-12-22T08:37:11+00:00",
-   "score": 27,
-   "comments": 0,
+   "score": 79,
+   "comments": 11,
    "discuss": "https://news.ycombinator.com/item?id=51003493",
    "lang": "en",
    "title_zh": "兽医在曼图亚附近买了一块田地，把它变成了水鸟的天堂",
@@ -6561,12 +6575,12 @@
    "title": "C Appreciation: curl",
    "summary": "Comments",
    "published": "2026-12-22T02:51:18+00:00",
-   "score": 87,
+   "score": 141,
    "lang": "en",
    "title_zh": "C欣赏：卷曲",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 12
+   "comments": 40
   },
   {
    "id": "4d26007d3755",
@@ -7314,6 +7328,20 @@
    "title_zh": "新的 Garmin 智能手表更新修复了距离跟踪错误",
    "summary_zh": "Garmin 的软件版本 19.28 现已向该品牌三款智能手表的所有用户推出。它为 Venu 4、Venu X1 和 Vivoactive 6 可穿戴设备带来了一系列错误修复和改进……",
    "category": "电脑硬件"
+  },
+  {
+   "id": "e5f811cdf98a",
+   "source": "Hacker News",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "title": "We are entering the software singularity",
+   "summary": "",
+   "published": "2026-12-22T00:22:44+00:00",
+   "score": 84,
+   "comments": 89,
+   "discuss": "https://news.ycombinator.com/item?id=50999769",
+   "lang": "en",
+   "title_zh": "我们正在进入软件奇点",
+   "category": "综合"
   },
   {
    "id": "f7416077c3ad",
@@ -11023,5 +11051,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-24T01:38:31+08:00"
+ "updated": "2026-12-24T06:13:44+08:00"
 }

@@ -601,6 +601,20 @@
    "category": "AI"
   },
   {
+   "id": "60f947eb1342",
+   "source": "Hacker News",
+   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+   "title": "Is technological stagnation behind construction's poor productivity?",
+   "summary": "",
+   "published": "2026-12-23T14:52:28+00:00",
+   "score": 64,
+   "comments": 108,
+   "discuss": "https://news.ycombinator.com/item?id=51023871",
+   "lang": "en",
+   "title_zh": "建筑业生产率低下的背后是否是技术停滞？",
+   "category": "综合"
+  },
+  {
    "id": "548b3df71aa8",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/GameSir-G7-Pro-gets-a-new-color-to-wrap-up-2026.1486969.0.html",
@@ -1077,8 +1091,8 @@
    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
    "summary": "",
    "published": "2026-12-23T14:00:19+00:00",
-   "score": 116,
-   "comments": 87,
+   "score": 265,
+   "comments": 273,
    "discuss": "https://news.ycombinator.com/item?id=51023153",
    "lang": "en",
    "title_zh": "空军击落疑似侵犯芬兰领空的无人机",
@@ -1247,8 +1261,8 @@
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "summary": "",
    "published": "2026-12-23T13:43:24+00:00",
-   "score": 210,
-   "comments": 49,
+   "score": 285,
+   "comments": 80,
    "discuss": "https://news.ycombinator.com/item?id=51022963",
    "lang": "en",
    "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
@@ -1444,8 +1458,8 @@
    "title": "Undocumented Hacker News Features",
    "summary": "",
    "published": "2026-12-23T13:18:34+00:00",
-   "score": 373,
-   "comments": 108,
+   "score": 499,
+   "comments": 156,
    "discuss": "https://news.ycombinator.com/item?id=51022690",
    "lang": "en",
    "title_zh": "无证黑客新闻专题",
@@ -1913,8 +1927,8 @@
    "title": "Companies Race to Make Their Cochlear Implants Invisible",
    "summary": "",
    "published": "2026-12-23T12:36:47+00:00",
-   "score": 69,
-   "comments": 40,
+   "score": 107,
+   "comments": 73,
    "discuss": "https://news.ycombinator.com/item?id=51022222",
    "lang": "en",
    "title_zh": "公司竞相让他们的人工耳蜗隐形",
@@ -1927,8 +1941,8 @@
    "title": "The UK Web Archive: continuing our work behind the scenes",
    "summary": "",
    "published": "2026-12-23T12:33:51+00:00",
-   "score": 83,
-   "comments": 6,
+   "score": 112,
+   "comments": 16,
    "discuss": "https://news.ycombinator.com/item?id=51022194",
    "lang": "en",
    "title_zh": "英国网络档案馆：继续我们的幕后工作",
@@ -3183,6 +3197,19 @@
    "category": "综合"
   },
   {
+   "id": "f586b854f1d4",
+   "source": "The Register",
+   "url": "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382",
+   "title": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
+   "summary": "Brit innovations from a London suburb. And Windows XP",
+   "published": "2026-12-23T09:30:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "参观隐藏的伦敦实验室，该实验室建造了世界上第一个精确的铯钟并为协和式飞机称重",
+   "summary_zh": "来自伦敦郊区的英国创新。和Windows XP",
+   "category": "综合"
+  },
+  {
    "id": "276cf1c7b46e",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1592270.htm",
@@ -4207,8 +4234,8 @@
    "title": "Baldur's Gate II",
    "summary": "",
    "published": "2026-12-23T07:10:24+00:00",
-   "score": 253,
-   "comments": 116,
+   "score": 313,
+   "comments": 160,
    "discuss": "https://news.ycombinator.com/item?id=51019482",
    "lang": "en",
    "title_zh": "博德之门 II",
@@ -4692,11 +4719,24 @@
    "title": "Moonshot Kimi 3.2 Flash",
    "summary": "",
    "published": "2026-12-23T06:27:34+00:00",
-   "score": 373,
-   "comments": 121,
+   "score": 452,
+   "comments": 147,
    "discuss": "https://news.ycombinator.com/item?id=51019176",
    "lang": "en",
    "title_zh": "Moonshot Kimi 3.2 Flash",
+   "category": "AI"
+  },
+  {
+   "id": "13a1c4e971ef",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/lelu-ai",
+   "title": "Lelu",
+   "summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+   "published": "2026-12-23T06:23:35+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "乐乐",
+   "summary_zh": "Claude Code、Codex 和 AI 代理讨论的护栏 |链接",
    "category": "AI"
   },
   {
@@ -8196,6 +8236,20 @@
    "category": "手机"
   },
   {
+   "id": "4bbe669aa5c4",
+   "source": "Hacker News",
+   "url": "https://github.com/manurueda/dardo",
+   "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+   "summary": "",
+   "published": "2026-12-22T18:44:32+00:00",
+   "score": 49,
+   "comments": 13,
+   "discuss": "https://news.ycombinator.com/item?id=51011192",
+   "lang": "en",
+   "title_zh": "Show HN：Dardo，Skydive 的超快速开源 Rust 重新实现",
+   "category": "开发者"
+  },
+  {
    "id": "81eedf7ff32d",
    "source": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
@@ -9411,5 +9465,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-24T01:38:31+08:00"
+ "updated": "2026-12-24T06:13:44+08:00"
 }
