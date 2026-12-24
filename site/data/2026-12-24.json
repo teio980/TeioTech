@@ -35,8 +35,8 @@
    "title": "Merry Christmas!",
    "summary": "",
    "published": "2026-12-24T15:58:26+00:00",
-   "score": 134,
-   "comments": 31,
+   "score": 613,
+   "comments": 189,
    "discuss": "https://news.ycombinator.com/item?id=51039205",
    "lang": "en",
    "title_zh": "圣诞快乐！",
@@ -179,8 +179,8 @@
    "title": "The Hackintosh Is Back",
    "summary": "",
    "published": "2026-12-24T15:42:51+00:00",
-   "score": 104,
-   "comments": 43,
+   "score": 342,
+   "comments": 156,
    "discuss": "https://news.ycombinator.com/item?id=51039008",
    "lang": "en",
    "title_zh": "黑金塔又回来了",
@@ -2254,8 +2254,8 @@
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "summary": "",
    "published": "2026-12-24T11:33:09+00:00",
-   "score": 676,
-   "comments": 417,
+   "score": 984,
+   "comments": 605,
    "discuss": "https://news.ycombinator.com/item?id=51036170",
    "lang": "en",
    "title_zh": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司",
@@ -2334,8 +2334,8 @@
    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "summary": "",
    "published": "2026-12-24T11:23:22+00:00",
-   "score": 285,
-   "comments": 96,
+   "score": 543,
+   "comments": 945,
    "discuss": "https://news.ycombinator.com/item?id=51036098",
    "lang": "en",
    "title_zh": "荷兰法院命令 Meta 停止在荷兰销售智能眼镜",
@@ -2439,8 +2439,8 @@
    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
    "summary": "",
    "published": "2026-12-24T11:07:04+00:00",
-   "score": 118,
-   "comments": 61,
+   "score": 179,
+   "comments": 77,
    "discuss": "https://news.ycombinator.com/item?id=51035998",
    "lang": "en",
    "title_zh": "Show HN：我以 3D 方式重建了 5.3 公里长的柏林墙，其中有 1984 年的涂鸦",
@@ -2668,6 +2668,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "1eb7512eccc7",
+   "source": "Hacker News",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "title": "I built a live commentator for my kids' table hockey game",
+   "summary": "",
+   "published": "2026-12-24T10:33:33+00:00",
+   "score": 53,
+   "comments": 11,
+   "discuss": "https://news.ycombinator.com/item?id=51035762",
+   "lang": "en",
+   "title_zh": "我为孩子们的桌上冰球游戏搭建了一个实时解说系统。",
+   "category": "游戏"
+  },
+  {
    "id": "57dca1585d5f",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
@@ -2752,8 +2766,8 @@
    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
    "summary": "",
    "published": "2026-12-24T10:20:46+00:00",
-   "score": 134,
-   "comments": 63,
+   "score": 195,
+   "comments": 89,
    "discuss": "https://news.ycombinator.com/item?id=51035653",
    "lang": "en",
    "title_zh": "新技术可在一小时内用少量血液诊断四种致命疾病",
@@ -3812,6 +3826,20 @@
    "title_zh": "GTA 6 怀孕测试：YouTube 用户将 Xbox 游戏串流到 160 x 80 的小屏幕上",
    "summary_zh": "YouTuber Morph 重建了 Clearblue 数字妊娠测试仪作为 GTA 6 的彩色显示器。Xbox Series X 运行游戏，而名为 MicroStream 的定制软件和 ESP32-S3 微控制器...",
    "category": "游戏"
+  },
+  {
+   "id": "1d9714cc59c3",
+   "source": "Hacker News",
+   "url": "https://wikimile.com/",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "summary": "",
+   "published": "2026-12-24T07:51:17+00:00",
+   "score": 30,
+   "comments": 14,
+   "discuss": "https://news.ycombinator.com/item?id=51034656",
+   "lang": "en",
+   "title_zh": "",
+   "category": "综合"
   },
   {
    "id": "5a7efe875e3f",
@@ -5101,6 +5129,20 @@
    "title_zh": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
    "summary_zh": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "category": "AI"
+  },
+  {
+   "id": "d918a652c32d",
+   "source": "Hacker News",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "summary": "",
+   "published": "2026-12-24T03:58:11+00:00",
+   "score": 71,
+   "comments": 19,
+   "discuss": "https://news.ycombinator.com/item?id=51032936",
+   "lang": "en",
+   "title_zh": "IBM大型机：它的运行原理及生存之道（2023）",
+   "category": "综合"
   },
   {
    "id": "51c8df064037",
@@ -6428,6 +6470,20 @@
    "category": "手机"
   },
   {
+   "id": "0247a9936793",
+   "source": "Hacker News",
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+   "title": "A surgery could help prosthetics feel like a natural extension of the body",
+   "summary": "",
+   "published": "2026-12-24T00:09:53+00:00",
+   "score": 35,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51031019",
+   "lang": "en",
+   "title_zh": "手术可以帮助假肢感觉像是身体的自然延伸。",
+   "category": "综合"
+  },
+  {
    "id": "23cf500bcd35",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php",
@@ -6531,6 +6587,20 @@
    "discuss": "https://news.ycombinator.com/item?id=51030851",
    "lang": "en",
    "title_zh": "Neon 与 Opus：我们测量了基准无法告诉您的内容",
+   "category": "综合"
+  },
+  {
+   "id": "0412a1533ed2",
+   "source": "Hacker News",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "summary": "",
+   "published": "2026-12-23T23:50:16+00:00",
+   "score": 103,
+   "comments": 137,
+   "discuss": "https://news.ycombinator.com/item?id=51030842",
+   "lang": "en",
+   "title_zh": "意识的难题与任何事物都没有关联。",
    "category": "综合"
   },
   {
@@ -7219,6 +7289,20 @@
    "category": "综合"
   },
   {
+   "id": "ecbb83b5e626",
+   "source": "Hacker News",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "summary": "",
+   "published": "2026-12-23T20:50:59+00:00",
+   "score": 80,
+   "comments": 44,
+   "discuss": "https://news.ycombinator.com/item?id=51028723",
+   "lang": "en",
+   "title_zh": "几十年来，他一直负责疏通墨西哥城的下水道。没有人愿意接替他。",
+   "category": "综合"
+  },
+  {
    "id": "b25b0c7bdc80",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51028704",
@@ -7272,6 +7356,20 @@
    "title_zh": "日本研究团队研发纳米颗粒液体变焦镜头 有望让相机和手机更轻薄",
    "summary_zh": "镜头是一块弯曲的透明材料，通常由光学玻璃或冕牌玻璃制成，有时也用塑料或水晶，作用是把光线折射到所需的焦点上。复合镜头的出现，使一块镜片可以调整另一块镜片光线的焦点和放大倍率，还能校正色差。然而，这些玻璃，加上机械驱动装置和保护镜筒的外壳，使整套设备变得十分沉重。这给相机的组装、包装、运输，尤其是野外使用（特别是同时使用多台相机）带来诸多不便。那么，能否去掉大部分玻璃和全部活动部件，来解决这个问题？",
    "category": "手机"
+  },
+  {
+   "id": "0039b0956ac0",
+   "source": "Hacker News",
+   "url": "https://adam.am/saysans/",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "summary": "",
+   "published": "2026-12-23T20:34:29+00:00",
+   "score": 109,
+   "comments": 54,
+   "discuss": "https://news.ycombinator.com/item?id=51028540",
+   "lang": "en",
+   "title_zh": "显示 HN：说 Sans——听听英语发音",
+   "category": "综合"
   },
   {
    "id": "66afeb9eb35e",
@@ -7731,6 +7829,20 @@
    "title_zh": "马斯克称，特斯拉的第一个客户 Cybercab 自动驾驶到了车主身边",
    "summary_zh": "特斯拉已经向一位私人客户交付了第一辆 Cybercab，埃隆·马斯克表示，它是自己驾驶的。这辆金色的两座车没有方向盘或踏板，停在马特·霍尔姆的家门外……",
    "category": "汽车出行"
+  },
+  {
+   "id": "026de195031c",
+   "source": "Hacker News",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "summary": "",
+   "published": "2026-12-23T19:17:45+00:00",
+   "score": 616,
+   "comments": 249,
+   "discuss": "https://news.ycombinator.com/item?id=51027595",
+   "lang": "en",
+   "title_zh": "开源人工智能支持者正在组织一场华盛顿之战。",
+   "category": "AI"
   },
   {
    "id": "84d70949150e",
@@ -8509,8 +8621,8 @@
    "title": "Shellvetica",
    "summary": "",
    "published": "2026-12-23T17:13:48+00:00",
-   "score": 1244,
-   "comments": 160,
+   "score": 1309,
+   "comments": 163,
    "discuss": "https://news.ycombinator.com/item?id=51025885",
    "lang": "en",
    "title_zh": "谢维提卡",
@@ -9208,5 +9320,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-25T00:49:08+08:00"
+ "updated": "2026-12-25T05:42:44+08:00"
 }

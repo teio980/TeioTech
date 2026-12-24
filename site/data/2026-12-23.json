@@ -2821,6 +2821,20 @@
    "comments": 94
   },
   {
+   "id": "5426cd5e483a",
+   "source": "Hacker News",
+   "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+   "title": "Cutting files is a broken abstraction",
+   "summary": "",
+   "published": "2026-12-23T10:29:11+00:00",
+   "score": 18,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=51021064",
+   "lang": "en",
+   "title_zh": "切割文件是一种有缺陷的抽象概念",
+   "category": "综合"
+  },
+  {
    "id": "4d990d970c08",
    "source": "爱范儿",
    "url": "https://www.ifanr.com/1704306?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -4322,6 +4336,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "46a305489bc3",
+   "source": "Hacker News",
+   "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+   "title": "How Paul Dirac Discovered His Famous Equation",
+   "summary": "",
+   "published": "2026-12-23T07:04:44+00:00",
+   "score": 37,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51019439",
+   "lang": "en",
+   "title_zh": "保罗·狄拉克是如何发现他著名的方程的",
+   "category": "综合"
+  },
+  {
    "id": "e27706d9d043",
    "source": "Hacker News",
    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
@@ -4938,6 +4966,20 @@
    "category": "AI"
   },
   {
+   "id": "e413b28df911",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51018893",
+   "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+   "summary": "",
+   "published": "2026-12-23T05:48:59+00:00",
+   "score": 24,
+   "comments": 29,
+   "discuss": "https://news.ycombinator.com/item?id=51018893",
+   "lang": "en",
+   "title_zh": "正在进行A / B测试",
+   "category": "综合"
+  },
+  {
    "id": "3b3874280bb8",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/518985.html",
@@ -5104,6 +5146,20 @@
    "title_zh": "给茶饮创始人的出海指南：2026，海外市场换了新玩法",
    "summary_zh": "减速，不是撤退，而是换挡。",
    "category": "互联网"
+  },
+  {
+   "id": "828f2c69b4d0",
+   "source": "Hacker News",
+   "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
+   "title": "Einstein and Gödel, Reversed",
+   "summary": "",
+   "published": "2026-12-23T04:50:36+00:00",
+   "score": 32,
+   "comments": 5,
+   "discuss": "https://news.ycombinator.com/item?id=51018510",
+   "lang": "en",
+   "title_zh": "爱因斯坦和杨振宁的怀疑",
+   "category": "综合"
   },
   {
    "id": "e85eae8dfa45",
@@ -6779,6 +6835,20 @@
    "title_zh": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
    "summary_zh": "小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在明年夏季问世；事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付。",
    "category": "互联网"
+  },
+  {
+   "id": "7998256521a7",
+   "source": "Hacker News",
+   "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+   "title": "Anatomy of a Shakespeare Discovery",
+   "summary": "",
+   "published": "2026-12-22T23:19:21+00:00",
+   "score": 34,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=51015581",
+   "lang": "en",
+   "title_zh": "轮胎结构拆分",
+   "category": "综合"
   },
   {
    "id": "ed7cb61d5d3f",
@@ -8826,8 +8896,8 @@
    "title": "White-tailed deer glow under UV light, generating photoluminescence",
    "summary": "",
    "published": "2026-12-22T17:27:32+00:00",
-   "score": 11,
-   "comments": 3,
+   "score": 49,
+   "comments": 13,
    "discuss": "https://news.ycombinator.com/item?id=51010047",
    "lang": "en",
    "title_zh": "白尾鹿在紫外线下发光，产生光致发光",
@@ -9645,5 +9715,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-25T00:49:08+08:00"
+ "updated": "2026-12-25T05:42:44+08:00"
 }
