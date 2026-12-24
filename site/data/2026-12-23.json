@@ -1452,6 +1452,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "b18107d96a0f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/opensurgery",
+   "title": "OpenSurgery",
+   "summary": "Take over a simulated gallbladder operation in your browser Discussion | Link",
+   "published": "2026-12-23T13:19:59+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "开放式手术",
+   "summary_zh": "在浏览器中接管模拟胆囊手术讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "d42adcb803fc",
    "source": "Hacker News",
    "url": "https://github.com/minimaxir/hacker-news-undocumented",
@@ -2791,6 +2804,19 @@
    "title_zh": "一位以前的学生因为《纽约时报》关于人工智能的报道而欺骗了我。他错过了重点",
    "summary_zh": "围绕人工智能和高等教育的讨论不应该只是关于作弊。",
    "category": "AI"
+  },
+  {
+   "id": "4d990d970c08",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1704306?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
+   "summary": "坏了，路上怎么有蝙蝠侠。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-23T10:29:07+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
+   "summary_zh": "坏了，路上怎么有蝙蝠侠。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "综合"
   },
   {
    "id": "542f197e15e4",
@@ -4884,6 +4910,19 @@
    "category": "AI"
   },
   {
+   "id": "f6f0b21aa3e6",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/openai",
+   "title": "ChatGPT Dot for Meetings",
+   "summary": "An AI meeting assistant that acts on your next steps Discussion | Link",
+   "published": "2026-12-23T05:49:32+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "ChatGPT 会议点",
+   "summary_zh": "一个 AI 会议助手，可指导您下一步的行动 讨论 |链接",
+   "category": "AI"
+  },
+  {
    "id": "3b3874280bb8",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/518985.html",
@@ -4959,6 +4998,19 @@
    "title_zh": "《生化危机》创作者三上真司在 VHS 上录制了《GTA III》，恳求 Capcom 总裁在日本发行该游戏",
    "summary_zh": "在 2008 年新翻译的一篇文章中，三上真司回忆起用 VHS 录制《侠盗猎车手 III》的经历，并恳求 Capcom 总裁将其本地化。卡普空于 2003 年在日本发行了该游戏，但...",
    "category": "游戏"
+  },
+  {
+   "id": "a5c9570aee48",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/prismfold",
+   "title": "Prismfold",
+   "summary": "A kaleidoscope camera you play by folding your iPhone Discussion | Link",
+   "published": "2026-12-23T05:20:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "棱镜折叠",
+   "summary_zh": "折叠 iPhone 即可玩转万花筒相机 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "90fcee43f94c",
@@ -5142,6 +5194,20 @@
    "title_zh": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
    "summary_zh": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。 Kling 4.5 Preview于12月14日正式发布，支持单次最长45秒视…",
    "category": "AI"
+  },
+  {
+   "id": "87cbd9dccecc",
+   "source": "Hacker News",
+   "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+   "title": "Phantom of Heilbronn",
+   "summary": "",
+   "published": "2026-12-23T04:22:38+00:00",
+   "score": 10,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=51018338",
+   "lang": "en",
+   "title_zh": "海尔布隆的幻影",
+   "category": "综合"
   },
   {
    "id": "dbe2d2a197bd",
@@ -6370,6 +6436,20 @@
    "category": "AI"
   },
   {
+   "id": "c52745ebd561",
+   "source": "Hacker News",
+   "url": "https://paulirish.github.io/chromatype/",
+   "title": "ChromaType: Syntax Highlighting Baked into the Font",
+   "summary": "",
+   "published": "2026-12-23T00:25:44+00:00",
+   "score": 55,
+   "comments": 6,
+   "discuss": "https://news.ycombinator.com/item?id=51016384",
+   "lang": "en",
+   "title_zh": "ChromaType：将语法突出显示融入字体中",
+   "category": "综合"
+  },
+  {
    "id": "4e4eae783cd8",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8249992.html",
@@ -7131,6 +7211,20 @@
    "title_zh": "iPhone 和 iPad 版 Devin",
    "summary_zh": "从您的手机开始、引导和合并编码代理工作链接",
    "category": "苹果"
+  },
+  {
+   "id": "b7a021483c3a",
+   "source": "Hacker News",
+   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+   "title": "Ugly (But Fast) Dot Product",
+   "summary": "",
+   "published": "2026-12-22T21:57:43+00:00",
+   "score": 35,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=51014394",
+   "lang": "en",
+   "title_zh": "丑陋（但很快）的点积",
+   "category": "综合"
   },
   {
    "id": "4a27e3e58297",
@@ -8120,6 +8214,20 @@
    "category": "汽车出行"
   },
   {
+   "id": "2681d5c6d9d8",
+   "source": "Hacker News",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "title": "New Inkling Interaction Model",
+   "summary": "",
+   "published": "2026-12-22T19:03:56+00:00",
+   "score": 59,
+   "comments": 8,
+   "discuss": "https://news.ycombinator.com/item?id=51011477",
+   "lang": "en",
+   "title_zh": "新的交互模型",
+   "category": "综合"
+  },
+  {
    "id": "81caabe5bfe8",
    "source": "XDA",
    "url": "https://www.xda-developers.com/xteink-x3-is-now-10-off/",
@@ -8590,6 +8698,20 @@
    "category": "AI"
   },
   {
+   "id": "3d6b7570d320",
+   "source": "Hacker News",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "title": "The PalmPilot was a software wonderland–no app store required",
+   "summary": "",
+   "published": "2026-12-22T17:40:08+00:00",
+   "score": 144,
+   "comments": 89,
+   "discuss": "https://news.ycombinator.com/item?id=51010247",
+   "lang": "en",
+   "title_zh": "PalmPilot 是一个软件仙境——无需应用程序商店",
+   "category": "综合"
+  },
+  {
    "id": "6314c0cc0c3d",
    "source": "Product Hunt",
    "url": "https://www.producthunt.com/products/ideogram",
@@ -8832,11 +8954,12 @@
    "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
    "summary": "Comments",
    "published": "2026-12-22T17:10:50+00:00",
-   "score": null,
+   "score": 29,
    "lang": "en",
    "title_zh": "将单元素数组展开为包含 85070591730234615847396907784232501249 个元素的数组",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 0
   },
   {
    "id": "776caca22ed5",
@@ -9479,5 +9602,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-24T10:44:03+08:00"
+ "updated": "2026-12-24T17:29:32+08:00"
 }

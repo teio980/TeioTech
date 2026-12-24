@@ -645,6 +645,20 @@
    "category": "AI"
   },
   {
+   "id": "34227d11b3a1",
+   "source": "Hacker News",
+   "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+   "title": "Coloring Call Stacks",
+   "summary": "",
+   "published": "2026-12-22T14:57:21+00:00",
+   "score": 37,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=51007596",
+   "lang": "en",
+   "title_zh": "调用堆栈着色",
+   "category": "综合"
+  },
+  {
    "id": "1746648e2e6c",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Philips-launches-affordable-710-Hz-triple-mode-gaming-monitor.1486177.0.html",
@@ -7377,8 +7391,8 @@
    "title": "We are entering the software singularity",
    "summary": "",
    "published": "2026-12-22T00:22:44+00:00",
-   "score": 442,
-   "comments": 643,
+   "score": 694,
+   "comments": 987,
    "discuss": "https://news.ycombinator.com/item?id=50999769",
    "lang": "en",
    "title_zh": "我们正在进入软件奇点",
@@ -11092,5 +11106,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-24T10:44:03+08:00"
+ "updated": "2026-12-24T17:29:32+08:00"
 }
