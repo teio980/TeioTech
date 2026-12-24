@@ -1635,6 +1635,20 @@
    "category": "手机"
   },
   {
+   "id": "35875140302d",
+   "source": "Hacker News",
+   "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+   "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+   "summary": "",
+   "published": "2026-12-23T13:03:36+00:00",
+   "score": 26,
+   "comments": 21,
+   "discuss": "https://news.ycombinator.com/item?id=51022509",
+   "lang": "en",
+   "title_zh": "庞蒂亚克仅生产了 72 辆最后一款伟大的肌肉车",
+   "category": "汽车出行"
+  },
+  {
    "id": "a6fbbbd2eaba",
    "source": "The Register",
    "url": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
@@ -2799,11 +2813,12 @@
    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
    "published": "2026-12-23T10:30:00+00:00",
-   "score": null,
+   "score": 144,
    "lang": "en",
    "title_zh": "一位以前的学生因为《纽约时报》关于人工智能的报道而欺骗了我。他错过了重点",
    "summary_zh": "围绕人工智能和高等教育的讨论不应该只是关于作弊。",
-   "category": "AI"
+   "category": "AI",
+   "comments": 94
   },
   {
    "id": "4d990d970c08",
@@ -6082,6 +6097,20 @@
    "category": "手机"
   },
   {
+   "id": "7ced8d392cf6",
+   "source": "Hacker News",
+   "url": "https://communitysans.com/",
+   "title": "Community Sans: an average of crowdsourced handwriting",
+   "summary": "",
+   "published": "2026-12-23T01:25:21+00:00",
+   "score": 61,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=51016958",
+   "lang": "en",
+   "title_zh": "Community Sans：众包手写体的平均值",
+   "category": "综合"
+  },
+  {
    "id": "fc5fb309dffe",
    "source": "9to5Google",
    "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
@@ -8220,8 +8249,8 @@
    "title": "New Inkling Interaction Model",
    "summary": "",
    "published": "2026-12-22T19:03:56+00:00",
-   "score": 59,
-   "comments": 8,
+   "score": 163,
+   "comments": 32,
    "discuss": "https://news.ycombinator.com/item?id=51011477",
    "lang": "en",
    "title_zh": "新的交互模型",
@@ -8704,8 +8733,8 @@
    "title": "The PalmPilot was a software wonderland–no app store required",
    "summary": "",
    "published": "2026-12-22T17:40:08+00:00",
-   "score": 144,
-   "comments": 89,
+   "score": 253,
+   "comments": 164,
    "discuss": "https://news.ycombinator.com/item?id=51010247",
    "lang": "en",
    "title_zh": "PalmPilot 是一个软件仙境——无需应用程序商店",
@@ -8789,6 +8818,20 @@
    "title_zh": "丰田表示，其全固态电动汽车电池将于 2027 年或 2028 年面世",
    "summary_zh": "多年来，丰田一直在谈论其改变游戏规则的固态电池，但该公司表示，开发现已步入正轨，目标是最快明年将新电池技术推向市场……",
    "category": "汽车出行"
+  },
+  {
+   "id": "126ac6d614fb",
+   "source": "Hacker News",
+   "url": "https://news.uga.edu/glowing-deer/",
+   "title": "White-tailed deer glow under UV light, generating photoluminescence",
+   "summary": "",
+   "published": "2026-12-22T17:27:32+00:00",
+   "score": 11,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51010047",
+   "lang": "en",
+   "title_zh": "白尾鹿在紫外线下发光，产生光致发光",
+   "category": "综合"
   },
   {
    "id": "29b58e02a32f",
@@ -9602,5 +9645,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-24T17:29:32+08:00"
+ "updated": "2026-12-25T00:49:08+08:00"
 }

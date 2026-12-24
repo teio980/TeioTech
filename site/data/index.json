@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-24T17:29:32+08:00",
+ "updated": "2026-12-25T00:49:08+08:00",
  "dates": [
   {
+   "date": "2026-12-25",
+   "count": 40
+  },
+  {
    "date": "2026-12-24",
-   "count": 475
+   "count": 706
   },
   {
    "date": "2026-12-23",
-   "count": 735
+   "count": 738
   },
   {
    "date": "2026-12-22",
@@ -152,7 +156,7 @@
    "error": null
   },
   "钛媒体": {
-   "count": 18,
+   "count": 20,
    "error": null
   },
   "极客公园": {
@@ -160,8 +164,8 @@
    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.geekpark.net/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   "雷锋网": {
-   "count": 20,
-   "error": null
+   "count": 0,
+   "error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://www.leiphone.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
   },
   "量子位": {
    "count": 10,
@@ -184,7 +188,7 @@
    "error": null
   },
   "GitHub Trending": {
-   "count": 23,
+   "count": 18,
    "error": null
   },
   "Product Hunt": {
