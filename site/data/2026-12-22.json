@@ -330,6 +330,20 @@
    "category": "手机"
   },
   {
+   "id": "8347a1b27175",
+   "source": "Hacker News",
+   "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
+   "title": "Where the joules go in verified code: Rattle's zlib, measured",
+   "summary": "",
+   "published": "2026-12-22T15:28:53+00:00",
+   "score": 5,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51008110",
+   "lang": "en",
+   "title_zh": "焦耳在验证代码中的去向：Rattle 的 zlib，测量",
+   "category": "开发者"
+  },
+  {
    "id": "3257d073186f",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/We-ve-launched-the-official-Notebookcheck-Discord-with-a-GeForce-Now-Ultimate-giveaway.1486320.0.html",
@@ -576,6 +590,20 @@
    "title_zh": "Redmi Note 18 Pro Max 搭载 10080mAh 电池",
    "summary_zh": "正如承诺的那样，小米在中国推出了全新的 Redmi Note 18 系列，其中以 Note 18 Pro Max 为主角，该产品配备了 10,080mAh 的大电池，这是 Redmi 智能手机有史以来最大的电池。重新…",
    "category": "手机"
+  },
+  {
+   "id": "85682cdd0c2b",
+   "source": "Hacker News",
+   "url": "https://github.com/dj-haley/nocklayer",
+   "title": "Deterministic GPU training and inference with integers instead of floats",
+   "summary": "",
+   "published": "2026-12-22T15:01:42+00:00",
+   "score": 22,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=51007683",
+   "lang": "en",
+   "title_zh": "使用整数而不是浮点数进行确定性 GPU 训练和推理",
+   "category": "电脑硬件"
   },
   {
    "id": "6a8cadcdb583",
@@ -1688,6 +1716,19 @@
    "category": "AI"
   },
   {
+   "id": "90a0173aa7f0",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/cherrypick-2",
+   "title": "Cherrypick",
+   "summary": "Turn visual references into AI-ready design instructions Discussion | Link",
+   "published": "2026-12-22T13:29:56+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "樱桃采摘",
+   "summary_zh": "将视觉参考转化为人工智能就绪的设计指令链接",
+   "category": "AI"
+  },
+  {
    "id": "a23c26b7a678",
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
@@ -2764,7 +2805,7 @@
    "title": "NVIDIA/NOCA（Python）",
    "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 2976,
+   "score": 2957,
    "lang": "en",
    "title_zh": "NVIDIA/NOCA（Python）",
    "summary_zh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
@@ -2803,7 +2844,7 @@
    "title": "alibaba/open-code-review（Go）",
    "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,…",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 419,
+   "score": 414,
    "lang": "en",
    "title_zh": "alibaba/open-code-review（Go）",
    "summary_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，...",
@@ -2829,7 +2870,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 1255,
+   "score": 1249,
    "lang": "en",
    "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
@@ -2842,7 +2883,7 @@
    "title": "earendil-works/pi（TypeScript）",
    "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "published": "2026-12-22T11:39:51+00:00",
-   "score": 534,
+   "score": 526,
    "lang": "en",
    "title_zh": "earendil-works/pi（TypeScript）",
    "summary_zh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
@@ -7336,8 +7377,8 @@
    "title": "We are entering the software singularity",
    "summary": "",
    "published": "2026-12-22T00:22:44+00:00",
-   "score": 84,
-   "comments": 89,
+   "score": 442,
+   "comments": 643,
    "discuss": "https://news.ycombinator.com/item?id=50999769",
    "lang": "en",
    "title_zh": "我们正在进入软件奇点",
@@ -11051,5 +11092,5 @@
    "category": "综合"
   }
  ],
- "updated": "2026-12-24T06:13:44+08:00"
+ "updated": "2026-12-24T10:44:03+08:00"
 }

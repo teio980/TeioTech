@@ -1261,8 +1261,8 @@
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "summary": "",
    "published": "2026-12-23T13:43:24+00:00",
-   "score": 285,
-   "comments": 80,
+   "score": 310,
+   "comments": 91,
    "discuss": "https://news.ycombinator.com/item?id=51022963",
    "lang": "en",
    "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
@@ -4234,8 +4234,8 @@
    "title": "Baldur's Gate II",
    "summary": "",
    "published": "2026-12-23T07:10:24+00:00",
-   "score": 313,
-   "comments": 160,
+   "score": 343,
+   "comments": 172,
    "discuss": "https://news.ycombinator.com/item?id=51019482",
    "lang": "en",
    "title_zh": "博德之门 II",
@@ -4719,8 +4719,8 @@
    "title": "Moonshot Kimi 3.2 Flash",
    "summary": "",
    "published": "2026-12-23T06:27:34+00:00",
-   "score": 452,
-   "comments": 147,
+   "score": 484,
+   "comments": 167,
    "discuss": "https://news.ycombinator.com/item?id=51019176",
    "lang": "en",
    "title_zh": "Moonshot Kimi 3.2 Flash",
@@ -6288,6 +6288,20 @@
    "title_zh": "Xbox持续中断数小时后恢复，官方深表歉意",
    "summary_zh": "在持续数小时的故障，微软旗下的 Xbox Live 联网系统现已全面恢复正常。本次的故障始于北京时间2026年12月22日18点30分，问题出在账号与个人资料板块。故障期间玩家可能无法登录账号，或在已登录时掉线，多数需要登录的游戏、应用和社交功能都无法使用。就连《GTA6》等单人游戏也需要把主机切到离线模式才能打开。 首席技术官 Scott Van Vliet 向受到影响的每个人致歉，尤其是正值年…",
    "category": "游戏"
+  },
+  {
+   "id": "1dbb2a40d68b",
+   "source": "Hacker News",
+   "url": "https://www.oled-info.com/oled-inkjet-printing",
+   "title": "OLED ink jet printing: introduction and market status (2025)",
+   "summary": "",
+   "published": "2026-12-23T00:50:00+00:00",
+   "score": 16,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=51016656",
+   "lang": "en",
+   "title_zh": "OLED喷墨打印：介绍和市场现状（2025）",
+   "category": "综合"
   },
   {
    "id": "942195d392be",
@@ -9465,5 +9479,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-24T06:13:44+08:00"
+ "updated": "2026-12-24T10:44:03+08:00"
 }
