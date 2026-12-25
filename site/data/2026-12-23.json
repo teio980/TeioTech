@@ -289,6 +289,20 @@
    "category": "手机"
   },
   {
+   "id": "1d643ce5e54b",
+   "source": "Hacker News",
+   "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+   "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+   "summary": "",
+   "published": "2026-12-23T15:29:43+00:00",
+   "score": 28,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51024401",
+   "lang": "en",
+   "title_zh": "",
+   "category": "综合"
+  },
+  {
    "id": "59b7ae0618eb",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/046/598.htm",
@@ -718,6 +732,20 @@
    "title_zh": "JBL 坚固耐用的 Xtreme 5 扬声器降至 299.95 美元",
    "summary_zh": "这款 IP68 派对扬声器具有深沉的低音和长达 28 小时的播放时间，立减 100 美元。",
    "category": "手机"
+  },
+  {
+   "id": "42e53209fed1",
+   "source": "Hacker News",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "title": "I spent three months investigating Pangram's false positives",
+   "summary": "",
+   "published": "2026-12-23T14:39:11+00:00",
+   "score": 81,
+   "comments": 31,
+   "discuss": "https://news.ycombinator.com/item?id=51023662",
+   "lang": "en",
+   "title_zh": "",
+   "category": "综合"
   },
   {
    "id": "b1fad9106545",
@@ -2827,8 +2855,8 @@
    "title": "Cutting files is a broken abstraction",
    "summary": "",
    "published": "2026-12-23T10:29:11+00:00",
-   "score": 18,
-   "comments": 1,
+   "score": 45,
+   "comments": 19,
    "discuss": "https://news.ycombinator.com/item?id=51021064",
    "lang": "en",
    "title_zh": "切割文件是一种有缺陷的抽象概念",
@@ -4342,8 +4370,8 @@
    "title": "How Paul Dirac Discovered His Famous Equation",
    "summary": "",
    "published": "2026-12-23T07:04:44+00:00",
-   "score": 37,
-   "comments": 3,
+   "score": 59,
+   "comments": 7,
    "discuss": "https://news.ycombinator.com/item?id=51019439",
    "lang": "en",
    "title_zh": "保罗·狄拉克是如何发现他著名的方程的",
@@ -4972,8 +5000,8 @@
    "title": "Ask HN: Anyone here run A/B tests in physical stores?",
    "summary": "",
    "published": "2026-12-23T05:48:59+00:00",
-   "score": 24,
-   "comments": 29,
+   "score": 46,
+   "comments": 37,
    "discuss": "https://news.ycombinator.com/item?id=51018893",
    "lang": "en",
    "title_zh": "正在进行A / B测试",
@@ -9715,5 +9743,5 @@
    "category": "AI"
   }
  ],
- "updated": "2026-12-25T05:42:44+08:00"
+ "updated": "2026-12-25T09:54:56+08:00"
 }

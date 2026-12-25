@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-25T05:42:44+08:00",
+ "updated": "2026-12-25T09:54:56+08:00",
  "dates": [
   {
    "date": "2026-12-25",
-   "count": 107
+   "count": 190
   },
   {
    "date": "2026-12-24",
-   "count": 714
+   "count": 716
   },
   {
    "date": "2026-12-23",
-   "count": 743
+   "count": 745
   },
   {
    "date": "2026-12-22",
@@ -80,8 +80,8 @@
    "error": null
   },
   "The Register": {
-   "count": 40,
-   "error": null
+   "count": 0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.theregister.com/headlines.atom'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   "MIT Tech Review": {
    "count": 10,
