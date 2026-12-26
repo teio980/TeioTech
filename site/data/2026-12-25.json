@@ -655,11 +655,12 @@
    "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
    "summary": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
    "published": "2026-12-25T14:00:00+00:00",
-   "score": null,
+   "score": 127,
    "lang": "en",
    "title_zh": "媒体制造商 Maxell 为 CD 和 DVD 销量增长 47% 欢呼",
    "summary_zh": "据报道，空白媒体大亨麦克塞尔在社交媒体上为 CD 和 DVD 销量的繁荣欢呼雀跃，据英国一家大型慈善机构称，CD 和 DVD 的销量增长了 47%。",
-   "category": "电脑硬件"
+   "category": "电脑硬件",
+   "comments": 67
   },
   {
    "id": "33a2813dddca",
@@ -4126,6 +4127,19 @@
    "category": "手机"
   },
   {
+   "id": "5f471b9af4a5",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/merry_christmas-news-76056.php",
+   "title": "Merry Christmas!",
+   "summary": "Christmas is here, and it's time to put the spec sheets aside. Let's take a break from the endless stream of product launches and tech news and enjoy a little holiday downtime. Whether you're spending…",
+   "published": "2026-12-25T06:01:02+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "圣诞快乐！",
+   "summary_zh": "圣诞节到了，是时候把规格表放在一边了。让我们从无休无止的产品发布和科技新闻中休息一下，享受一下假期休息吧。无论你是花...",
+   "category": "手机"
+  },
+  {
    "id": "a8214899be76",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/science/1592526.htm",
@@ -7142,5 +7156,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-26T22:27:37+08:00"
+ "updated": "2026-12-27T03:03:05+08:00"
 }
