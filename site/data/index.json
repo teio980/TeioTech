@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T09:23:22+08:00",
+ "updated": "2026-12-26T15:37:10+08:00",
  "dates": [
   {
    "date": "2026-12-26",
-   "count": 116
+   "count": 193
   },
   {
    "date": "2026-12-25",
@@ -192,7 +192,7 @@
    "error": null
   },
   "GitHub Trending": {
-   "count": 15,
+   "count": 14,
    "error": null
   },
   "Product Hunt": {
