@@ -5394,7 +5394,7 @@
    "title": "mlflow/mlflow（Python）",
    "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin…",
    "published": "2026-12-24T02:44:03+00:00",
-   "score": 95,
+   "score": 69,
    "lang": "en",
    "title_zh": "mlflow/mlflow（Python）",
    "summary_zh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制......",
@@ -9411,5 +9411,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-26T05:16:38+08:00"
+ "updated": "2026-12-26T09:23:22+08:00"
 }
