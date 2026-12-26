@@ -21,8 +21,8 @@
    "title": "Inference Cooperative",
    "summary": "",
    "published": "2026-12-25T15:49:54+00:00",
-   "score": 354,
-   "comments": 119,
+   "score": 398,
+   "comments": 134,
    "discuss": "https://news.ycombinator.com/item?id=51050669",
    "lang": "en",
    "title_zh": "推理合作",
@@ -799,8 +799,8 @@
    "title": "The Grug Brained Developer",
    "summary": "",
    "published": "2026-12-25T13:35:44+00:00",
-   "score": 630,
-   "comments": 200,
+   "score": 699,
+   "comments": 214,
    "discuss": "https://news.ycombinator.com/item?id=51049398",
    "lang": "en",
    "title_zh": "脑洞大开的开发者",
@@ -961,6 +961,19 @@
    "title_zh": "iOS 27 更新了 Apple 辅助功能的 5 种方式",
    "summary_zh": "在让残疾人生活更轻松的辅助功能方面，苹果公司已经很强大了。 iOS 27 正在使用人工智能来增强它。",
    "category": "苹果"
+  },
+  {
+   "id": "6954e11da153",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8254026.html",
+   "title": "红豆股份，被上交所纪律处分",
+   "summary": "红豆股份，被上交所纪律处分",
+   "published": "2026-12-25T13:10:27+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "红豆股份，被上交所纪律处分",
+   "summary_zh": "红豆股份，被上交所纪律处分",
+   "category": "互联网"
   },
   {
    "id": "adfb5525dfb2",
@@ -1134,6 +1147,19 @@
    "category": "综合"
   },
   {
+   "id": "b9f362e3d044",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8254029.html",
+   "title": "“三张清单”彰显开放诚意，北京国企再推300项应用场景",
+   "summary": "“三张清单”彰显开放诚意，北京国企再推300项应用场景",
+   "published": "2026-12-25T12:46:57+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "“三张清单”彰显开放诚意，北京国企再推300项应用场景",
+   "summary_zh": "“三张清单”彰显开放诚意，北京国企再推300项应用场景",
+   "category": "互联网"
+  },
+  {
    "id": "744ea34796e7",
    "source": "Hacker News",
    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
@@ -1198,6 +1224,19 @@
    "title_zh": "Distrobox 2.0.0发布（用Go重写）",
    "summary_zh": "评论",
    "category": "开发者"
+  },
+  {
+   "id": "bafa0df746f3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/google-flow",
+   "title": "Google Flow Agent",
+   "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
+   "published": "2026-12-25T12:39:59+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "谷歌流代理",
+   "summary_zh": "Make a 60-second video with voice and music in one chat Discussion |链接",
+   "category": "AI"
   },
   {
    "id": "b53e91141f9c",
@@ -2408,8 +2447,8 @@
    "title": "C-Portify: USB-B to USB-C conversion kit",
    "summary": "",
    "published": "2026-12-25T09:12:35+00:00",
-   "score": 194,
-   "comments": 50,
+   "score": 245,
+   "comments": 81,
    "discuss": "https://news.ycombinator.com/item?id=51047663",
    "lang": "en",
    "title_zh": "C-Portify：USB-B转USB-C转换套件",
@@ -3032,6 +3071,19 @@
    "title_zh": "苹果最终版 iPhone 20 Pro 显示屏设计将于圣诞节泄露",
    "summary_zh": "今年圣诞老人给我们带来了一些不一样的东西。中国富士康工厂泄露的信息显示了下一代 iPhone Pro 的最终显示屏设计。 iPhone 18 Pro 的继任者似乎……",
    "category": "苹果"
+  },
+  {
+   "id": "107a60aa019a",
+   "source": "机核",
+   "url": "https://www.gcores.com/radios/224035",
+   "title": "对画·《记忆管理局》导演&制片丨幸好，还有人愿意花6年时间做7集这样的动画！",
+   "summary": "我跟书宇加上微信有一年多了。好不容易盼到开播，我跑去跟人家说恭喜。至于录节目这事儿，咱再等等，等七集全上了再聊。 结果一等就等了好久，等到这部作品的两位导演和制片人坐在我面前。 聊到最后，书宇说，他今年28岁了，坐在这儿，感觉14岁就在昨天，而在这个越来越快，越来越不确定的时代里，这场对话却意外的让一切都慢了下来。《记忆管理局》或许是这群年轻人第一部商业作品，但我却希望与他们从更早爱上动漫的那一刻…",
+   "published": "2026-12-25T07:39:04+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "对画·《记忆管理局》导演&制片丨幸好，还有人愿意花6年时间做7集这样的动画！",
+   "summary_zh": "我跟书宇加上微信有一年多了。好不容易盼到开播，我跑去跟人家说恭喜。至于录节目这事儿，咱再等等，等七集全上了再聊。 结果一等就等了好久，等到这部作品的两位导演和制片人坐在我面前。 聊到最后，书宇说，他今年28岁了，坐在这儿，感觉14岁就在昨天，而在这个越来越快，越来越不确定的时代里，这场对话却意外的让一切都慢了下来。《记忆管理局》或许是这群年轻人第一部商业作品，但我却希望与他们从更早爱上动漫的那一刻…",
+   "category": "游戏"
   },
   {
    "id": "868e7b0b9815",
@@ -4226,12 +4278,25 @@
    "title": "A proposal for a new KDE design system",
    "summary": "",
    "published": "2026-12-25T04:38:21+00:00",
-   "score": 170,
-   "comments": 91,
+   "score": 299,
+   "comments": 143,
    "discuss": "https://news.ycombinator.com/item?id=51046184",
    "lang": "en",
    "title_zh": "一项关于全新 KDE 设计系统的提案",
    "category": "综合"
+  },
+  {
+   "id": "e5615f90579a",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/solidcraft",
+   "title": "SolidCraft",
+   "summary": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+   "published": "2026-12-25T04:18:39+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "固体工艺",
+   "summary_zh": "Open-source 3D CAD for you and your coding agent Discussion |链接",
+   "category": "新产品"
   },
   {
    "id": "dd6ceb82c7e8",
@@ -6575,7 +6640,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1962,
+   "score": 1280,
    "lang": "en",
    "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
@@ -6588,7 +6653,7 @@
    "title": "google-gemini/demolab（JavaScript）",
    "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 870,
+   "score": 736,
    "lang": "en",
    "title_zh": "google-gemini/demolab（JavaScript）",
    "summary_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
@@ -6653,7 +6718,7 @@
    "title": "kalil0321/reverse-api-engineer（Python）",
    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1504,
+   "score": 1377,
    "lang": "en",
    "title_zh": "kalil0321/reverse-api-engineer（Python）",
    "summary_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
@@ -6692,7 +6757,7 @@
    "title": "alibaba/open-code-review（Go）",
    "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,…",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 469,
+   "score": 437,
    "lang": "en",
    "title_zh": "alibaba/open-code-review（Go）",
    "summary_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，...",
@@ -6770,7 +6835,7 @@
    "title": "Thysrael/Horizon（Python）",
    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 950,
+   "score": 1295,
    "lang": "en",
    "title_zh": "Thysrael/Horizon（Python）",
    "summary_zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。 | 使用人工智能构建你专属的新闻雷达",
@@ -7077,5 +7142,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-26T15:37:10+08:00"
+ "updated": "2026-12-26T22:27:37+08:00"
 }
