@@ -166,8 +166,8 @@
    "title": "Everyone is building something and no one is using anything",
    "summary": "",
    "published": "2026-12-26T15:10:46+00:00",
-   "score": 1317,
-   "comments": 958,
+   "score": 1651,
+   "comments": 1170,
    "discuss": "https://news.ycombinator.com/item?id=51061881",
    "lang": "en",
    "title_zh": "每个人都在建造一些东西，但没有人在使用任何东西",
@@ -297,8 +297,8 @@
    "title": "The bitter lesson of biology: Compute doesn’t always win",
    "summary": "",
    "published": "2026-12-26T14:51:39+00:00",
-   "score": 272,
-   "comments": 318,
+   "score": 371,
+   "comments": 389,
    "discuss": "https://news.ycombinator.com/item?id=51061657",
    "lang": "en",
    "title_zh": "生物学的惨痛教训：计算并不总是获胜",
@@ -311,11 +311,12 @@
    "title": "How BART works",
    "summary": "Comments",
    "published": "2026-12-26T14:38:31+00:00",
-   "score": null,
+   "score": 50,
    "lang": "en",
    "title_zh": "BART 的运作方式",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 25
   },
   {
    "id": "a6e1fb545ec3",
@@ -719,6 +720,19 @@
    "title_zh": "2027 年最适合摄影的智能手机可能不会令人意外",
    "summary_zh": "The Vivo X500 Pro Max impressed in the notebookcheck review with one of the best camera setups on the smartphone market. And if the rumors are right, Vivo’s true flagship, the X500 Ultra, is just arou…",
    "category": "手机"
+  },
+  {
+   "id": "91e4af790948",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519737.html",
+   "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+   "summary": "一场AI之外的创业潮，已悄然展开",
+   "published": "2026-12-26T13:50:45+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "旧时代密码告危，量子计算创业投资已经抢起来了",
+   "summary_zh": "一场AI之外的创业潮，已悄然展开",
+   "category": "科学航天"
   },
   {
    "id": "1f4c06b5a10f",
@@ -1455,6 +1469,19 @@
    "title_zh": "戴尔在美国发布新款经济型 15 英寸笔记本电脑，配备高达 16 GB RAM、1 TB SSD 和 54 Wh 电池",
    "summary_zh": "Dell has started selling the AMD-powered Pro 15 Essential PV15266 in the US following its international release earlier this month. Dell lists the 15.3-inch laptop with up to a Ryzen 7 250 processor,…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "c925bd0f3222",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519715.html",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+   "published": "2026-12-26T11:41:30+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "summary_zh": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+   "category": "开发者"
   },
   {
    "id": "5c0d30feb311",
@@ -2345,6 +2372,32 @@
    "category": "手机"
   },
   {
+   "id": "64071f99477a",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/reverse-api-engineer",
+   "title": "Reverse API Engineer",
+   "summary": "Turn websites into typed API clients Discussion | Link",
+   "published": "2026-12-26T08:41:59+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "逆向API工程师",
+   "summary_zh": "将网站转变为类型化 API 客户端链接",
+   "category": "开发者"
+  },
+  {
+   "id": "278b46be5970",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/t3-code",
+   "title": "T3 Code v0.1.18",
+   "summary": "Run all your coding agents from one open source app Discussion | Link",
+   "published": "2026-12-26T08:41:55+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "T3 代码 v0.1.18",
+   "summary_zh": "从一个开源应用程序运行所有编码代理链接",
+   "category": "开发者"
+  },
+  {
    "id": "583488be42ce",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/047/920.htm",
@@ -2356,6 +2409,19 @@
    "title_zh": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
    "summary_zh": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "5a57d4c1fa06",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/kineforge-walker",
+   "title": "KineForge Walker",
+   "summary": "Watch a small robot learn to walk, live in your browser Discussion | Link",
+   "published": "2026-12-26T08:33:41+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "KineForge沃克",
+   "summary_zh": "观看小机器人学会走路，在您的浏览器中直播 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "b8cc991ee8b9",
@@ -2500,6 +2566,19 @@
    "title_zh": "开发者称已在PlayStation Portal上跑通Steam串流 并获得最新固件root权限",
    "summary_zh": "索尼推出PlayStation Portal，本意是让玩家串流PlayStation游戏。但有一名改装玩家却把这台掌机用来串流Steam。这名开发者网名为scanf。12月23日，他在社交平台X上发布了一张照片，显示Steam正在串流到这台售价250美元的掌机上。两天后，他又宣称已在最新的8.0.0版固件上获得root权限。",
    "category": "游戏"
+  },
+  {
+   "id": "36d32a9286bb",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/elevenlabs-academy",
+   "title": "ElevenLabs Voice Design v4",
+   "summary": "Create realistic AI voices from a simple text description Discussion | Link",
+   "published": "2026-12-26T08:17:42+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "ElevenLabs 语音设计 v4",
+   "summary_zh": "从简单的文本描述创建逼真的人工智能声音链接",
+   "category": "AI"
   },
   {
    "id": "21b107e44fb2",
@@ -2838,6 +2917,19 @@
    "category": "手机"
   },
   {
+   "id": "a42a2743e11d",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519693.html",
+   "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+   "summary": "AI的数据供给，也要拼工业化",
+   "published": "2026-12-26T06:40:41+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+   "summary_zh": "AI的数据供给，也要拼工业化",
+   "category": "AI"
+  },
+  {
    "id": "52d36964f539",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/047/879.htm",
@@ -3028,8 +3120,8 @@
    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
    "summary": "",
    "published": "2026-12-26T06:07:48+00:00",
-   "score": 167,
-   "comments": 42,
+   "score": 221,
+   "comments": 60,
    "discuss": "https://news.ycombinator.com/item?id=51057952",
    "lang": "en",
    "title_zh": "在亚里士多德教亚历山大大帝的学校发现的卵石马赛克",
@@ -3814,8 +3906,8 @@
    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
    "summary": "",
    "published": "2026-12-26T00:31:37+00:00",
-   "score": 253,
-   "comments": 58,
+   "score": 314,
+   "comments": 75,
    "discuss": "https://news.ycombinator.com/item?id=51055663",
    "lang": "en",
    "title_zh": "旨在去除放射性金属的药丸在首次人体试验中耐受性良好",
@@ -4445,8 +4537,8 @@
    "title": "Roughly Here: Finds where you are from network delay alone",
    "summary": "",
    "published": "2026-12-25T20:55:43+00:00",
-   "score": 220,
-   "comments": 96,
+   "score": 289,
+   "comments": 127,
    "discuss": "https://news.ycombinator.com/item?id=51053815",
    "lang": "en",
    "title_zh": "大致如下：仅根据网络延迟查找您所处的位置",
@@ -4832,8 +4924,8 @@
    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
    "summary": "",
    "published": "2026-12-25T19:02:26+00:00",
-   "score": 135,
-   "comments": 24,
+   "score": 184,
+   "comments": 40,
    "discuss": "https://news.ycombinator.com/item?id=51052680",
    "lang": "en",
    "title_zh": "Skymetal 项目：将 Bazel 从 Java 逐步移植到 Rust",
@@ -5380,5 +5472,5 @@
    "category": "手机"
   }
  ],
- "updated": "2026-12-27T09:59:24+08:00"
+ "updated": "2026-12-27T16:39:58+08:00"
 }
