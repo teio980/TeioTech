@@ -6682,7 +6682,7 @@
    "title": "google-gemini/demolab（JavaScript）",
    "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 740,
+   "score": 505,
    "lang": "en",
    "title_zh": "google-gemini/demolab（JavaScript）",
    "summary_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
@@ -6864,7 +6864,7 @@
    "title": "Thysrael/Horizon（Python）",
    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1276,
+   "score": 1578,
    "lang": "en",
    "title_zh": "Thysrael/Horizon（Python）",
    "summary_zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。 | 使用人工智能构建你专属的新闻雷达",
@@ -7171,5 +7171,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-27T16:39:58+08:00"
+ "updated": "2026-12-27T23:40:57+08:00"
 }

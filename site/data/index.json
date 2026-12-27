@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T16:39:58+08:00",
+ "updated": "2026-12-27T23:40:57+08:00",
  "dates": [
   {
    "date": "2026-12-27",
-   "count": 275
+   "count": 446
   },
   {
    "date": "2026-12-26",
@@ -164,7 +164,7 @@
    "error": null
   },
   "钛媒体": {
-   "count": 15,
+   "count": 19,
    "error": null
   },
   "极客公园": {
@@ -173,7 +173,7 @@
   },
   "雷锋网": {
    "count": 0,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.leiphone.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+   "error": "ConnectError: [Errno -2] Name or service not known"
   },
   "量子位": {
    "count": 10,
@@ -196,7 +196,7 @@
    "error": null
   },
   "GitHub Trending": {
-   "count": 15,
+   "count": 11,
    "error": null
   },
   "Product Hunt": {
