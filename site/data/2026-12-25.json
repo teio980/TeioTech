@@ -2599,6 +2599,20 @@
    "category": "苹果"
   },
   {
+   "id": "f552b73656ae",
+   "source": "Hacker News",
+   "url": "https://ratspace.io/",
+   "title": "Rethinking the Linux desktop as a terminal multiplexer",
+   "summary": "",
+   "published": "2026-12-25T08:42:21+00:00",
+   "score": 19,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51047491",
+   "lang": "en",
+   "title_zh": "重新思考 Linux 桌面作为终端多路复用器",
+   "category": "开发者"
+  },
+  {
    "id": "05af6583e1d2",
    "source": "Lobsters",
    "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
@@ -4384,11 +4398,12 @@
    "title": "Scheme Index (R7RS large + SRFIs)",
    "summary": "Comments",
    "published": "2026-12-25T03:20:52+00:00",
-   "score": null,
+   "score": 9,
    "lang": "en",
    "title_zh": "方案索引（R7RS 大 + SRFI）",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 1
   },
   {
    "id": "37b38b958023",
@@ -6654,7 +6669,7 @@
    "title": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1280,
+   "score": 1299,
    "lang": "en",
    "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill（Python）",
    "summary_zh": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
@@ -6667,7 +6682,7 @@
    "title": "google-gemini/demolab（JavaScript）",
    "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 736,
+   "score": 740,
    "lang": "en",
    "title_zh": "google-gemini/demolab（JavaScript）",
    "summary_zh": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
@@ -6732,7 +6747,7 @@
    "title": "kalil0321/reverse-api-engineer（Python）",
    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1377,
+   "score": 1380,
    "lang": "en",
    "title_zh": "kalil0321/reverse-api-engineer（Python）",
    "summary_zh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
@@ -6771,7 +6786,7 @@
    "title": "alibaba/open-code-review（Go）",
    "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,…",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 437,
+   "score": 433,
    "lang": "en",
    "title_zh": "alibaba/open-code-review（Go）",
    "summary_zh": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，...",
@@ -6849,7 +6864,7 @@
    "title": "Thysrael/Horizon（Python）",
    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "published": "2026-12-24T16:49:08+00:00",
-   "score": 1295,
+   "score": 1276,
    "lang": "en",
    "title_zh": "Thysrael/Horizon（Python）",
    "summary_zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。 | 使用人工智能构建你专属的新闻雷达",
@@ -7156,5 +7171,5 @@
    "category": "游戏"
   }
  ],
- "updated": "2026-12-27T06:44:55+08:00"
+ "updated": "2026-12-27T09:59:24+08:00"
 }
