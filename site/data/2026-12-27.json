@@ -32,7 +32,7 @@
    "title": "Panniantong/Agent-Reach（Python）",
    "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "published": "2026-12-27T15:40:57+00:00",
-   "score": 1913,
+   "score": 2228,
    "lang": "en",
    "title_zh": "Panniantong/Agent-Reach（Python）",
    "summary_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
@@ -71,7 +71,7 @@
    "title": "lusor-ai/lusor（TypeScript）",
    "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
    "published": "2026-12-27T15:40:57+00:00",
-   "score": 58,
+   "score": 922,
    "lang": "en",
    "title_zh": "lusor-ai/lusor（TypeScript）",
    "summary_zh": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。",
@@ -84,7 +84,7 @@
    "title": "NVIDIA/warp（Python）",
    "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
    "published": "2026-12-27T15:40:57+00:00",
-   "score": 230,
+   "score": 680,
    "lang": "en",
    "title_zh": "NVIDIA/warp（Python）",
    "summary_zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
@@ -266,8 +266,8 @@
    "title": "Model_Citizens: 40th Chaos Communication Congress",
    "summary": "",
    "published": "2026-12-27T15:05:27+00:00",
-   "score": 233,
-   "comments": 109,
+   "score": 279,
+   "comments": 130,
    "discuss": "https://news.ycombinator.com/item?id=51074580",
    "lang": "en",
    "title_zh": "Model_Citizens：第 40 届混沌通信大会",
@@ -280,8 +280,8 @@
    "title": "Pulling Up the Ladder, Locking Down the Future",
    "summary": "",
    "published": "2026-12-27T15:02:38+00:00",
-   "score": 1158,
-   "comments": 529,
+   "score": 1528,
+   "comments": 632,
    "discuss": "https://news.ycombinator.com/item?id=51074546",
    "lang": "en",
    "title_zh": "拉起梯子，锁定未来",
@@ -778,8 +778,8 @@
    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
    "summary": "",
    "published": "2026-12-27T13:45:12+00:00",
-   "score": 347,
-   "comments": 70,
+   "score": 398,
+   "comments": 81,
    "discuss": "https://news.ycombinator.com/item?id=51073734",
    "lang": "en",
    "title_zh": "Tinyapps.org：适用于 Windows 和 Mac 的 <1.44MB 软件目录",
@@ -870,8 +870,8 @@
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "summary": "",
    "published": "2026-12-27T13:29:24+00:00",
-   "score": 370,
-   "comments": 296,
+   "score": 413,
+   "comments": 323,
    "discuss": "https://news.ycombinator.com/item?id=51073598",
    "lang": "en",
    "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
@@ -1125,6 +1125,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "ea17f8447dd4",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/visiongrep",
+   "title": "visiongrep",
+   "summary": "grep for images, built for AI agents Discussion | Link",
+   "published": "2026-12-27T12:51:26+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "视觉grep",
+   "summary_zh": "grep 用于图像，为 AI 代理构建链接",
+   "category": "AI"
+  },
+  {
    "id": "9d0eca2e244b",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=51073273",
@@ -1137,6 +1150,19 @@
    "lang": "en",
    "title_zh": "问 HN：您最喜欢深刻、优雅或美丽的解释是什么？",
    "category": "综合"
+  },
+  {
+   "id": "b3f3d75f428a",
+   "source": "机核",
+   "url": "https://www.gcores.com/radios/224098",
+   "title": "S.P.174.诚意，能力，梦想——影之刃红黑榜（红榜）",
+   "summary": "作为一个赶热点从来只能凑个末班车的电台，在年末例行节目之后终于把影之刃节目端了出来 节目依旧一篇红（吹）一篇黑（踩）",
+   "published": "2026-12-27T12:42:20+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "S.P.174.诚意，能力，梦想——影之刃红黑榜（红榜）",
+   "summary_zh": "作为一个赶热点从来只能凑个末班车的电台，在年末例行节目之后终于把影之刃节目端了出来 节目依旧一篇红（吹）一篇黑（踩）",
+   "category": "游戏"
   },
   {
    "id": "31ab5e1e9f11",
@@ -1581,14 +1607,26 @@
    "category": "电脑硬件"
   },
   {
+   "id": "788dda9655bb",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519851.html",
+   "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+   "summary": "",
+   "published": "2026-12-27T11:16:52+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+   "category": "AI"
+  },
+  {
    "id": "9544241178be",
    "source": "Hacker News",
    "url": "https://eprint.iacr.org/2026/3595",
    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
    "summary": "",
    "published": "2026-12-27T11:10:56+00:00",
-   "score": 565,
-   "comments": 175,
+   "score": 625,
+   "comments": 189,
    "discuss": "https://news.ycombinator.com/item?id=51072633",
    "lang": "en",
    "title_zh": "SHA-512 的新碰撞攻击（37 步和 38 步实际碰撞）",
@@ -1605,6 +1643,31 @@
    "lang": "zh",
    "title_zh": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
    "summary_zh": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。 欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲参与这场竞争的紧迫性前所未有，必须加快自主模型的研发，避免完全依赖欧盟以外的国…",
+   "category": "AI"
+  },
+  {
+   "id": "aec98939348d",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519825.html",
+   "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+   "summary": "",
+   "published": "2026-12-27T11:06:33+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+   "category": "AI"
+  },
+  {
+   "id": "5343d27a89f3",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519838.html",
+   "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+   "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+   "published": "2026-12-27T11:05:09+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+   "summary_zh": "7款在研，1款上市，搭建肾病新药矩阵",
    "category": "AI"
   },
   {
@@ -1697,6 +1760,18 @@
    "title_zh": "2027 款九号 N3 系列电动摩托车发布，首发 4399 元起",
    "summary_zh": "IT之家 12 月 27 日消息，九号公司今日发布了 2027 款九号 N3 系列电摩，九号 N3 80 新品首发价 4399 元起，九号 N3 90 新品首发价 4899 元起，12 月 27 日 19:00 正式开启新品预约。 据介绍，新品最大功率 2300W，极速可达 55km/h，配备 40L 大座桶及 400mm × 400mm 大踏板，同时标配挂钩与双手套箱；升级 M 系高强度围栏式车…",
    "category": "综合"
+  },
+  {
+   "id": "90e3f69be73f",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519809.html",
+   "title": "刚刚，AI解决马桶水溅屁股难题",
+   "summary": "",
+   "published": "2026-12-27T10:55:06+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "刚刚，AI解决马桶水溅屁股难题",
+   "category": "AI"
   },
   {
    "id": "fa53d6d16725",
@@ -5917,5 +5992,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-28T11:34:51+08:00"
+ "updated": "2026-12-28T20:25:07+08:00"
 }
