@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28T07:49:37+08:00",
+ "updated": "2026-12-28T11:34:51+08:00",
  "dates": [
   {
    "date": "2026-12-28",
-   "count": 127
+   "count": 253
   },
   {
    "date": "2026-12-27",
-   "count": 451
+   "count": 452
   },
   {
    "date": "2026-12-26",
-   "count": 417
+   "count": 418
   },
   {
    "date": "2026-12-25",
@@ -92,8 +92,8 @@
    "error": null
   },
   "The Register": {
-   "count": 40,
-   "error": null
+   "count": 0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.theregister.com/headlines.atom'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   "MIT Tech Review": {
    "count": 10,
@@ -168,7 +168,7 @@
    "error": null
   },
   "钛媒体": {
-   "count": 19,
+   "count": 17,
    "error": null
   },
   "极客公园": {
@@ -177,7 +177,7 @@
   },
   "雷锋网": {
    "count": 0,
-   "error": "ConnectError: [Errno -2] Name or service not known"
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.leiphone.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   "量子位": {
    "count": 10,
