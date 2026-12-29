@@ -99,8 +99,8 @@
    "title": "QBasically",
    "summary": "",
    "published": "2026-12-28T15:40:59+00:00",
-   "score": 235,
-   "comments": 92,
+   "score": 280,
+   "comments": 101,
    "discuss": "https://news.ycombinator.com/item?id=51089265",
    "lang": "en",
    "title_zh": "Q基本上",
@@ -445,6 +445,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "3a552091767d",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/latte",
+   "title": "Latte",
+   "summary": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
+   "published": "2026-12-28T14:51:36+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "拿铁",
+   "summary_zh": "排队克劳德代码，关闭你的笔记本电脑，上床睡觉讨论 |链接",
+   "category": "电脑硬件"
+  },
+  {
    "id": "e25fe37d262e",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
@@ -562,6 +575,19 @@
    "category": "手机"
   },
   {
+   "id": "c48ff81a2db3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+   "title": "Ask by AllthingsPM",
+   "summary": "Ask a product question, see who said it and where Discussion | Link",
+   "published": "2026-12-28T14:32:47+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "通过 AllthingsPM 询问",
+   "summary_zh": "问一个产品问题，看看是谁说的以及在哪里说的 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "843066f82ece",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/048/784.htm",
@@ -573,6 +599,19 @@
    "title_zh": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
    "summary_zh": "IT之家 12 月 28 日消息，PC DIY 硬件品牌 TCOMAS（钛钽）本月 21 日宣布将在 CES 2027 上展出多款新品，包括处理器 AIO 液冷散热器和全新的内存模组散热产品线。 ▲ VELA 在今年先后推出凹三面屏 EXIT D3、主板微景观 GATE 后，该品牌将在 CES 2027 带来 VELA 和 SYNC 这两款新的液冷：VELA 结合 曲面 OLED 与隐藏式上出水管…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "a019819d32d3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/cloudy-7",
+   "title": "Cloudy",
+   "summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
+   "published": "2026-12-28T14:30:29+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "多云",
+   "summary_zh": "仅 567 KB – Mac 菜单栏中的 Cloudflare Workers 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "2aa7200c4501",
@@ -846,6 +885,20 @@
    "title_zh": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
    "summary_zh": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。 IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通过提前研讨规划提升通过率，可申请预约 1v1 专家沟通服务。申请通过后，审核专家将通过 华为云会议 展开深度交流。 预约…",
    "category": "手机"
+  },
+  {
+   "id": "359943aba1c5",
+   "source": "Hacker News",
+   "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+   "title": "ESPC386: An ESP32-Powered PC Emulator",
+   "summary": "",
+   "published": "2026-12-28T13:47:54+00:00",
+   "score": 45,
+   "comments": 13,
+   "discuss": "https://news.ycombinator.com/item?id=51087520",
+   "lang": "en",
+   "title_zh": "ESPC386：ESP32 支持的 PC 模拟器",
+   "category": "电脑硬件"
   },
   {
    "id": "6a9472fc0896",
@@ -1293,6 +1346,20 @@
    "category": "综合"
   },
   {
+   "id": "0b48d2eba35a",
+   "source": "Hacker News",
+   "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+   "title": "Sinclair's Mysterious Japanese Laptop",
+   "summary": "",
+   "published": "2026-12-28T12:41:24+00:00",
+   "score": 39,
+   "comments": 5,
+   "discuss": "https://news.ycombinator.com/item?id=51086682",
+   "lang": "en",
+   "title_zh": "辛克莱的神秘日本笔记本电脑",
+   "category": "电脑硬件"
+  },
+  {
    "id": "aa8dc719095b",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/048/765.htm",
@@ -1344,6 +1411,19 @@
    "title_zh": "美国假日零售销售创四年来最强增速 电子产品与软件消费激增18.4%",
    "summary_zh": "尽管面临高通胀、高利率及生活成本上升的压力，美国消费者在2026年假日购物季仍展现出较强的消费韧性。Visa和万事达卡发布的初步统计数据显示，美国假日零售销售额分别同比增长5.0%和5.7%，其中万事达卡录得2022年以来最快的增长速度。",
    "category": "电脑硬件"
+  },
+  {
+   "id": "1f5b9993a274",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+   "summary": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-28T12:35:35+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+   "summary_zh": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "汽车出行"
   },
   {
    "id": "3fba454b4165",
@@ -1503,7 +1583,7 @@
    "title": "thisnick/agent-wechat（Rust）",
    "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
    "published": "2026-12-28T12:25:07+00:00",
-   "score": 841,
+   "score": 1875,
    "lang": "en",
    "title_zh": "thisnick/agent-wechat（Rust）",
    "summary_zh": "用于桌面、CLI、API 和 AI 代理的开源微信客户端替代方案 (OpenClaw) · 开源微信客户端",
@@ -1516,7 +1596,7 @@
    "title": "BitterSecurity/Decepticon（Python）",
    "summary": "Autonomous Hacking Agent for Red Team",
    "published": "2026-12-28T12:25:07+00:00",
-   "score": 1546,
+   "score": 2514,
    "lang": "en",
    "title_zh": "BitterSecurity/Decepticon（Python）",
    "summary_zh": "红队自主黑客代理",
@@ -1560,6 +1640,19 @@
    "title_zh": "大疆 Osmo Nano 2 旗舰穿戴相机开启预约，提供六款配色",
    "summary_zh": "IT之家 12 月 28 日消息，大疆 Osmo Nano 2 今日开启预约，定位“旗舰穿戴相机”，提供多达六款配色。 截至IT之家发文，大疆官方暂未公布新品的配置和价格信息。官方海报显示， 新品将于 2027 年 1 月 7 日 19:00 发布 ，感兴趣的朋友可以关注IT之家后续报道。",
    "category": "手机"
+  },
+  {
+   "id": "8da83bcc76cd",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/telegram-messenger",
+   "title": "TinyASR by Telegram",
+   "summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+   "published": "2026-12-28T12:18:27+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Telegram 的 TinyASR",
+   "summary_zh": "75 种语言的离线语音转文本，一个模型约 35 MB 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "5acf3e52b0de",
@@ -1767,6 +1860,19 @@
    "title_zh": "中国 GPU 制造商 Moore Threads 表示 Lushan 卡的游戏性能提升了 15 倍，光线追踪能力提高了 50 倍，内存高达 64 GB，支持多帧生成和 DirectX 12 Ultimate",
    "summary_zh": "Moore Threads正准备推出基于华钢架构的Lushan显卡。",
    "category": "电脑硬件"
+  },
+  {
+   "id": "fdf9cdf7f8e3",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519965.html",
+   "title": "刚刚，中国第一家年销百万的新势力诞生了",
+   "summary": "在慢行业里做确定的事",
+   "published": "2026-12-28T11:49:55+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "刚刚，中国第一家年销百万的新势力诞生了",
+   "summary_zh": "在慢行业里做确定的事",
+   "category": "AI"
   },
   {
    "id": "d6138ada5904",
@@ -2131,6 +2237,19 @@
    "title_zh": "南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元",
    "summary_zh": "IT之家 12 月 28 日消息，南京市工信局、市财政局今日印发《关于组织 2026—2027 年南京市词元券（第一批）兑付的通知》，启动南京市首批词元券（Token 券）兑付工作。 据通知，词元券主要支持用算主体围绕 模型训练、模型部署推理、智能产品开发应用 等开展技术研发、产品开发、应用创新相关业务。对高校院所等科技创新主体，主要支持科学研究产学研合作、产业化项目等。支持 OPC 社区采购智算…",
    "category": "综合"
+  },
+  {
+   "id": "cf29b7e4700f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/clipstyles",
+   "title": "ClipStyles",
+   "summary": "The video editor for Claude that makes finished reels Discussion | Link",
+   "published": "2026-12-28T11:22:24+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "剪辑样式",
+   "summary_zh": "克劳德的视频编辑器，制作成品卷轴 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "b3ab2ac2e62e",
@@ -2566,6 +2685,20 @@
    "category": "开发者"
   },
   {
+   "id": "8722d42a1232",
+   "source": "Hacker News",
+   "url": "https://iamtechartist.com/medical-imaging/",
+   "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+   "summary": "",
+   "published": "2026-12-28T10:18:12+00:00",
+   "score": 53,
+   "comments": 18,
+   "discuss": "https://news.ycombinator.com/item?id=51085018",
+   "lang": "en",
+   "title_zh": "医学成像：X 射线、CT、超声波、宠物和 MRI 的工作原理",
+   "category": "综合"
+  },
+  {
    "id": "c9d2b93a0ab8",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Samsung-s-next-foldable-smartphones-could-bring-back-the-S-Pen.1489722.0.html",
@@ -2733,6 +2866,18 @@
    "title_zh": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
    "summary_zh": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。 灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取； 视觉遥操零穿戴，普通相机即可实时驱动 22 个自由度，换人换设备快速校准，…",
    "category": "开发者"
+  },
+  {
+   "id": "ba9b0496341d",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519961.html",
+   "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+   "summary": "",
+   "published": "2026-12-28T09:56:53+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+   "category": "AI"
   },
   {
    "id": "424dc0afc74a",
@@ -2904,6 +3049,19 @@
    "category": "AI"
   },
   {
+   "id": "31fa359d7ff8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/jife",
+   "title": "Jife",
+   "summary": "Live English subtitles for Japanese TV, on your Google TV Discussion | Link",
+   "published": "2026-12-28T09:30:53+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "吉夫",
+   "summary_zh": "日本电视的实时英文字幕，在您的 Google TV 讨论中 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "58c23260b90e",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/048/613.htm",
@@ -3061,6 +3219,20 @@
    "category": "汽车出行"
   },
   {
+   "id": "bb31715a959f",
+   "source": "Hacker News",
+   "url": "https://xorvoid.com/milk_and_cookies.html",
+   "title": "Milk and Cookies: An Abstract Algebra",
+   "summary": "",
+   "published": "2026-12-28T09:13:51+00:00",
+   "score": 55,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51084377",
+   "lang": "en",
+   "title_zh": "牛奶和饼干：抽象代数",
+   "category": "综合"
+  },
+  {
    "id": "ea0b9d320ab3",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Galaxy-S22-Pixel-7-and-more-Phone-updates-ending-in-2027.1488891.0.html",
@@ -3151,6 +3323,19 @@
    "title_zh": "影石创新拟投 1.05 亿元，研发首款可换镜头微单相机和新一代手持云台相机",
    "summary_zh": "IT之家 12 月 28 日消息，影石创新今日公告称，公司拟使用超募资金 10,546.79 万元（约 1.05 亿元）投资新建“新一代影像硬件平台研发项目”。 据公告信息，该项目围绕 可换镜头微单相机及新一代消费级手持云台相机 两个方向开展研发，预计 2028 年 7 月达到预定可使用状态。该事项已经公司第三届董事会第七次会议审议通过，尚需提交股东会审议。 公告称，微单相机项目为公司首款可换镜头…",
    "category": "手机"
+  },
+  {
+   "id": "f87f0bbb4b75",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519952.html",
+   "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+   "summary": "工业仿真迎来Scaling新维度",
+   "published": "2026-12-28T09:03:02+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+   "summary_zh": "工业仿真迎来Scaling新维度",
+   "category": "AI"
   },
   {
    "id": "9d8445205fc8",
@@ -6131,6 +6316,20 @@
    "category": "手机"
   },
   {
+   "id": "3cd06eb94c9c",
+   "source": "Hacker News",
+   "url": "https://github.com/kklemon/gpucc",
+   "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+   "summary": "",
+   "published": "2026-12-27T22:56:12+00:00",
+   "score": 82,
+   "comments": 35,
+   "discuss": "https://news.ycombinator.com/item?id=51079151",
+   "lang": "en",
+   "title_zh": "Show HN：gpucc – 一个完全基于 GPU 的实验性 C 编译器",
+   "category": "电脑硬件"
+  },
+  {
    "id": "d8942b519024",
    "source": "Hacker News",
    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
@@ -6660,7 +6859,7 @@
    "title": "Thysrael/Horizon（Python）",
    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "published": "2026-12-27T20:07:15+00:00",
-   "score": 1853,
+   "score": 1223,
    "lang": "en",
    "title_zh": "Thysrael/Horizon（Python）",
    "summary_zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。 | 使用人工智能构建你专属的新闻雷达",
@@ -7663,5 +7862,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-29T12:33:31+08:00"
+ "updated": "2026-12-29T21:01:50+08:00"
 }

@@ -32,7 +32,7 @@
    "title": "Panniantong/Agent-Reach（Python）",
    "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "published": "2026-12-27T15:40:57+00:00",
-   "score": 2232,
+   "score": 1682,
    "lang": "en",
    "title_zh": "Panniantong/Agent-Reach（Python）",
    "summary_zh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
@@ -58,7 +58,7 @@
    "title": "HeyPuter/everything（JavaScript）",
    "summary": "We're rebuilding and open-sourcing the world’s software from scratch.",
    "published": "2026-12-27T15:40:57+00:00",
-   "score": 1529,
+   "score": 2380,
    "lang": "en",
    "title_zh": "HeyPuter/everything（JavaScript）",
    "summary_zh": "我们正在从头开始重建和开源世界软件。",
@@ -876,6 +876,19 @@
    "lang": "en",
    "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
    "category": "电脑硬件"
+  },
+  {
+   "id": "d5ae79567f8b",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/dinghy-2",
+   "title": "Dinghy Chat",
+   "summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
+   "published": "2026-12-27T13:27:04+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "小艇聊天",
+   "summary_zh": "Crisp 和 Intercom Discussion 的简单开源替代方案 |链接",
+   "category": "开发者"
   },
   {
    "id": "0064350f9a00",
@@ -2731,11 +2744,12 @@
    "title": "NetBSD The operating system that refuses to retire",
    "summary": "Comments",
    "published": "2026-12-27T08:03:08+00:00",
-   "score": null,
+   "score": 115,
    "lang": "en",
    "title_zh": "NetBSD 拒绝退休的操作系统",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 65
   },
   {
    "id": "edccfcb6c98d",
@@ -4328,11 +4342,12 @@
    "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out",
    "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were on…",
    "published": "2026-12-26T23:41:00+00:00",
-   "score": null,
+   "score": 158,
    "lang": "en",
    "title_zh": "新的 PlayStation 隐私政策让索尼可以根据个人数据训练人工智能，并且没有选择退出",
    "summary_zh": "索尼更新了 PlayStation 隐私政策，表示可能会使用玩家的个人信息来训练人工智能和机器学习模型。该规则于 9 月下旬生效，但许多用户仍在……",
-   "category": "AI"
+   "category": "AI",
+   "comments": 86
   },
   {
    "id": "ca76c4c363a9",
@@ -5992,5 +6007,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-29T12:33:31+08:00"
+ "updated": "2026-12-29T21:01:50+08:00"
 }
