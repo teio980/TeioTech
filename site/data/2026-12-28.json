@@ -796,6 +796,20 @@
    "category": "综合"
   },
   {
+   "id": "3600000b0495",
+   "source": "Hacker News",
+   "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
+   "title": "Building a C++ Build System with C++ Modules Support",
+   "summary": "",
+   "published": "2026-12-28T13:58:56+00:00",
+   "score": 15,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=51087680",
+   "lang": "en",
+   "title_zh": "构建支持 C++ 模块的 C++ 构建系统",
+   "category": "综合"
+  },
+  {
    "id": "a0a453f03025",
    "source": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
@@ -3165,6 +3179,19 @@
    "title_zh": "采用 OLED 面板、Zen 5 处理器的 HP OmniBook X Flip 14 折扣低于 1100 美元",
    "summary_zh": "交易 | OmniBook X Flip 14 配备色彩鲜艳的 OLED 触摸显示屏、AMD 的 Ryzen AI 7 445 处理器、24 GB RAM 和 1 TB 存储空间。连接性也不错，因为它有一对 USB4…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "4dc321447bfd",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/resaved",
+   "title": "Resaved",
+   "summary": "Every post you saved. One library on your Mac Discussion | Link",
+   "published": "2026-12-28T09:20:26+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "已重新保存",
+   "summary_zh": "",
+   "category": "新产品"
   },
   {
    "id": "a3934d60b75a",
@@ -5975,6 +6002,20 @@
    "category": "AI"
   },
   {
+   "id": "ea07f74da2f3",
+   "source": "Hacker News",
+   "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
+   "title": "Unbricking a Fiio Echo Mini",
+   "summary": "",
+   "published": "2026-12-28T00:32:13+00:00",
+   "score": 26,
+   "comments": 8,
+   "discuss": "https://news.ycombinator.com/item?id=51079885",
+   "lang": "en",
+   "title_zh": "恢复Fiio Echo Mini",
+   "category": "综合"
+  },
+  {
    "id": "8d0121cc9f79",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/048/287.htm",
@@ -7862,5 +7903,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-29T21:01:50+08:00"
+ "updated": "2026-12-30T04:44:52+08:00"
 }
