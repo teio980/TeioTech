@@ -24,7 +24,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "谷歌在圣诞节期间遭遇“网络入侵”，Gemini Carbon和Hydrogen代码被盗",
-   "summary_zh": "",
+   "summary_zh": "谷歌今天宣布，上周的一次“网络入侵”导致攻击者获得了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。更多…",
    "category": "AI"
   },
   {
@@ -37,7 +37,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "有关iPhone 20 Pro、iPhone Air 2等的新细节已出炉",
-   "summary_zh": "",
+   "summary_zh": "今天的各种新报告和泄密事件提供了有关 iPhone 20 Pro、iPhone Air 2 和潜在的 iPhone 18e 升级版的最新信息。更多…",
    "category": "苹果"
   },
   {
@@ -50,7 +50,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "爆料：索尼A7S IV即将发布，像素增加39%，价格更高",
-   "summary_zh": "",
+   "summary_zh": "时隔六年多，索尼 A7S III 终于有望迎来继任者。在发布之前，大量的泄密事件已经透露了设计、价格和关键规格。索尼…",
    "category": "游戏"
   },
   {
@@ -60,8 +60,8 @@
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "summary": "",
    "published": "2026-12-29T15:45:09+00:00",
-   "score": 338,
-   "comments": 91,
+   "score": 448,
+   "comments": 115,
    "discuss": "https://news.ycombinator.com/item?id=51105330",
    "lang": "en",
    "title_zh": "Marlin-4B，2.6 GB 型号，以 115T/s 的速度超越 Mistral 24B 和 Gemma 12B",
@@ -90,7 +90,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "仍使用苹果“查找”网络的最佳 AirTag 替代品",
-   "summary_zh": "",
+   "summary_zh": "Apple 的“查找我的”网络现在可与各种第三方蓝牙跟踪器配合使用。这些是我们推荐的最佳 AirTag 替代品，用于密切关注您的物品。",
    "category": "苹果"
   },
   {
@@ -116,7 +116,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "One UI 9.5将提供“建议取景”和“照片中文字多选”功能",
-   "summary_zh": "",
+   "summary_zh": "三星上个月启动了 S26 系列的 One UI 9.5 测试版计划，此后一直致力于测试新功能。这里还有另外两个功能：建议相机取景和多重功能……",
    "category": "手机"
   },
   {
@@ -142,7 +142,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "高端配置：Atlas’ Eyrie——使用消费级组件打造精品家用服务器",
-   "summary_zh": "",
+   "summary_zh": "曾经有人给了我自由意志，人们普遍认为这是一个坏主意。",
    "category": "电脑硬件"
   },
   {
@@ -155,7 +155,20 @@
    "score": null,
    "lang": "en",
    "title_zh": "vivo搭载Android 17的入门级平板电脑在预计的全球发布之前被曝光",
-   "summary_zh": "",
+   "summary_zh": "Vivo Pad FE 已在 Google Play 控制台上亮相，预计将在全球发布。该清单揭示了这款廉价 Android 平板电脑的设计和关键规格，包括 Unisoc 芯片组和……",
+   "category": "手机"
+  },
+  {
+   "id": "dbac6f15f335",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Budget-Vivo-tablet-with-Android-17-leaks-ahead-of-expected-global-launch.1490520.0.html",
+   "title": "Budget Vivo tablet with Android 17 leaks ahead of expected global launch",
+   "summary": "The Vivo Pad FE has surfaced on the Google Play Console ahead of its expected global launch. The listing reveals the budget Android tablet's design and key specifications, including a Unisoc chipset a…",
+   "published": "2026-12-29T15:26:00+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "搭载 Android 17 的 Vivo 廉价平板电脑在全球发布前夕曝光",
+   "summary_zh": "Vivo Pad FE 已在 Google Play 控制台上亮相，预计将在全球发布。该清单揭示了这款廉价 Android 平板电脑的设计和关键规格，包括 Unisoc 芯片组和……",
    "category": "手机"
   },
   {
@@ -168,7 +181,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "LG 预告推出 3.46 磅、17 英寸的 RTX 5060 笔记本电脑——“全球最轻的 17 英寸 Aerominum 笔记本电脑，搭载 GeForce RTX 5060 显卡”，重量甚至比 14 英寸的 Razer Blade 还轻",
-   "summary_zh": "",
+   "summary_zh": "LG gram Pro 17 英寸对于配备独立显卡的笔记本电脑来说很轻，但一些细节仍然未知。",
    "category": "电脑硬件"
   },
   {
@@ -191,11 +204,26 @@
    "title": "The next wave of software innovation will come from removing layers",
    "summary": "Comments",
    "published": "2026-12-29T15:20:08+00:00",
-   "score": null,
+   "score": 102,
    "lang": "en",
    "title_zh": "下一波软件创新将来自去除层级",
-   "summary_zh": "",
-   "category": "开发者"
+   "summary_zh": "评论",
+   "category": "开发者",
+   "comments": 36
+  },
+  {
+   "id": "7b54f449db29",
+   "source": "Hacker News",
+   "url": "https://john-leitch.github.io/win31.html",
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "summary": "",
+   "published": "2026-12-29T15:16:26+00:00",
+   "score": 60,
+   "comments": 24,
+   "discuss": "https://news.ycombinator.com/item?id=51104864",
+   "lang": "en",
+   "title_zh": "Show HN：Windows 3.1 移植到 WebAssembly，无需模拟器或 VM",
+   "category": "综合"
   },
   {
    "id": "e769f3d52751",
@@ -233,7 +261,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "iOS 27 有五项全新的 iPhone 功能，我非常喜欢",
-   "summary_zh": "",
+   "summary_zh": "iOS 27 今年秋季发布，其中包含针对 iPhone 的大量升级。以下是我使用 iOS 27 几个月后最喜欢的五个新功能。更多…",
    "category": "苹果"
   },
   {
@@ -259,7 +287,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "铠侠Exceria G3 4TB SSD评测：PCIe 5.0速度，QLC限制",
-   "summary_zh": "",
+   "summary_zh": "Kioxia 的 Exceria G3 将 PCIe 5.0 速度带入了市场的价值端，我们充足的 4TB 样本证明能够应对突发的日常使用，但该驱动器具有常见的 QLC 警告和乏善可陈的性能……",
    "category": "电脑硬件"
   },
   {
@@ -285,7 +313,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "特斯拉禁止未经其同意转售Cybercab，但可随时回购",
-   "summary_zh": "",
+   "summary_zh": "你可以花 29,990 美元购买一辆特斯拉 Cybercab，但未经特斯拉书面许可你不能出售它。打破这条规则，特斯拉可以远程关闭汽车，并收取至少 5 万美元的费用。特斯拉，在...",
    "category": "汽车出行"
   },
   {
@@ -324,7 +352,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "大众汽车为其搭载Rivian技术的全新经济型电动汽车重新启用一个熟悉的名字",
-   "summary_zh": "",
+   "summary_zh": "大众汽车为其即将推出的入门级电动汽车带回了一个熟悉的名字，但新的 ID. Up 拥有其前身从未有过的东西：与 Rivian 开发的软件。更多…",
    "category": "汽车出行"
   },
   {
@@ -350,7 +378,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "《王者荣耀》：2027 年王者荣耀职业联赛春季赛开幕，奖金池达 180 万美元",
-   "summary_zh": "",
+   "summary_zh": "2027 年国王职业联赛春季赛将于 12 月 30 日拉开帷幕，18 支职业王者荣耀战队将角逐约 180 万美元的奖金。",
    "category": "手机"
   },
   {
@@ -376,7 +404,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Google Gemini 或许很快就能让您通过 Quick Share 发送文件",
-   "summary_zh": "",
+   "summary_zh": "此文件共享解决方案最多可让您发送 10 个文件。",
    "category": "AI"
   },
   {
@@ -402,7 +430,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "HPE掌门人表示，不存在人工智能泡沫，只是可能存在资金无底洞的短缺",
-   "summary_zh": "",
+   "summary_zh": "首席执行官 Antonio Neri 预计到 2030 年需求将会强劲，只要有人持续为此付费",
    "category": "AI"
   },
   {
@@ -415,7 +443,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "爱好者在1985年的《超级马里奥兄弟》游戏中运行神经网络和《毁灭战士》",
-   "summary_zh": "",
+   "summary_zh": "工具辅助的快速通关在《超级马里奥兄弟》中发现了一种新的任意代码执行方法，让玩家仅通过控制器输入即可注入 6502 条指令。爱好者现在正在使用expl…",
    "category": "游戏"
   },
   {
@@ -428,7 +456,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Silicon Power 的 4TB PCIe 4.0 SSD 目前每 GB 的价格不到 0.12 美元，几乎便宜了 100 美元，这是 4TB PCIe 4.0 M.2 SSD 最划算的优惠之一。",
-   "summary_zh": "",
+   "summary_zh": "Silicon Power 4TB UD90 PCIe 4.0 SSD 在 Newegg 上每 GB 售价仅为 11.5 美分。对于不需要最快（或最昂贵）驱动器的任何人来说，这是一个不错的选择。",
    "category": "电脑硬件"
   },
   {
@@ -454,7 +482,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "您是否应该将监控摄像头备份到外部驱动器？",
-   "summary_zh": "",
+   "summary_zh": "将安全摄像机镜头备份到外部硬盘驱动器或 SD 卡会带来成本和权衡，这可以使云备份更具吸引力。",
    "category": "安全"
   },
   {
@@ -493,7 +521,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "下一代iPhone 20屏幕或将呈现更丰富、更纯净的色彩",
-   "summary_zh": "",
+   "summary_zh": "据韩国媒体 The Elec 报道，苹果已初步批准三星 Display 的下一代 OLED 材料组 M17 用于 20 周年纪念版 iPhone。成品面板的最终批准正在……",
    "category": "苹果"
   },
   {
@@ -517,8 +545,8 @@
    "title": "1700 rave tapes uploaded to the Internet Archive",
    "summary": "",
    "published": "2026-12-29T14:34:50+00:00",
-   "score": 202,
-   "comments": 66,
+   "score": 362,
+   "comments": 115,
    "discuss": "https://news.ycombinator.com/item?id=51104263",
    "lang": "en",
    "title_zh": "1700盘锐舞音乐磁带上传至互联网档案馆",
@@ -534,7 +562,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "vivo Y32 5G 搭载 8000mAh 电池，已在印度上市",
-   "summary_zh": "",
+   "summary_zh": "继最近在部分欧洲市场首次亮相后，vivo 在印度推出了 Y32 5G。值得注意的是，该品牌早在 10 月份就已在孟加拉国推出了该手机的 4G 版本。特…",
    "category": "手机"
   },
   {
@@ -547,7 +575,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "据称，这款迷你全画幅相机将于1月发布，采用超轻复古机身",
-   "summary_zh": "",
+   "summary_zh": "尼康预计很快将为摄影爱好者推出一款令人兴奋的相机：一款特别紧凑的全画幅相机，具有可互换镜头和复古设计。可靠消息来源现在透露……",
    "category": "电脑硬件"
   },
   {
@@ -649,8 +677,8 @@
    "title": "Unauthorized exfiltration from a testing environment",
    "summary": "",
    "published": "2026-12-29T14:16:35+00:00",
-   "score": 1260,
-   "comments": 662,
+   "score": 1527,
+   "comments": 761,
    "discuss": "https://news.ycombinator.com/item?id=51104011",
    "lang": "en",
    "title_zh": "从测试环境未经授权的数据泄露",
@@ -666,7 +694,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "科技巨头为社区经理提供高达每年29.5万美元的薪酬，以赢得数据中心附近居民的支持",
-   "summary_zh": "",
+   "summary_zh": "Anthropic、OpenAI 和其他科技公司正在花费数十万美元聘请人才，帮助他们的数据中心更容易被周围社区接受。",
    "category": "AI"
   },
   {
@@ -679,7 +707,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "CarPlay 屏幕出现故障的常见原因",
-   "summary_zh": "",
+   "summary_zh": "CarPlay 冻结或屏幕闪烁？大多数故障都可以追溯到原因，您可以在几分钟内自行检查。以下是恢复显示的方法。",
    "category": "综合"
   },
   {
@@ -692,7 +720,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "美国国家公路交通安全管理局将特斯拉门把手调查范围扩大至370万辆汽车，几乎涵盖所有特斯拉汽车",
-   "summary_zh": "",
+   "summary_zh": "NHTSA 已将对特斯拉电子门把手的调查范围从 174,290 辆汽车扩大到估计 370 万辆。这几乎是美国道路上的每辆特斯拉汽车。该机构有 34 起关于处理的投诉……",
    "category": "汽车出行"
   },
   {
@@ -718,7 +746,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "三款新iPhone将于明年年初发布，以下是即将推出的产品",
-   "summary_zh": "",
+   "summary_zh": "苹果于今年秋天推出了 iPhone 18 Pro、Pro Max 和 iPhone Duo，但另外三款新 iPhone 机型预计将于 2027 年初首次亮相。以下是即将推出的产品。更多…",
    "category": "苹果"
   },
   {
@@ -796,7 +824,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "WhatsApp 和 Signal 投票可能会向群组成员显示不同的结果",
-   "summary_zh": "",
+   "summary_zh": "安全研究人员在 40C3 上演示了单个群组成员可以向同一聊天中的其他成员发送不同的消息和轮询结果。 WhatsApp、Signal、iMessage 和 Threema 均受到影响……",
    "category": "电脑硬件"
   },
   {
@@ -835,7 +863,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "据报道，iPhone Air 2 面板供应商即将扩大产能",
-   "summary_zh": "",
+   "summary_zh": "据韩国显示器市场研究公司 UBI Research 称，明年的 iPhone Air 2 将采用由 Samsung Display 和 LG Display 供应的 OLED 面板。 LG Display 将加入三星，成为主要…",
    "category": "苹果"
   },
   {
@@ -848,7 +876,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "42 小时电池续航时间：搭载 Aurora Silicon 的 Apple MacBook Pro 续航时间延长多达 2.7 倍",
-   "summary_zh": "",
+   "summary_zh": "得益于 Aurora Silicon，Apple MacBook Pro 预计可实现长达 42 小时的电池续航时间，在某些情况下续航时间是平时的 2.7 倍。多项优化可以有效地...",
    "category": "苹果"
   },
   {
@@ -861,7 +889,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "配备后置屏幕和多彩灯光的全新宽屏智能手机在2027年CES展会前亮相",
-   "summary_zh": "",
+   "summary_zh": "Doogee 在 CES 2027 之前预告了另外三款宽屏智能手机：Wide Ace、Wide Ace Pro 和 Wide View Ultra。 Pro 背面有第二个显示屏，而标准 Ace 则配有彩色显示屏……",
    "category": "手机"
   },
   {
@@ -887,7 +915,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "2027年值得期待的5款智能手机",
-   "summary_zh": "",
+   "summary_zh": "新的一年一如既往，推出了一系列新智能手机，争夺您辛苦赚来的钱。以下是 2027 年值得关注的一些亮点。",
    "category": "手机"
   },
   {
@@ -952,7 +980,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "deployhut：部署 sourcehut 页面的配置",
-   "summary_zh": "",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -978,7 +1006,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "据称，苹果iPhone 18e将沿用令人兴奋的Pro摄像头功能",
-   "summary_zh": "",
+   "summary_zh": "苹果 iPhone 18e 预计不仅会采用动态岛而不是刘海屏的更新设计，而且还将继承更昂贵型号中最令人兴奋的 Pro 功能之一：...",
    "category": "苹果"
   },
   {
@@ -1004,8 +1032,22 @@
    "score": null,
    "lang": "en",
    "title_zh": "中国计划禁止比特币挖矿硬件的生产、销售和储存",
-   "summary_zh": "",
+   "summary_zh": "中国拟议的限制措施可能会迫使全球最大的供应商将比特币矿机的制造转移到海外。",
    "category": "电脑硬件"
+  },
+  {
+   "id": "ab5606476293",
+   "source": "Hacker News",
+   "url": "https://github.com/thadeu/ract",
+   "title": "Ract is a lightweight, Go in Ruby",
+   "summary": "",
+   "published": "2026-12-29T13:18:23+00:00",
+   "score": 7,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=51103251",
+   "lang": "en",
+   "title_zh": "Ract 是一个轻量级的 Go in Ruby",
+   "category": "综合"
   },
   {
    "id": "684238c393f1",
@@ -1017,7 +1059,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "华为nova 17、nova 17 View和nova 17 SE的芯片组和电池容量被泄露",
-   "summary_zh": "",
+   "summary_zh": "华为将于1月5日在中国推出nova 17系列，目前已确定标准版nova 17和宽屏nova 17 View。今天，微博爆料者Fixo Focus Digital分享了芯片组……",
    "category": "手机"
   },
   {
@@ -1056,7 +1098,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "如何让旧路由器焕发新生，成为访客网络接入点",
-   "summary_zh": "",
+   "summary_zh": "您的旧路由器不会在垃圾填埋场腐烂，而是会产生一个无线访客网络，访问您家的人可以登录该网络。",
    "category": "综合"
   },
   {
@@ -1082,7 +1124,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "构建静态类型 Shell",
-   "summary_zh": "",
+   "summary_zh": "评论",
    "category": "开发者"
   },
   {
@@ -1108,7 +1150,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Garena 于 1 月 1 日为《Free Fire》推出有史以来第一把免费进化枪械",
-   "summary_zh": "",
+   "summary_zh": "Garena 将于 2027 年 1 月 1 日推出第一款免费 Evo 枪，以此拉开 Free Fire 十周年纪念日的序幕。了解还有哪些掉落、升级如何进行以及 Garena 遗漏了什么。",
    "category": "电脑硬件"
   },
   {
@@ -1121,7 +1163,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "借此新年优惠，Galaxy Z Fold 8重回黑色星期五价格",
-   "summary_zh": "",
+   "summary_zh": "还有什么比拥有一部出色的新手机更好的方式来迎接新年呢？更多…",
    "category": "手机"
   },
   {
@@ -1229,7 +1271,7 @@
    "title": "shinyobjectz/raea（TypeScript）",
    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 222,
+   "score": 295,
    "lang": "en",
    "title_zh": "shinyobjectz/raea（TypeScript）",
    "summary_zh": "渲染任何引擎：告诉你的人工智能要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。 Rust + Bevy、macOS、Linux 和 Windows。",
@@ -1242,7 +1284,7 @@
    "title": "infiniflow/ragflow（Go）",
    "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 273,
+   "score": 280,
    "lang": "en",
    "title_zh": "infiniflow/ragflow（Go）",
    "summary_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
@@ -1255,7 +1297,7 @@
    "title": "mattpocock/skills（Shell）",
    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 1073,
+   "score": 1134,
    "lang": "en",
    "title_zh": "mattpocock/skills（Shell）",
    "summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -1268,7 +1310,7 @@
    "title": "pbakaus/impeccable（Rust）",
    "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 528,
+   "score": 561,
    "lang": "en",
    "title_zh": "pbakaus/impeccable（Rust）",
    "summary_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
@@ -1281,7 +1323,7 @@
    "title": "NousResearch/hermes-agent（Python）",
    "summary": "The agent that grows with you",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 365,
+   "score": 390,
    "lang": "en",
    "title_zh": "NousResearch/hermes-agent（Python）",
    "summary_zh": "与您共同成长的代理商",
@@ -1310,7 +1352,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "彭博社报道称，意大利不会竞标欧盟的人工智能千兆工厂",
-   "summary_zh": "",
+   "summary_zh": "据彭博社报道，12 月 29 日更新，意大利不会竞标欧盟的人工智能超级工厂之一。我们添加了意大利电信以及放弃德国竞标的合作伙伴的担忧原因。我们…",
    "category": "AI"
   },
   {
@@ -1387,7 +1429,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "致约翰·特尔努斯：如何领导2027年的苹果公司",
-   "summary_zh": "",
+   "summary_zh": "在苹果首席执行官进入掌舵第一年之际，给他一些建议。",
    "category": "苹果"
   },
   {
@@ -1426,7 +1468,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "F10 固定翼无人机飞行速度可达 99 英里/小时，续航时间长达 120 分钟，并配备自动发射器",
-   "summary_zh": "",
+   "summary_zh": "这款新型无人机专为速度和耐力而打造，利用机翼提供升力，帮助其达到据称的 99 英里/小时（160 公里/小时）并在空中停留更长时间。 F10 Lightrunner 专为要求严格的专业人士而设计……",
    "category": "电脑硬件"
   },
   {
@@ -1995,8 +2037,8 @@
    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
    "summary": "",
    "published": "2026-12-29T11:58:22+00:00",
-   "score": 243,
-   "comments": 164,
+   "score": 293,
+   "comments": 202,
    "discuss": "https://news.ycombinator.com/item?id=51102377",
    "lang": "en",
    "title_zh": "数域上的GL_n朗兰兹对偶性和广义黎曼猜想",
@@ -2183,6 +2225,20 @@
    "lang": "zh",
    "title_zh": "中国500强的AI时刻",
    "summary_zh": "AI办公在企业端的规模效应已经显现。",
+   "category": "AI"
+  },
+  {
+   "id": "29fab4f810db",
+   "source": "Hacker News",
+   "url": "https://github.com/colombo-77/trapman",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "summary": "",
+   "published": "2026-12-29T11:30:35+00:00",
+   "score": 57,
+   "comments": 5,
+   "discuss": "https://news.ycombinator.com/item?id=51102137",
+   "lang": "en",
+   "title_zh": "Show HN：Trapman – 针对 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
    "category": "AI"
   },
   {
@@ -3450,6 +3506,20 @@
    "category": "游戏"
   },
   {
+   "id": "d4deed0ffb98",
+   "source": "Hacker News",
+   "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+   "title": "Building a joyful and extensive font-testing machine",
+   "summary": "",
+   "published": "2026-12-29T07:39:35+00:00",
+   "score": 31,
+   "comments": 2,
+   "discuss": "https://news.ycombinator.com/item?id=51100388",
+   "lang": "en",
+   "title_zh": "构建一个有趣且广泛的字体测试机器",
+   "category": "综合"
+  },
+  {
    "id": "f056e7d53de5",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
@@ -3515,6 +3585,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "0f39599f7963",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/trinkets",
+   "title": "Trinkets",
+   "summary": "Tiny animated SVG illustrations Discussion | Link",
+   "published": "2026-12-29T07:28:34+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "小饰品",
+   "summary_zh": "小型动画 SVG 插图讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "f5a93e6ab5b4",
    "source": "Product Hunt",
    "url": "https://www.producthunt.com/products/andromedus",
@@ -3578,6 +3661,19 @@
    "title_zh": "Galaxy S27 Ultra可能没有3倍摄像头，新的泄密称3倍镜头是一团糟",
    "summary_zh": "Galaxy S27 Ultra 可能会在 3x 裁剪上使用激进的过度处理来代替专用的 3x 相机。",
    "category": "手机"
+  },
+  {
+   "id": "fed84cea5cdd",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+   "summary": "国产算力的新家底 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-29T07:00:11+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+   "summary_zh": "国产算力的新家底 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
   },
   {
    "id": "a65c78e98d35",
@@ -3764,6 +3860,20 @@
    "category": "苹果"
   },
   {
+   "id": "0fb2b8443f32",
+   "source": "Hacker News",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "title": "EWM – Emacs Wayland Manager",
+   "summary": "",
+   "published": "2026-12-29T05:16:12+00:00",
+   "score": 104,
+   "comments": 10,
+   "discuss": "https://news.ycombinator.com/item?id=51099258",
+   "lang": "en",
+   "title_zh": "EWM – Emacs Wayland 管理器",
+   "category": "综合"
+  },
+  {
    "id": "af1c0e2f6669",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/galaxy_s27_ultras_3x_zoom_photos_tipped_to_be_worse_than_its_predecessors-news-76089.php",
@@ -3788,6 +3898,20 @@
    "title_zh": "ARMSX2 为 87 款 PS2 游戏带来任天堂 DS 风格的双屏布局",
    "summary_zh": "ARMSX2 现在可以充分利用您的双屏 Android 手持设备。",
    "category": "游戏"
+  },
+  {
+   "id": "e7d5ce161ffc",
+   "source": "Hacker News",
+   "url": "https://melb.now/",
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "summary": "",
+   "published": "2026-12-29T05:12:17+00:00",
+   "score": 67,
+   "comments": 31,
+   "discuss": "https://news.ycombinator.com/item?id=51099219",
+   "lang": "en",
+   "title_zh": "展示 HN：3D 墨尔本，实时移动真实的电车、火车和公共汽车",
+   "category": "汽车出行"
   },
   {
    "id": "7414af19705c",
@@ -4212,6 +4336,20 @@
    "title_zh": "尼康 Z 卡口全画幅新机曝光：小巧设计，Z6 III 同款 CMOS、处理器",
    "summary_zh": "IT之家 12 月 29 日消息，消息源 Nikon Rumors 昨日发文称，尼康即将推出一款紧凑型 Z 卡口全画幅相机。 最新消息显示， 这款相机将不会配备电子取景器（EVF） ，机身设计与理光 GR 系列类似，采用 EN-EL15c 电池，可能会在明年 1 月发布，售价较为昂贵。 规格方面， 该相机或将采用尼康 Z6 III 同款 CMOS 和处理器 ，拥有时尚、高端且经典的外观设计及表面处…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "fadcb6cb324f",
+   "source": "Hacker News",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "summary": "",
+   "published": "2026-12-29T03:36:59+00:00",
+   "score": 74,
+   "comments": 10,
+   "discuss": "https://news.ycombinator.com/item?id=51098506",
+   "lang": "en",
+   "title_zh": "价值 6 英镑的雷达运动传感器，可通过关闭的门检测人员",
+   "category": "综合"
   },
   {
    "id": "e737101e57b8",
@@ -5171,11 +5309,12 @@
    "title": "Using Merkle trees as a final line of defense (and a challenge!)",
    "summary": "Comments",
    "published": "2026-12-29T02:09:25+00:00",
-   "score": null,
+   "score": 72,
    "lang": "en",
    "title_zh": "使用 Merkle 树作为最后一道防线（也是一个挑战！）",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 5
   },
   {
    "id": "451565717ece",
@@ -5932,7 +6071,7 @@
    "title": "0x0funky/agent-sprite-forge（Python）",
    "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "published": "2026-12-28T22:52:47+00:00",
-   "score": 2028,
+   "score": 2086,
    "lang": "en",
    "title_zh": "0x0funky/agent-sprite-forge（Python）",
    "summary_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
@@ -6886,7 +7025,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "Stint 浏览器",
-   "summary_zh": "",
+   "summary_zh": "Rust 中的无头浏览器，用于脚本、爬虫和代理链接",
    "category": "新产品"
   },
   {
@@ -6929,6 +7068,19 @@
    "lang": "en",
    "title_zh": "廉价塑料手持设备上的旧 cRPG",
    "category": "综合"
+  },
+  {
+   "id": "ecd218f6591d",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/geulsoe",
+   "title": "Geulsoe",
+   "summary": "A typewriter diary for 2027 that never leaves your PC Discussion | Link",
+   "published": "2026-12-28T19:46:49+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "格鲁索",
+   "summary_zh": "永远不会离开你电脑的 2027 年打字机日记链接",
+   "category": "新产品"
   },
   {
    "id": "003e1a772aa8",
@@ -6991,11 +7143,12 @@
    "title": "Scientists turned fish cells into lasers",
    "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
    "published": "2026-12-28T19:35:02+00:00",
-   "score": null,
+   "score": 22,
    "lang": "en",
    "title_zh": "科学家将鱼细胞变成激光",
    "summary_zh": "目前还没有关于这些鱼在激光照射之前或之后是否脾气暴躁的消息。",
-   "category": "科学航天"
+   "category": "科学航天",
+   "comments": 2
   },
   {
    "id": "4a1c40a45cca",
@@ -8041,6 +8194,19 @@
    "category": "汽车出行"
   },
   {
+   "id": "e6a2daa293b0",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/swapcap",
+   "title": "SwapCap",
+   "summary": "Remap your Mac keyboard visually like swapping keycaps Discussion | Link",
+   "published": "2026-12-28T16:11:14+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "互换上限",
+   "summary_zh": "以视觉方式重新映射您的 Mac 键盘，就像交换键帽一样链接",
+   "category": "电脑硬件"
+  },
+  {
    "id": "fcd395319494",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/048/811.htm",
@@ -8119,5 +8285,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-30T04:44:52+08:00"
+ "updated": "2026-12-30T09:41:57+08:00"
 }

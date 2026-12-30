@@ -1597,7 +1597,7 @@
    "title": "thisnick/agent-wechat（Rust）",
    "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
    "published": "2026-12-28T12:25:07+00:00",
-   "score": 1875,
+   "score": 1877,
    "lang": "en",
    "title_zh": "thisnick/agent-wechat（Rust）",
    "summary_zh": "用于桌面、CLI、API 和 AI 代理的开源微信客户端替代方案 (OpenClaw) · 开源微信客户端",
@@ -1610,7 +1610,7 @@
    "title": "BitterSecurity/Decepticon（Python）",
    "summary": "Autonomous Hacking Agent for Red Team",
    "published": "2026-12-28T12:25:07+00:00",
-   "score": 2514,
+   "score": 2508,
    "lang": "en",
    "title_zh": "BitterSecurity/Decepticon（Python）",
    "summary_zh": "红队自主黑客代理",
@@ -3190,7 +3190,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "已重新保存",
-   "summary_zh": "",
+   "summary_zh": "您保存的每个帖子。 Mac 上的一个库 讨论 |关联",
    "category": "新产品"
   },
   {
@@ -6900,7 +6900,7 @@
    "title": "Thysrael/Horizon（Python）",
    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
    "published": "2026-12-27T20:07:15+00:00",
-   "score": 1223,
+   "score": 1197,
    "lang": "en",
    "title_zh": "Thysrael/Horizon（Python）",
    "summary_zh": "📡 您自己的人工智能新闻雷达。生成英文和中文的每日简报。 | 使用人工智能构建你专属的新闻雷达",
@@ -7903,5 +7903,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-30T04:44:52+08:00"
+ "updated": "2026-12-30T09:41:57+08:00"
 }
