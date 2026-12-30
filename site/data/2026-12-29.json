@@ -60,8 +60,8 @@
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "summary": "",
    "published": "2026-12-29T15:45:09+00:00",
-   "score": 448,
-   "comments": 115,
+   "score": 514,
+   "comments": 133,
    "discuss": "https://news.ycombinator.com/item?id=51105330",
    "lang": "en",
    "title_zh": "Marlin-4B，2.6 GB 型号，以 115T/s 的速度超越 Mistral 24B 和 Gemma 12B",
@@ -204,12 +204,12 @@
    "title": "The next wave of software innovation will come from removing layers",
    "summary": "Comments",
    "published": "2026-12-29T15:20:08+00:00",
-   "score": 102,
+   "score": 252,
    "lang": "en",
    "title_zh": "下一波软件创新将来自去除层级",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 36
+   "comments": 142
   },
   {
    "id": "7b54f449db29",
@@ -218,8 +218,8 @@
    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
    "summary": "",
    "published": "2026-12-29T15:16:26+00:00",
-   "score": 60,
-   "comments": 24,
+   "score": 175,
+   "comments": 83,
    "discuss": "https://news.ycombinator.com/item?id=51104864",
    "lang": "en",
    "title_zh": "Show HN：Windows 3.1 移植到 WebAssembly，无需模拟器或 VM",
@@ -677,8 +677,8 @@
    "title": "Unauthorized exfiltration from a testing environment",
    "summary": "",
    "published": "2026-12-29T14:16:35+00:00",
-   "score": 1527,
-   "comments": 761,
+   "score": 1646,
+   "comments": 828,
    "discuss": "https://news.ycombinator.com/item?id=51104011",
    "lang": "en",
    "title_zh": "从测试环境未经授权的数据泄露",
@@ -971,6 +971,19 @@
    "category": "游戏"
   },
   {
+   "id": "89f4e7bcec73",
+   "source": "极客公园",
+   "url": "http://www.geekpark.net/news/376116",
+   "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+   "summary": "作者｜Cynthia 编辑｜郑玄 资本的嗅觉，总是比大众提前半拍感受到水温的变化。 时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资…",
+   "published": "2026-12-29T13:40:14+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "法律 AI：面壁智法为自己挑选的一场极限考试",
+   "summary_zh": "作者｜Cynthia 编辑｜郑玄 资本的嗅觉，总是比大众提前半拍感受到水温的变化。 时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资…",
+   "category": "AI"
+  },
+  {
    "id": "e35d68ac0cd2",
    "source": "Lobsters",
    "url": "https://deployhut.site/",
@@ -1121,11 +1134,12 @@
    "title": "Building a statically typed shell",
    "summary": "Comments",
    "published": "2026-12-29T13:14:05+00:00",
-   "score": null,
+   "score": 63,
    "lang": "en",
    "title_zh": "构建静态类型 Shell",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 18
   },
   {
    "id": "dd606281bf36",
@@ -2234,8 +2248,8 @@
    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
    "summary": "",
    "published": "2026-12-29T11:30:35+00:00",
-   "score": 57,
-   "comments": 5,
+   "score": 112,
+   "comments": 14,
    "discuss": "https://news.ycombinator.com/item?id=51102137",
    "lang": "en",
    "title_zh": "Show HN：Trapman – 针对 ARTEX 等 AI 攻击代理的无尽蜜罐迷宫",
@@ -3038,6 +3052,19 @@
    "category": "游戏"
   },
   {
+   "id": "6314c0cc0c3d",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/ideogram",
+   "title": "Ideogram Canvas",
+   "summary": "Build reusable AI workflows for image, video and 3D Discussion | Link",
+   "published": "2026-12-29T09:56:25+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "表意文字画布",
+   "summary_zh": "为图像、视频和 3D 讨论构建可重复使用的 AI 工作流程 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "12d491b87d54",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Technical-marvel-Super-Mario-64-now-runs-natively-on-the-Game-Boy-Advance.1490919.0.html",
@@ -3049,6 +3076,19 @@
    "title_zh": "技术奇迹？ 《超级马里奥 64》现可在 Game Boy Advance 上本地运行",
    "summary_zh": "尽管 Game Boy Advance 从来都不是为 3D 游戏设计的，但一位爱好者开发者已经成功地让《超级马里奥 64》在掌上电脑上本地运行，据报道，它包含了所有星星和过场动画……",
    "category": "游戏"
+  },
+  {
+   "id": "03c111ee587b",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520070.html",
+   "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+   "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+   "published": "2026-12-29T09:43:52+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+   "summary_zh": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+   "category": "AI"
   },
   {
    "id": "16b32c08a84e",
@@ -3179,6 +3219,19 @@
    "title_zh": "基因改造细菌将废弃塑料变成食品原料",
    "summary_zh": "美国麻省理工学院研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。",
    "category": "综合"
+  },
+  {
+   "id": "258ec3f9d377",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520049.html",
+   "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+   "summary": "连夜换上DeepSeek",
+   "published": "2026-12-29T09:20:50+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+   "summary_zh": "连夜换上DeepSeek",
+   "category": "AI"
   },
   {
    "id": "cfd07ba2a4a0",
@@ -3441,6 +3494,19 @@
    "category": "电脑硬件"
   },
   {
+   "id": "a90e683d927c",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+   "title": "TapeREC - Cassette Memo",
+   "summary": "A tactile analog cassette voice recorder for iPhone Discussion | Link",
+   "published": "2026-12-29T08:26:03+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "TapeREC - 盒式磁带备忘录",
+   "summary_zh": "适用于 iPhone 的触觉模拟盒式录音机 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "041d441a41fd",
    "source": "爱范儿",
    "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -3452,6 +3518,19 @@
    "title_zh": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
    "summary_zh": "农业的未来也需要机械化智能化。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "category": "AI"
+  },
+  {
+   "id": "707d02247a20",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/aware-10",
+   "title": "Remote for Aware Sessions",
+   "summary": "Share a live coding agent session with a link Discussion | Link",
+   "published": "2026-12-29T08:24:10+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "远程感知会话",
+   "summary_zh": "通过链接共享实时编码代理会话 讨论 |链接",
+   "category": "新产品"
   },
   {
    "id": "95483e319205",
@@ -3491,6 +3570,19 @@
    "title_zh": "AOC 推出自家 710Hz 三模式游戏显示器，挑战飞利浦",
    "summary_zh": "AOC 最新的 27 英寸游戏显示器可以用分辨率换取速度，从 1440p 的 360Hz 一直到 710Hz。它刚刚在中国上市，在那里它将不得不与非常相似的......",
    "category": "电脑硬件"
+  },
+  {
+   "id": "1ca047c99602",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520043.html",
+   "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+   "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+   "published": "2026-12-29T07:58:20+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+   "summary_zh": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+   "category": "AI"
   },
   {
    "id": "c0b776c6b4a8",
@@ -3650,6 +3742,19 @@
    "category": "手机"
   },
   {
+   "id": "01d212683d74",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/github-copilot",
+   "title": "GitHub Copilot Automations for JetBrains",
+   "summary": "Schedule recurring AI coding tasks in JetBrains IDEs Discussion | Link",
+   "published": "2026-12-29T07:13:40+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "JetBrains 的 GitHub Copilot 自动化",
+   "summary_zh": "在 JetBrains IDE 中安排重复的 AI 编码任务链接",
+   "category": "AI"
+  },
+  {
    "id": "ba4211d89806",
    "source": "Android Authority",
    "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/",
@@ -3741,6 +3846,19 @@
    "category": "手机"
   },
   {
+   "id": "60ee400feef4",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/yapshelf",
+   "title": "YapShelf",
+   "summary": "Turn the AI chats you already have into a second brain Discussion | Link",
+   "published": "2026-12-29T06:23:27+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "雅普货架",
+   "summary_zh": "将您已有的 AI 聊天变成第二个大脑 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "894d433d3185",
    "source": "少数派",
    "url": "https://sspai.com/post/121807",
@@ -3765,6 +3883,33 @@
    "title_zh": "三星 Galaxy A18 5G 认证表明更多市场支持卫星",
    "summary_zh": "三星 Galaxy A18 5G 尚未公布，但它一直在收集认证，今天新一轮的上市揭示了有关其连接性的更多信息。这款手机已经出现在加拿大的 ISE 中……",
    "category": "手机"
+  },
+  {
+   "id": "e11247eab5fb",
+   "source": "极客公园",
+   "url": "http://www.geekpark.net/news/376088",
+   "title": "企业级 Agent 为什么正在批量死亡？",
+   "summary": "作者｜Cynthia 编辑｜郑玄 2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。 在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无…",
+   "published": "2026-12-29T06:12:41+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "企业级 Agent 为什么正在批量死亡？",
+   "summary_zh": "作者｜Cynthia 编辑｜郑玄 2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。 在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无…",
+   "category": "AI"
+  },
+  {
+   "id": "779132fdb994",
+   "source": "Hacker News",
+   "url": "https://glyphs.maxbridgland.com/",
+   "title": "An image diffusion model inside a font",
+   "summary": "",
+   "published": "2026-12-29T06:07:01+00:00",
+   "score": 29,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=51099688",
+   "lang": "en",
+   "title_zh": "字体内的图像扩散模型",
+   "category": "AI"
   },
   {
    "id": "0b0e04e4df72",
@@ -4344,8 +4489,8 @@
    "title": "A £6 radar motion sensor that detects people through a closed door",
    "summary": "",
    "published": "2026-12-29T03:36:59+00:00",
-   "score": 74,
-   "comments": 10,
+   "score": 144,
+   "comments": 25,
    "discuss": "https://news.ycombinator.com/item?id=51098506",
    "lang": "en",
    "title_zh": "价值 6 英镑的雷达运动传感器，可通过关闭的门检测人员",
@@ -5816,6 +5961,19 @@
    "category": "AI"
   },
   {
+   "id": "cd408a525eae",
+   "source": "极客公园",
+   "url": "http://www.geekpark.net/news/376058",
+   "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+   "summary": "DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。 他还透露，今…",
+   "published": "2026-12-29T00:35:50+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+   "summary_zh": "DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。 他还透露，今…",
+   "category": "AI"
+  },
+  {
    "id": "ff287ffeb29b",
    "source": "机核",
    "url": "https://www.gcores.com/articles/224088",
@@ -6433,6 +6591,20 @@
    "title_zh": "Megaspeed 现在在新加坡面临刑事指控",
    "summary_zh": "新加坡指控与 Nvidia 丑闻有关的 Megaspeed 公司涉嫌非法转让价值约 1.62 亿美元的包含 Nvidia 芯片的服务器。此案与美国不同......",
    "category": "电脑硬件"
+  },
+  {
+   "id": "5c35c9519ccf",
+   "source": "Hacker News",
+   "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "summary": "",
+   "published": "2026-12-28T21:12:02+00:00",
+   "score": 130,
+   "comments": 155,
+   "discuss": "https://news.ycombinator.com/item?id=51094394",
+   "lang": "en",
+   "title_zh": "1988 年至 1995 年的 1700 盘狂欢磁带已上传至互联网档案馆",
+   "category": "互联网"
   },
   {
    "id": "c20ad0441590",
@@ -7123,6 +7295,20 @@
    "category": "综合"
   },
   {
+   "id": "2ae6f5dc11b9",
+   "source": "Hacker News",
+   "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
+   "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+   "summary": "",
+   "published": "2026-12-28T19:37:21+00:00",
+   "score": 6,
+   "comments": 1,
+   "discuss": "https://news.ycombinator.com/item?id=51092945",
+   "lang": "en",
+   "title_zh": "Si4825-A10 广播机械调谐 AM/FM/SW 无线电接收器 [pdf]",
+   "category": "综合"
+  },
+  {
    "id": "8ba1d283fedd",
    "source": "Hacker News",
    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
@@ -7658,6 +7844,20 @@
    "category": "手机"
   },
   {
+   "id": "fefbc3de2d5d",
+   "source": "Hacker News",
+   "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+   "title": "The Usefulness of Useless Knowledge",
+   "summary": "",
+   "published": "2026-12-28T17:44:53+00:00",
+   "score": 21,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51091116",
+   "lang": "en",
+   "title_zh": "无用知识的用处",
+   "category": "综合"
+  },
+  {
    "id": "3ce014840e12",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Casio-launches-two-new-analog-watches-with-multi-dials-and-leather-and-steel-straps.1490224.0.html",
@@ -8103,6 +8303,20 @@
    "category": "电脑硬件"
   },
   {
+   "id": "5128115ea759",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51090202",
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "summary": "",
+   "published": "2026-12-28T16:44:20+00:00",
+   "score": 97,
+   "comments": 67,
+   "discuss": "https://news.ycombinator.com/item?id=51090202",
+   "lang": "en",
+   "title_zh": "问 HN：现在编码测试需要全磁盘访问正常吗？",
+   "category": "综合"
+  },
+  {
    "id": "0933f91ec2d8",
    "source": "9to5Google",
    "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
@@ -8153,6 +8367,19 @@
    "title_zh": "希捷在回收所有者的原装硬盘后更换了罕见的《赛博朋克 2077》SSD",
    "summary_zh": "根据业主发布的电子邮件，业主要求退回黄色散热器，希捷的支持人员同意了。该公司现已发送另一台收藏家的 SSD，并添加了第二个驱动器……",
    "category": "电脑硬件"
+  },
+  {
+   "id": "27a00ce99ee2",
+   "source": "极客公园",
+   "url": "http://www.geekpark.net/news/376057",
+   "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
+   "summary": "虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？ 近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。 这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架…",
+   "published": "2026-12-28T16:34:27+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
+   "summary_zh": "虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？ 近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。 这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架…",
+   "category": "AI"
   },
   {
    "id": "340ab0783044",
@@ -8285,5 +8512,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-30T09:41:57+08:00"
+ "updated": "2026-12-30T16:42:07+08:00"
 }

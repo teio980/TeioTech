@@ -1085,6 +1085,19 @@
    "category": "AI"
   },
   {
+   "id": "f9404fa179d1",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/hunyuan-a13b",
+   "title": "Tencent Hy Hypa",
+   "summary": "Coding-agent harnesses, adapted to control robots Discussion | Link",
+   "published": "2026-12-28T13:25:05+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "腾讯海帕",
+   "summary_zh": "编码代理线束，适用于控制机器人链接",
+   "category": "互联网"
+  },
+  {
    "id": "26d39ad1eab1",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1592952.htm",
@@ -2566,6 +2579,19 @@
    "title_zh": "华擎公布英特尔 Z990 主板首发阵容，超十款产品 CES 2027 亮相",
    "summary_zh": "IT之家 12 月 28 日消息，华擎 (ASRock) 今日正式公布了其英特尔 Z990 芯片组主板首发阵容，超十款产品将在 CES 2027 亮相。 Z990 Taichi Creator，面向工作站与 AI 应用 Z990 Taichi，常规旗舰黑色款 Z990 Taichi White，常规旗舰白色款 Z990 Taichi OCF，面向极限超频 Z990 Nova WiFi，电竞产品线最…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "308a058f9108",
+   "source": "极客公园",
+   "url": "http://www.geekpark.net/news/376052",
+   "title": "自变量，要给造机器人的同行卖「大脑」了",
+   "summary": "具身智能，开始走大语言模型走过的路。 作者｜Li Yuan 编辑｜郑玄 今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。 但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。 过去两年，…",
+   "published": "2026-12-28T10:43:24+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "自变量，要给造机器人的同行卖「大脑」了",
+   "summary_zh": "具身智能，开始走大语言模型走过的路。 作者｜Li Yuan 编辑｜郑玄 今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。 但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。 过去两年，…",
+   "category": "AI"
   },
   {
    "id": "ece162ef5835",
@@ -7903,5 +7929,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-30T09:41:57+08:00"
+ "updated": "2026-12-30T16:42:07+08:00"
 }
