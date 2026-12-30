@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T02:39:03+08:00",
+ "updated": "2026-12-31T06:29:27+08:00",
  "dates": [
   {
    "date": "2026-12-31",
-   "count": 94
+   "count": 165
   },
   {
    "date": "2026-12-30",
@@ -11,7 +11,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 654
+   "count": 657
   },
   {
    "date": "2026-12-28",
@@ -200,8 +200,8 @@
    "error": null
   },
   "Solidot": {
-   "count": 20,
-   "error": null
+   "count": 0,
+   "error": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.solidot.org/index.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
   },
   "机核": {
    "count": 20,

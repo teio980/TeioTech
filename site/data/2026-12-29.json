@@ -414,8 +414,8 @@
    "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
    "summary": "",
    "published": "2026-12-29T14:48:19+00:00",
-   "score": 71,
-   "comments": 7,
+   "score": 92,
+   "comments": 8,
    "discuss": "https://news.ycombinator.com/item?id=51104448",
    "lang": "en",
    "title_zh": "SectorC：一款适合 512 字节引导扇区的 C 编译器",
@@ -1862,6 +1862,20 @@
    "title_zh": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
    "summary_zh": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
    "category": "互联网"
+  },
+  {
+   "id": "218170617e29",
+   "source": "Hacker News",
+   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+   "title": "Why Copenhagen is the coolest place to knit",
+   "summary": "",
+   "published": "2026-12-29T12:12:20+00:00",
+   "score": 17,
+   "comments": 9,
+   "discuss": "https://news.ycombinator.com/item?id=51102497",
+   "lang": "en",
+   "title_zh": "为什么哥本哈根是最适合编织的地方",
+   "category": "综合"
   },
   {
    "id": "f3595fb72fa1",
@@ -4019,6 +4033,20 @@
    "category": "苹果"
   },
   {
+   "id": "3d246bd77142",
+   "source": "Hacker News",
+   "url": "https://buildingconservation.com/articles/anironwill/anironwill.htm",
+   "title": "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
+   "summary": "",
+   "published": "2026-12-29T05:21:22+00:00",
+   "score": 25,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51099302",
+   "lang": "en",
+   "title_zh": "《钢铁意志：铸铁梁的隐患》（2005年）",
+   "category": "综合"
+  },
+  {
    "id": "0fb2b8443f32",
    "source": "Hacker News",
    "url": "https://codeberg.org/ezemtsov/ewm",
@@ -5664,8 +5692,8 @@
    "title": "Marjorie Rice’s Secret Pentagons (2017)",
    "summary": "",
    "published": "2026-12-29T01:40:34+00:00",
-   "score": 5,
-   "comments": 0,
+   "score": 26,
+   "comments": 2,
    "discuss": "https://news.ycombinator.com/item?id=51097614",
    "lang": "en",
    "title_zh": "《玛乔丽·赖斯的秘密五边形》（2017）",
@@ -5814,6 +5842,20 @@
    "title_zh": "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确",
    "summary_zh": "当天美国对古巴哈瓦那港军事设施发动打击，军工股与邮轮股走势分化，市场人气同时承压。",
    "category": "电脑硬件"
+  },
+  {
+   "id": "f7685986a064",
+   "source": "Hacker News",
+   "url": "https://dreamstation.systems/personal/win83names.html",
+   "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
+   "summary": "",
+   "published": "2026-12-29T01:24:31+00:00",
+   "score": 59,
+   "comments": 17,
+   "discuss": "https://news.ycombinator.com/item?id=51097477",
+   "lang": "en",
+   "title_zh": "为什么在Windows目录中不能有超过2,322,868个同名文件",
+   "category": "综合"
   },
   {
    "id": "3661a9a092db",
@@ -8350,8 +8392,8 @@
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "summary": "",
    "published": "2026-12-28T16:44:20+00:00",
-   "score": 924,
-   "comments": 641,
+   "score": 1059,
+   "comments": 707,
    "discuss": "https://news.ycombinator.com/item?id=51090202",
    "lang": "en",
    "title_zh": "问 HN：现在编码测试需要全磁盘访问正常吗？",
@@ -8553,5 +8595,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-31T02:39:03+08:00"
+ "updated": "2026-12-31T06:29:27+08:00"
 }
