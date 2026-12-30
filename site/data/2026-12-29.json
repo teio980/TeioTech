@@ -408,6 +408,20 @@
    "category": "AI"
   },
   {
+   "id": "bd5bebffceec",
+   "source": "Hacker News",
+   "url": "https://github.com/xorvoid/sectorc",
+   "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+   "summary": "",
+   "published": "2026-12-29T14:48:19+00:00",
+   "score": 71,
+   "comments": 7,
+   "discuss": "https://news.ycombinator.com/item?id=51104448",
+   "lang": "en",
+   "title_zh": "SectorC：一款适合 512 字节引导扇区的 C 编译器",
+   "category": "开发者"
+  },
+  {
    "id": "7a4da5be6982",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/049/428.htm",
@@ -1298,7 +1312,7 @@
    "title": "infiniflow/ragflow（Go）",
    "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 280,
+   "score": 626,
    "lang": "en",
    "title_zh": "infiniflow/ragflow（Go）",
    "summary_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
@@ -1311,7 +1325,7 @@
    "title": "mattpocock/skills（Shell）",
    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 1134,
+   "score": 1703,
    "lang": "en",
    "title_zh": "mattpocock/skills（Shell）",
    "summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -1324,7 +1338,7 @@
    "title": "pbakaus/impeccable（Rust）",
    "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 561,
+   "score": 1077,
    "lang": "en",
    "title_zh": "pbakaus/impeccable（Rust）",
    "summary_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
@@ -1337,7 +1351,7 @@
    "title": "NousResearch/hermes-agent（Python）",
    "summary": "The agent that grows with you",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 390,
+   "score": 779,
    "lang": "en",
    "title_zh": "NousResearch/hermes-agent（Python）",
    "summary_zh": "与您共同成长的代理商",
@@ -5644,6 +5658,20 @@
    "category": "汽车出行"
   },
   {
+   "id": "647502a93ff8",
+   "source": "Hacker News",
+   "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+   "title": "Marjorie Rice’s Secret Pentagons (2017)",
+   "summary": "",
+   "published": "2026-12-29T01:40:34+00:00",
+   "score": 5,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51097614",
+   "lang": "en",
+   "title_zh": "《玛乔丽·赖斯的秘密五边形》（2017）",
+   "category": "综合"
+  },
+  {
    "id": "dfe6663ec4e7",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8255995.html",
@@ -6229,7 +6257,7 @@
    "title": "0x0funky/agent-sprite-forge（Python）",
    "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "published": "2026-12-28T22:52:47+00:00",
-   "score": 2086,
+   "score": 2252,
    "lang": "en",
    "title_zh": "0x0funky/agent-sprite-forge（Python）",
    "summary_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
@@ -6255,7 +6283,7 @@
    "title": "opendatalab/MinerU（Python）",
    "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "published": "2026-12-28T22:52:47+00:00",
-   "score": 1071,
+   "score": 487,
    "lang": "en",
    "title_zh": "opendatalab/MinerU（Python）",
    "summary_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
@@ -6599,8 +6627,8 @@
    "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
    "summary": "",
    "published": "2026-12-28T21:12:02+00:00",
-   "score": 130,
-   "comments": 155,
+   "score": 324,
+   "comments": 219,
    "discuss": "https://news.ycombinator.com/item?id=51094394",
    "lang": "en",
    "title_zh": "1988 年至 1995 年的 1700 盘狂欢磁带已上传至互联网档案馆",
@@ -7452,6 +7480,19 @@
    "title_zh": "Hinge 如何吸引对人工智能持谨慎态度的 Z 世代",
    "summary_zh": "尽管约会应用程序业务陷入困境，但 Hinge 仍在增长，首席执行官 Jackie Jantos 表示，这来自于关注用户的需求，其中包括为谨慎的 Z 世代提供轻松的人工智能、加强安全……",
    "category": "AI"
+  },
+  {
+   "id": "6bdb63989f2f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/git-jukebox",
+   "title": "git-jukebox",
+   "summary": "Turn your GitHub commits into a cozy little song Discussion | Link",
+   "published": "2026-12-28T19:05:54+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "git-jukebox",
+   "summary_zh": "",
+   "category": "新产品"
   },
   {
    "id": "a24f2784392a",
@@ -8309,8 +8350,8 @@
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "summary": "",
    "published": "2026-12-28T16:44:20+00:00",
-   "score": 97,
-   "comments": 67,
+   "score": 924,
+   "comments": 641,
    "discuss": "https://news.ycombinator.com/item?id=51090202",
    "lang": "en",
    "title_zh": "问 HN：现在编码测试需要全磁盘访问正常吗？",
@@ -8512,5 +8553,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-30T16:42:07+08:00"
+ "updated": "2026-12-31T02:39:03+08:00"
 }
