@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T06:29:27+08:00",
+ "updated": "2026-12-31T10:59:35+08:00",
  "dates": [
   {
    "date": "2026-12-31",
-   "count": 165
+   "count": 275
   },
   {
    "date": "2026-12-30",
-   "count": 616
+   "count": 617
   },
   {
    "date": "2026-12-29",
-   "count": 657
+   "count": 659
   },
   {
    "date": "2026-12-28",
@@ -180,7 +180,7 @@
    "error": null
   },
   "钛媒体": {
-   "count": 17,
+   "count": 18,
    "error": null
   },
   "极客公园": {
@@ -200,8 +200,8 @@
    "error": null
   },
   "Solidot": {
-   "count": 0,
-   "error": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.solidot.org/index.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   "count": 20,
+   "error": null
   },
   "机核": {
    "count": 20,

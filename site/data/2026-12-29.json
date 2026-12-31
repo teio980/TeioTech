@@ -685,6 +685,20 @@
    "category": "游戏"
   },
   {
+   "id": "82ef85b800c4",
+   "source": "Hacker News",
+   "url": "https://github.com/abtaudio/nimRumPkg",
+   "title": "NimRum – synchronized audio over WiFi on Raspberry Pi",
+   "summary": "",
+   "published": "2026-12-29T14:17:05+00:00",
+   "score": 10,
+   "comments": 3,
+   "discuss": "https://news.ycombinator.com/item?id=51104018",
+   "lang": "en",
+   "title_zh": "NimRum – 在 Raspberry Pi 上通过 WiFi 同步音频",
+   "category": "综合"
+  },
+  {
    "id": "d67f36dfc85e",
    "source": "Hacker News",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -1312,7 +1326,7 @@
    "title": "infiniflow/ragflow（Go）",
    "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 626,
+   "score": 635,
    "lang": "en",
    "title_zh": "infiniflow/ragflow（Go）",
    "summary_zh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。",
@@ -1325,7 +1339,7 @@
    "title": "mattpocock/skills（Shell）",
    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 1703,
+   "score": 1689,
    "lang": "en",
    "title_zh": "mattpocock/skills（Shell）",
    "summary_zh": "真正工程师的技能。直接来自我的 .agents 目录。",
@@ -1338,7 +1352,7 @@
    "title": "pbakaus/impeccable（Rust）",
    "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 1077,
+   "score": 1065,
    "lang": "en",
    "title_zh": "pbakaus/impeccable（Rust）",
    "summary_zh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
@@ -1351,7 +1365,7 @@
    "title": "NousResearch/hermes-agent（Python）",
    "summary": "The agent that grows with you",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 779,
+   "score": 776,
    "lang": "en",
    "title_zh": "NousResearch/hermes-agent（Python）",
    "summary_zh": "与您共同成长的代理商",
@@ -1394,6 +1408,20 @@
    "lang": "en",
    "title_zh": "在经历了与小罗伯特·肯尼迪 (RFK Jr.) 一起度过的艰难一年后，展望 2027 年值得关注的健康新闻。",
    "summary_zh": "尽管罗伯特·肯尼迪·朱尼尔有反疫苗的议程，但仍有许多值得期待的事情。",
+   "category": "综合"
+  },
+  {
+   "id": "905e7398baa3",
+   "source": "Hacker News",
+   "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+   "summary": "",
+   "published": "2026-12-29T13:00:09+00:00",
+   "score": 21,
+   "comments": 13,
+   "discuss": "https://news.ycombinator.com/item?id=51103003",
+   "lang": "en",
+   "title_zh": "Omnifixo：焊接“帮手”的不同设计方法",
    "category": "综合"
   },
   {
@@ -5692,7 +5720,7 @@
    "title": "Marjorie Rice’s Secret Pentagons (2017)",
    "summary": "",
    "published": "2026-12-29T01:40:34+00:00",
-   "score": 26,
+   "score": 34,
    "comments": 2,
    "discuss": "https://news.ycombinator.com/item?id=51097614",
    "lang": "en",
@@ -6299,7 +6327,7 @@
    "title": "0x0funky/agent-sprite-forge（Python）",
    "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "published": "2026-12-28T22:52:47+00:00",
-   "score": 2252,
+   "score": 2326,
    "lang": "en",
    "title_zh": "0x0funky/agent-sprite-forge（Python）",
    "summary_zh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
@@ -6325,7 +6353,7 @@
    "title": "opendatalab/MinerU（Python）",
    "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "published": "2026-12-28T22:52:47+00:00",
-   "score": 487,
+   "score": 403,
    "lang": "en",
    "title_zh": "opendatalab/MinerU（Python）",
    "summary_zh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
@@ -7533,7 +7561,7 @@
    "score": null,
    "lang": "en",
    "title_zh": "git-jukebox",
-   "summary_zh": "",
+   "summary_zh": "将您的 GitHub 提交变成一首舒适的小歌关联",
    "category": "新产品"
   },
   {
@@ -8595,5 +8623,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-31T06:29:27+08:00"
+ "updated": "2026-12-31T10:59:35+08:00"
 }
