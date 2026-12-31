@@ -210,6 +210,19 @@
    "category": "科学航天"
   },
   {
+   "id": "8b5dde8eb76e",
+   "source": "The Register",
+   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
+   "title": "SpaceX unveils plans to sling satellites at the Moon",
+   "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
+   "published": "2026-12-30T15:26:56+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "SpaceX 公布了在月球上发射卫星的计划",
+   "summary_zh": "马斯克的火箭专家不满足于在地球轨道上布满星链，还想尝试一下月球",
+   "category": "科学航天"
+  },
+  {
    "id": "220ef8cdab3f",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/056.htm",
@@ -404,6 +417,20 @@
    "title_zh": "新款iPhone 20 Pro的泄露信息表明尺寸将发生意想不到的变化",
    "summary_zh": "据报道，明年的 iPhone 20 Pro 将配备更大的屏幕，但根据新的泄露消息，20 周年纪念机型的整体尺寸也可能会略小。更多…",
    "category": "苹果"
+  },
+  {
+   "id": "41104200087a",
+   "source": "Hacker News",
+   "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+   "title": "JD.com to train 100k engineers to run robots remotely",
+   "summary": "",
+   "published": "2026-12-30T14:51:36+00:00",
+   "score": 75,
+   "comments": 78,
+   "discuss": "https://news.ycombinator.com/item?id=51119503",
+   "lang": "en",
+   "title_zh": "京东将培训 10 万名工程师远程运行机器人",
+   "category": "AI"
   },
   {
    "id": "2080b0a7d740",
@@ -718,6 +745,20 @@
    "title_zh": "没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三",
    "summary_zh": "IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。 根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成绩，一举打入 3DMark “名人堂”。…",
    "category": "电脑硬件"
+  },
+  {
+   "id": "4ff6189c7664",
+   "source": "Hacker News",
+   "url": "https://github.com/pgmesa/raxis",
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "summary": "",
+   "published": "2026-12-30T14:05:21+00:00",
+   "score": 13,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51119028",
+   "lang": "en",
+   "title_zh": "Show HN：Raxis – 我重建了 PyTorch 的核心以了解它是如何工作的",
+   "category": "综合"
   },
   {
    "id": "cefe7bf109d6",
@@ -1629,6 +1670,19 @@
    "title_zh": "iOS 27 为您的 iPhone 主屏幕添加了一款全新应用",
    "summary_zh": "Apple 在 9 月份向所有人发布了 iOS 27，其中包括大量新的 Siri 和 Apple Intelligence 功能。这里最大的变化之一是添加了全新的 Siri 应用程序。这标志着第一个……",
    "category": "苹果"
+  },
+  {
+   "id": "118bc65dba6f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/meta",
+   "title": "Stem Fission by Meta",
+   "summary": "Split any song into vocals, drums, bass and the rest Discussion | Link",
+   "published": "2026-12-30T12:14:35+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Meta 的茎裂变",
+   "summary_zh": "将任何歌曲分为人声、鼓、贝斯和其余部分链接",
+   "category": "互联网"
   },
   {
    "id": "3122d9ebb096",
@@ -7378,11 +7432,12 @@
    "title": "Nice Plaintext Formats",
    "summary": "Comments",
    "published": "2026-12-29T17:08:16+00:00",
-   "score": null,
+   "score": 62,
    "lang": "en",
    "title_zh": "漂亮的纯文本格式",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 20
   },
   {
    "id": "afa079acf892",
@@ -8107,5 +8162,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-31T18:34:54+08:00"
+ "updated": "2027-01-01T02:09:32+08:00"
 }
