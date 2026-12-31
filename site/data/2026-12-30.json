@@ -889,6 +889,19 @@
    "category": "互联网"
   },
   {
+   "id": "7f638507cce3",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/blood-dav",
+   "title": "blood-dav",
+   "summary": "WebDAV in one binary. Written in Blood. Discussion | Link",
+   "published": "2026-12-30T13:38:47+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "血液达夫",
+   "summary_zh": "一个二进制文件中的 WebDAV。用血写成的。讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "187d8d150890",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1593364.htm",
@@ -2827,12 +2840,12 @@
    "title": "Why I love Julia",
    "summary": "Comments",
    "published": "2026-12-30T08:26:57+00:00",
-   "score": 66,
+   "score": 178,
    "lang": "en",
    "title_zh": "我为什么爱朱莉娅",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 24
+   "comments": 77
   },
   {
    "id": "600a931d4089",
@@ -3356,6 +3369,19 @@
    "title_zh": "独家：Solvan Space 实现柔性太阳能电池阵列反复回缩，全球首创",
    "summary_zh": "商业卫星太阳能电池阵列正在从“一次性部署”转向“重复在轨部署和收回”，为航天器灵活运行开辟了新的工程可能性……",
    "category": "科学航天"
+  },
+  {
+   "id": "2dd4e56efcb9",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign",
+   "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+   "summary": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-30T07:32:19+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+   "summary_zh": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "category": "AI"
   },
   {
    "id": "cb8ae6573886",
@@ -5201,8 +5227,8 @@
    "title": "Oooops they did it again",
    "summary": "",
    "published": "2026-12-30T00:04:58+00:00",
-   "score": 67,
-   "comments": 25,
+   "score": 113,
+   "comments": 45,
    "discuss": "https://news.ycombinator.com/item?id=51112272",
    "lang": "en",
    "title_zh": "哎呀，他们又这么做了",
@@ -6941,6 +6967,19 @@
    "category": "AI"
   },
   {
+   "id": "244de21722e8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+   "title": "Firecrawl People Search",
+   "summary": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
+   "published": "2026-12-29T18:03:33+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Firecrawl 人物搜索",
+   "summary_zh": "直接在 ChatGPT 和 Claude 讨论中搜索超过 2.5 亿人 |链接",
+   "category": "AI"
+  },
+  {
    "id": "30b39fbacb1b",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1593154.htm",
@@ -7687,6 +7726,20 @@
    "category": "游戏"
   },
   {
+   "id": "a943df97bb1b",
+   "source": "Hacker News",
+   "url": "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
+   "title": "Before orbit: turning Kubernetes telemetry into certification evidence",
+   "summary": "",
+   "published": "2026-12-29T16:44:30+00:00",
+   "score": 8,
+   "comments": 0,
+   "discuss": "https://news.ycombinator.com/item?id=51106231",
+   "lang": "en",
+   "title_zh": "在轨道之前：将 Kubernetes 遥测转变为认证证据",
+   "category": "开发者"
+  },
+  {
    "id": "37af79bf2cbf",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/science/1593120.htm",
@@ -8054,5 +8107,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2026-12-31T10:59:35+08:00"
+ "updated": "2026-12-31T18:34:54+08:00"
 }

@@ -1313,7 +1313,7 @@
    "title": "shinyobjectz/raea（TypeScript）",
    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
    "published": "2026-12-29T13:01:50+00:00",
-   "score": 295,
+   "score": 1489,
    "lang": "en",
    "title_zh": "shinyobjectz/raea（TypeScript）",
    "summary_zh": "渲染任何引擎：告诉你的人工智能要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。 Rust + Bevy、macOS、Linux 和 Windows。",
@@ -1417,8 +1417,8 @@
    "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
    "summary": "",
    "published": "2026-12-29T13:00:09+00:00",
-   "score": 21,
-   "comments": 13,
+   "score": 100,
+   "comments": 38,
    "discuss": "https://news.ycombinator.com/item?id=51103003",
    "lang": "en",
    "title_zh": "Omnifixo：焊接“帮手”的不同设计方法",
@@ -1889,6 +1889,19 @@
    "lang": "zh",
    "title_zh": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
    "summary_zh": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
+   "category": "互联网"
+  },
+  {
+   "id": "118bc65dba6f",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/meta",
+   "title": "ActionMeshV2 by Meta",
+   "summary": "Turn a video into a moving 3D model Discussion | Link",
+   "published": "2026-12-29T12:12:23+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Meta 的 ActionMeshV2",
+   "summary_zh": "将视频变成移动的 3D 模型 讨论 |链接",
    "category": "互联网"
   },
   {
@@ -8420,8 +8433,8 @@
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "summary": "",
    "published": "2026-12-28T16:44:20+00:00",
-   "score": 1059,
-   "comments": 707,
+   "score": 1137,
+   "comments": 761,
    "discuss": "https://news.ycombinator.com/item?id=51090202",
    "lang": "en",
    "title_zh": "问 HN：现在编码测试需要全磁盘访问正常吗？",
@@ -8623,5 +8636,5 @@
    "category": "开发者"
   }
  ],
- "updated": "2026-12-31T10:59:35+08:00"
+ "updated": "2026-12-31T18:34:54+08:00"
 }
