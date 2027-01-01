@@ -6000,11 +6000,12 @@
    "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
    "summary": "Comments",
    "published": "2026-12-29T21:27:00+00:00",
-   "score": null,
+   "score": 10,
    "lang": "en",
    "title_zh": "BeanDeck：Z80 SBC“网络平台”",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 1
   },
   {
    "id": "34823cb3230b",
@@ -8162,5 +8163,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-01T07:37:36+08:00"
+ "updated": "2027-01-01T12:02:41+08:00"
 }
