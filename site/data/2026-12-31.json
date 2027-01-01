@@ -67,6 +67,19 @@
    "category": "综合"
   },
   {
+   "id": "886800ed11ea",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/audialmusic-ai",
+   "title": "Audial Audio to MIDI",
+   "summary": "Turn any stem into MIDI. 94% of drum notes right. Discussion | Link",
+   "published": "2026-12-31T15:37:45+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "音频转 MIDI",
+   "summary_zh": "将任何 Stem 转换为 MIDI。 94% 的鼓音正确。讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "cf34bca5c5bf",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/668.htm",
@@ -414,8 +427,8 @@
    "title": "Home Assistant, beyond the light switch",
    "summary": "",
    "published": "2026-12-31T14:51:14+00:00",
-   "score": 82,
-   "comments": 40,
+   "score": 182,
+   "comments": 97,
    "discuss": "https://news.ycombinator.com/item?id=51133521",
    "lang": "en",
    "title_zh": "家庭助理，超越电灯开关",
@@ -540,6 +553,19 @@
    "category": "AI"
   },
   {
+   "id": "a00d94188656",
+   "source": "钛媒体",
+   "url": "https://www.tmtpost.com/8260086.html",
+   "title": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规",
+   "summary": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规",
+   "published": "2026-12-31T14:15:22+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规",
+   "summary_zh": "评级结果挂钩业务松紧，保险资管公司迎监管评级新规",
+   "category": "互联网"
+  },
+  {
    "id": "92baea97966f",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/659.htm",
@@ -577,6 +603,19 @@
    "title_zh": "Ladybird 浏览器飞上 Windows",
    "summary_zh": "独立浏览器达到 alpha 状态，是现状的替代方案",
    "category": "综合"
+  },
+  {
+   "id": "1e64eb577e22",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/starvessel",
+   "title": "StarVessel",
+   "summary": "A coding agent that shows what went into each model request Discussion | Link",
+   "published": "2026-12-31T14:08:46+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "星舰",
+   "summary_zh": "一个编码代理，显示每个模型请求的内容链接",
+   "category": "新产品"
   },
   {
    "id": "0ed2998e7a37",
@@ -843,6 +882,19 @@
    "category": "开发者"
   },
   {
+   "id": "af3049fef4f9",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+   "title": "Anthropic admits Claude sent chat titles to an outside firm for 2.5 years",
+   "summary": "Update, 1 January Anthropic now says that it sent Claude chat titles to Sift by mistake, from June 2024 to December 2026. We have added its explanation, its apology, the location data, and what users…",
+   "published": "2026-12-31T13:34:22+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "Anthropic 承认 Claude 将聊天标题发送给外部公司长达 2.5 年",
+   "summary_zh": "更新，1 月 1 日 Anthropic 现在表示，从 2024 年 6 月到 2026 年 12 月，它错误地将 Claude 聊天标题发送到了 Sift。我们已添加其解释、道歉、位置数据以及用户……",
+   "category": "AI"
+  },
+  {
    "id": "2dff212112a8",
    "source": "XDA",
    "url": "https://www.xda-developers.com/googles-biggest-android-auto-update-in-years-delivers-major-upgrade-to-in-car-audio/",
@@ -1012,6 +1064,19 @@
    "title_zh": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
    "summary_zh": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四川，AI 算力核心零部件企业聚焦集成电路研发与制造；在广东，用于算力服务器散热的液冷产品正加紧生产、发往海外；在湖北武汉，光模块生产线 24 小时不停机，当地龙头企业…",
    "category": "AI"
+  },
+  {
+   "id": "36053e8b1678",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/autumn-5",
+   "title": "Autumn",
+   "summary": "Open-source Skydive alternative: control Windows by voice Discussion | Link",
+   "published": "2026-12-31T13:03:30+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "秋天",
+   "summary_zh": "开源 Skydive 替代方案：通过语音控制 Windows 讨论 |链接",
+   "category": "开发者"
   },
   {
    "id": "171abd35feab",
@@ -2043,6 +2108,19 @@
    "category": "互联网"
   },
   {
+   "id": "6d0fbd2a1773",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/meadow-4",
+   "title": "meadow",
+   "summary": "a computer in a link to build small apps & share them Discussion | Link",
+   "published": "2026-12-31T10:40:09+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "草地",
+   "summary_zh": "链接中的计算机用于构建小型应用程序并共享它们链接",
+   "category": "新产品"
+  },
+  {
    "id": "ccd1f1f78ab8",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1593554.htm",
@@ -2194,7 +2272,7 @@
    "title": "KeygraphHQ/shannon（TypeScript）",
    "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 207,
+   "score": 450,
    "lang": "en",
    "title_zh": "KeygraphHQ/shannon（TypeScript）",
    "summary_zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
@@ -2207,7 +2285,7 @@
    "title": "soxoj/maigret（Python）",
    "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 152,
+   "score": 683,
    "lang": "en",
    "title_zh": "soxoj/maigret（Python）",
    "summary_zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
@@ -2220,7 +2298,7 @@
    "title": "hatchet-dev/hatchet（Go）",
    "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 35,
+   "score": 313,
    "lang": "en",
    "title_zh": "hatchet-dev/hatchet（Go）",
    "summary_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
@@ -2246,7 +2324,7 @@
    "title": "OpenBMB/MiniCPM-o（Python）",
    "summary": "See, listen, and speak while thinking and acting.",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 213,
+   "score": 365,
    "lang": "en",
    "title_zh": "OpenBMB/MiniCPM-o（Python）",
    "summary_zh": "在思考和行动时看、听、说。",
@@ -3115,6 +3193,19 @@
    "category": "手机"
   },
   {
+   "id": "566bf4d43fa8",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/skope-4",
+   "title": "Skope",
+   "summary": "Give your AI agent taste in design Discussion | Link",
+   "published": "2026-12-31T08:56:40+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "斯科普",
+   "summary_zh": "为您的 AI 代理提供设计品味 讨论 |链接",
+   "category": "AI"
+  },
+  {
    "id": "98050097844e",
    "source": "cnBeta",
    "url": "https://www.cnbeta.com.tw/articles/tech/1593544.htm",
@@ -3139,6 +3230,20 @@
    "title_zh": "9家机构清仓套现2.22亿，奥来德2.48亿接盘未盈利TGV设备商",
    "summary_zh": "不控股、无对赌、不并表。",
    "category": "互联网"
+  },
+  {
+   "id": "605415fe2243",
+   "source": "Hacker News",
+   "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+   "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+   "summary": "",
+   "published": "2026-12-31T08:51:18+00:00",
+   "score": 61,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=51130173",
+   "lang": "en",
+   "title_zh": "当丹尼斯·霍珀得知他的父亲在二战中为了间谍而假死时",
+   "category": "综合"
   },
   {
    "id": "30ad3e9051d1",
@@ -3454,6 +3559,19 @@
    "category": "手机"
   },
   {
+   "id": "11d6f47d7014",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520408.html",
+   "title": "这年头具身大模型的就业面，属实有点广了啊…",
+   "summary": "模型能力用于新的行业作业任务",
+   "published": "2026-12-31T08:16:03+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "这年头具身大模型的就业面，属实有点广了啊…",
+   "summary_zh": "模型能力用于新的行业作业任务",
+   "category": "AI"
+  },
+  {
    "id": "5633bc729c12",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8259245.html",
@@ -3504,6 +3622,19 @@
    "title_zh": "“大号安卓手机”：三星 16 英寸 Googlebook 笔记本证件照首曝",
    "summary_zh": "IT之家 12 月 31 日消息，科技媒体 SamMobile 今天（12 月 31 日）发布博文， 称在韩国 Safety Korea 数据库中发现三星 16 英寸 Googlebook 安卓笔记本的踪迹，型号为 XE960XSA。 系统方面，这款安卓笔记本搭载基于安卓的 Googlebook OS 平台，三星可能会在原版基础上略作定制，并加入 One UI 的界面与功能。 配置方面，该机预计采…",
    "category": "手机"
+  },
+  {
+   "id": "ffeff0e4ff82",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520409.html",
+   "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+   "summary": "「我们真是一群弱智。」",
+   "published": "2026-12-31T08:08:17+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+   "summary_zh": "「我们真是一群弱智。」",
+   "category": "AI"
   },
   {
    "id": "9d22094c6c99",
@@ -3599,6 +3730,19 @@
    "category": "综合"
   },
   {
+   "id": "689ab220c484",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520392.html",
+   "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+   "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+   "published": "2026-12-31T07:51:19+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+   "summary_zh": "唐诗、宋词、元曲、明清小说、AI短剧。",
+   "category": "AI"
+  },
+  {
    "id": "e1eae8fb4be8",
    "source": "Hacker News",
    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
@@ -3676,6 +3820,19 @@
    "title_zh": "WhatsApp 在过时的 iOS 上阻止 iPhone：如何检查您的 iPhone",
    "summary_zh": "从一月份开始，WhatsApp 将停止在 iOS 版本存在漏洞的 iPhone 上运行，直到系统更新为止。更新应用程序不会有帮助。 WhatsApp 未列出受影响的版本。这里是……",
    "category": "苹果"
+  },
+  {
+   "id": "5e81ffb2469b",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520348.html",
+   "title": "清华三兄弟：Skydive还需要更本质的创新",
+   "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+   "published": "2026-12-31T07:40:32+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "清华三兄弟：Skydive还需要更本质的创新",
+   "summary_zh": "时空稀疏视觉大模型XeeAGI，面世了",
+   "category": "AI"
   },
   {
    "id": "9f6a397a1ba8",
@@ -4330,6 +4487,19 @@
    "category": "开发者"
   },
   {
+   "id": "22de9d3e45cd",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520322.html",
+   "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+   "summary": "连10后都进命题组了",
+   "published": "2026-12-31T06:30:02+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+   "summary_zh": "连10后都进命题组了",
+   "category": "AI"
+  },
+  {
    "id": "0fd1737ac40a",
    "source": "爱范儿",
    "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -4383,6 +4553,46 @@
    "category": "游戏"
   },
   {
+   "id": "003006ee3331",
+   "source": "Hacker News",
+   "url": "https://lwn.net/Articles/1102988/",
+   "title": "A new generation of futexes",
+   "summary": "",
+   "published": "2026-12-31T05:56:41+00:00",
+   "score": 65,
+   "comments": 7,
+   "discuss": "https://news.ycombinator.com/item?id=51129161",
+   "lang": "en",
+   "title_zh": "新一代futexes",
+   "category": "综合"
+  },
+  {
+   "id": "afc811269d6a",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520317.html",
+   "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+   "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+   "published": "2026-12-31T05:28:39+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+   "summary_zh": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+   "category": "AI"
+  },
+  {
+   "id": "2cba09c1474f",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520306.html",
+   "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+   "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+   "published": "2026-12-31T05:21:39+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+   "summary_zh": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+   "category": "AI"
+  },
+  {
    "id": "e62ab7fd3d92",
    "source": "钛媒体",
    "url": "https://www.tmtpost.com/8259472.html",
@@ -4394,6 +4604,20 @@
    "title_zh": "美的集团人事变动，两名副总裁同日离任",
    "summary_zh": "美的集团人事变动，两名副总裁同日离任",
    "category": "互联网"
+  },
+  {
+   "id": "dcedc23b4e6c",
+   "source": "Hacker News",
+   "url": "https://github.com/RoanBrand/espix",
+   "title": "Espix: A small Unix-like operating system for the ESP32",
+   "summary": "",
+   "published": "2026-12-31T05:17:39+00:00",
+   "score": 98,
+   "comments": 20,
+   "discuss": "https://news.ycombinator.com/item?id=51128948",
+   "lang": "en",
+   "title_zh": "Espix：适用于 ESP32 的小型类 Unix 操作系统",
+   "category": "综合"
   },
   {
    "id": "85c9411221ce",
@@ -5844,11 +6068,12 @@
    "title": "TinyGo on a Macintosh Plus",
    "summary": "Comments",
    "published": "2026-12-30T23:12:33+00:00",
-   "score": null,
+   "score": 49,
    "lang": "en",
    "title_zh": "Macintosh Plus 上的 TinyGo",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 7
   },
   {
    "id": "0c6ae3e3ac32",
@@ -6311,6 +6536,19 @@
    "title_zh": "摩托罗拉Razr Flex 27手机壳泄露引发了对Qi2配件适配性的疑问",
    "summary_zh": "该装置特别短的尺寸构成了一个问题。",
    "category": "手机"
+  },
+  {
+   "id": "0f281aafbabf",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/blober-io",
+   "title": "Blober.io",
+   "summary": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link",
+   "published": "2026-12-30T21:22:33+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "布洛伯io",
+   "summary_zh": "在超过 25 个云（包括 iCloud 和 Proton）之间移动文件链接",
+   "category": "新产品"
   },
   {
    "id": "8e7e535196f4",
@@ -7107,7 +7345,7 @@
    "title": "firecrawl/firecrawl（TypeScript）",
    "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "published": "2026-12-30T18:39:03+00:00",
-   "score": 1189,
+   "score": 912,
    "lang": "en",
    "title_zh": "firecrawl/firecrawl（TypeScript）",
    "summary_zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位图书馆Alexandria。",
@@ -7133,7 +7371,7 @@
    "title": "physicsdolphin/nv-uefi-unlocker（Rust）",
    "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-…",
    "published": "2026-12-30T18:39:03+00:00",
-   "score": 1774,
+   "score": 1568,
    "lang": "en",
    "title_zh": "physicsdolphin/nv-uefi-unlocker（Rust）",
    "summary_zh": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM-…",
@@ -8318,5 +8556,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-01T12:02:41+08:00"
+ "updated": "2027-01-01T20:40:17+08:00"
 }

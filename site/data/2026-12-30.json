@@ -7433,12 +7433,12 @@
    "title": "Nice Plaintext Formats",
    "summary": "Comments",
    "published": "2026-12-29T17:08:16+00:00",
-   "score": 62,
+   "score": 144,
    "lang": "en",
    "title_zh": "漂亮的纯文本格式",
    "summary_zh": "评论",
    "category": "开发者",
-   "comments": 20
+   "comments": 75
   },
   {
    "id": "afa079acf892",
@@ -8163,5 +8163,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-01T12:02:41+08:00"
+ "updated": "2027-01-01T20:40:17+08:00"
 }
