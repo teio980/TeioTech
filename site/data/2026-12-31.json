@@ -2971,6 +2971,20 @@
    "category": "苹果"
   },
   {
+   "id": "310b61b84b5d",
+   "source": "Hacker News",
+   "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+   "title": "How many hours does it take to make a friend?",
+   "summary": "",
+   "published": "2026-12-31T09:24:37+00:00",
+   "score": 15,
+   "comments": 4,
+   "discuss": "https://news.ycombinator.com/item?id=51130398",
+   "lang": "en",
+   "title_zh": "交一个朋友需要多少小时？",
+   "category": "综合"
+  },
+  {
    "id": "51390c32c8b5",
    "source": "机核",
    "url": "https://www.gcores.com/radios/224265",
@@ -3336,6 +3350,20 @@
    "title_zh": "2027年1月5日起，国内航线燃油附加费下降",
    "summary_zh": "2027年1月5日起，国内航线燃油附加费下降",
    "category": "互联网"
+  },
+  {
+   "id": "d858c54ec4a3",
+   "source": "Hacker News",
+   "url": "https://suvirbhargav.github.io/claymaid/",
+   "title": "Turn your Mermaid architecture into claymotion",
+   "summary": "",
+   "published": "2026-12-31T08:43:21+00:00",
+   "score": 107,
+   "comments": 10,
+   "discuss": "https://news.ycombinator.com/item?id=51130128",
+   "lang": "en",
+   "title_zh": "将你的美人鱼建筑变成粘土动画",
+   "category": "综合"
   },
   {
    "id": "88f86ab9701d",
@@ -8595,5 +8623,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-02T09:36:06+08:00"
+ "updated": "2027-01-02T16:30:06+08:00"
 }

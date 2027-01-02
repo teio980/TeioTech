@@ -47,8 +47,8 @@
    "title": "What if the bottleneck is software demand, not supply?",
    "summary": "",
    "published": "2027-01-01T15:43:02+00:00",
-   "score": 469,
-   "comments": 450,
+   "score": 581,
+   "comments": 506,
    "discuss": "https://news.ycombinator.com/item?id=51147917",
    "lang": "en",
    "title_zh": "如果瓶颈是软件需求而不是供应怎么办？",
@@ -61,8 +61,8 @@
    "title": "The frustrations of Show HN in the AI age",
    "summary": "",
    "published": "2027-01-01T15:42:20+00:00",
-   "score": 290,
-   "comments": 180,
+   "score": 371,
+   "comments": 220,
    "discuss": "https://news.ycombinator.com/item?id=51147905",
    "lang": "en",
    "title_zh": "Show HN在AI时代的挫败感",
@@ -437,6 +437,19 @@
    "category": "科学航天"
   },
   {
+   "id": "64c3c1966d11",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520632.html",
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "published": "2027-01-01T14:33:22+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "summary_zh": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "category": "AI"
+  },
+  {
    "id": "02073617b8f6",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/836.htm",
@@ -573,8 +586,8 @@
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "summary": "",
    "published": "2027-01-01T14:12:19+00:00",
-   "score": 248,
-   "comments": 240,
+   "score": 505,
+   "comments": 455,
    "discuss": "https://news.ycombinator.com/item?id=51147014",
    "lang": "en",
    "title_zh": "向HN提问：您使用哪些工具来避免陷入AI锁定？",
@@ -860,8 +873,8 @@
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "summary": "",
    "published": "2027-01-01T13:04:49+00:00",
-   "score": 406,
-   "comments": 854,
+   "score": 535,
+   "comments": 1062,
    "discuss": "https://news.ycombinator.com/item?id=51146328",
    "lang": "en",
    "title_zh": "问 HN：当 AI 取代开发人员时，你会转行做什么？",
@@ -1841,8 +1854,8 @@
    "title": "Ask HN: What hidden gems did you ship in 2026?",
    "summary": "",
    "published": "2027-01-01T10:08:26+00:00",
-   "score": 82,
-   "comments": 182,
+   "score": 169,
+   "comments": 355,
    "discuss": "https://news.ycombinator.com/item?id=51144935",
    "lang": "en",
    "title_zh": "问HN：您在2026年推出了哪些鲜为人知的好产品？",
@@ -2227,6 +2240,19 @@
    "category": "开发者"
   },
   {
+   "id": "1096715710e1",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520618.html",
+   "title": "把AI训疯的研究，顶会ICLR给全满分",
+   "summary": "岁月静好的数据也能训出“降临派”AI。",
+   "published": "2027-01-01T08:24:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "把AI训疯的研究，顶会ICLR给全满分",
+   "summary_zh": "岁月静好的数据也能训出“降临派”AI。",
+   "category": "AI"
+  },
+  {
    "id": "4b8bb10afab5",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/782.htm",
@@ -2238,6 +2264,19 @@
    "title_zh": "岚图汽车 2026 年累计交付 14.5 万辆，30 万以上车型占比 64%",
    "summary_zh": "IT之家 1 月 1 日消息，岚图汽车今日官宣， 2026 年全年累计交付 145,377 辆 ，30 万以上车型占比 64%。 2026 年 12 月 19 日， 岚图汽车发布全球发展战略 ，宣布其已进入全球 60 多个国家和地区，并建成 300 多个海外销售及服务网点。 根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点， 面向全…",
    "category": "汽车出行"
+  },
+  {
+   "id": "3a43b6eb319f",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520603.html",
+   "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+   "summary": "16张卡单月抠出10万利润",
+   "published": "2027-01-01T08:22:55+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+   "summary_zh": "16张卡单月抠出10万利润",
+   "category": "开发者"
   },
   {
    "id": "6673eb66d501",
@@ -2644,6 +2683,32 @@
    "category": "AI"
   },
   {
+   "id": "4a539015f6b3",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520542.html",
+   "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+   "summary": "刚道歉又翻车了……",
+   "published": "2027-01-01T07:36:24+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+   "summary_zh": "刚道歉又翻车了……",
+   "category": "AI"
+  },
+  {
+   "id": "3baba07858fc",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520518.html",
+   "title": "OpenAI也在偷偷回传用户隐私数据……",
+   "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+   "published": "2027-01-01T07:35:00+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "OpenAI也在偷偷回传用户隐私数据……",
+   "summary_zh": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+   "category": "AI"
+  },
+  {
    "id": "d9cfd220abda",
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Android-12-and-newer-Google-plans-quantum-resistant-encryption.1493460.0.html",
@@ -2655,6 +2720,32 @@
    "title_zh": "Android 12 及更新版本：谷歌计划抗量子加密",
    "summary_zh": "一月份，谷歌计划开始保护旧版 Android 手机上的应用程序连接免受未来量子计算机的影响。自动更新适用于运行 Android 12 或更高版本的受支持设备...",
    "category": "科学航天"
+  },
+  {
+   "id": "5246a95d97d7",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520502.html",
+   "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+   "summary": "每天摄入的热量少了，身体里的什么变了？",
+   "published": "2027-01-01T07:33:15+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+   "summary_zh": "每天摄入的热量少了，身体里的什么变了？",
+   "category": "AI"
+  },
+  {
+   "id": "ec72259a41ce",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2027/01/520456.html",
+   "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+   "summary": "Siri这下怕是真要提前退休了。",
+   "published": "2027-01-01T07:31:09+00:00",
+   "score": null,
+   "lang": "zh",
+   "title_zh": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+   "summary_zh": "Siri这下怕是真要提前退休了。",
+   "category": "AI"
   },
   {
    "id": "2d3f5b32ad5a",
@@ -4658,6 +4749,19 @@
    "category": "苹果"
   },
   {
+   "id": "e1fb84a6c995",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/memo-20",
+   "title": "Memo",
+   "summary": "One memory for every agent you use Discussion | Link",
+   "published": "2026-12-31T23:13:07+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "备忘录",
+   "summary_zh": "您使用的每个代理都有一个内存 讨论 |链接",
+   "category": "新产品"
+  },
+  {
    "id": "00fef303caf2",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/050/674.htm",
@@ -5533,6 +5637,19 @@
    "category": "新产品"
   },
   {
+   "id": "940b1b7e7d82",
+   "source": "Product Hunt",
+   "url": "https://www.producthunt.com/products/spotter-7",
+   "title": "Spotter",
+   "summary": "See every window on your Mac, and where it is Discussion | Link",
+   "published": "2026-12-31T18:42:32+00:00",
+   "score": null,
+   "lang": "en",
+   "title_zh": "观察者",
+   "summary_zh": "查看 Mac 上的每个窗口及其位置链接",
+   "category": "新产品"
+  },
+  {
    "id": "bf23161b74c7",
    "source": "9to5Mac",
    "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
@@ -5566,8 +5683,8 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "summary": "",
    "published": "2026-12-31T18:35:42+00:00",
-   "score": 1083,
-   "comments": 263,
+   "score": 1110,
+   "comments": 267,
    "discuss": "https://news.ycombinator.com/item?id=51136885",
    "lang": "en",
    "title_zh": "River-1-Base：2.66T参数开放重量模型",
@@ -6419,5 +6536,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-02T09:36:06+08:00"
+ "updated": "2027-01-02T16:30:06+08:00"
 }
