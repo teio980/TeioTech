@@ -2311,7 +2311,7 @@
    "title": "soxoj/maigret（Python）",
    "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 684,
+   "score": 832,
    "lang": "en",
    "title_zh": "soxoj/maigret（Python）",
    "summary_zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
@@ -2324,7 +2324,7 @@
    "title": "hatchet-dev/hatchet（Go）",
    "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
    "published": "2026-12-31T10:34:54+00:00",
-   "score": 309,
+   "score": 403,
    "lang": "en",
    "title_zh": "hatchet-dev/hatchet（Go）",
    "summary_zh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎",
@@ -2977,8 +2977,8 @@
    "title": "How many hours does it take to make a friend?",
    "summary": "",
    "published": "2026-12-31T09:24:37+00:00",
-   "score": 15,
-   "comments": 4,
+   "score": 123,
+   "comments": 61,
    "discuss": "https://news.ycombinator.com/item?id=51130398",
    "lang": "en",
    "title_zh": "交一个朋友需要多少小时？",
@@ -3358,8 +3358,8 @@
    "title": "Turn your Mermaid architecture into claymotion",
    "summary": "",
    "published": "2026-12-31T08:43:21+00:00",
-   "score": 107,
-   "comments": 10,
+   "score": 181,
+   "comments": 18,
    "discuss": "https://news.ycombinator.com/item?id=51130128",
    "lang": "en",
    "title_zh": "将你的美人鱼建筑变成粘土动画",
@@ -7412,7 +7412,7 @@
    "title": "firecrawl/firecrawl（TypeScript）",
    "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "published": "2026-12-30T18:39:03+00:00",
-   "score": 909,
+   "score": 1120,
    "lang": "en",
    "title_zh": "firecrawl/firecrawl（TypeScript）",
    "summary_zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位图书馆Alexandria。",
@@ -7438,7 +7438,7 @@
    "title": "physicsdolphin/nv-uefi-unlocker（Rust）",
    "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-…",
    "published": "2026-12-30T18:39:03+00:00",
-   "score": 1564,
+   "score": 1978,
    "lang": "en",
    "title_zh": "physicsdolphin/nv-uefi-unlocker（Rust）",
    "summary_zh": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM-…",
@@ -7921,11 +7921,12 @@
    "title": "Fonts can do WHAT?",
    "summary": "Comments",
    "published": "2026-12-30T17:38:27+00:00",
-   "score": null,
+   "score": 71,
    "lang": "en",
    "title_zh": "字体可以做什么？",
    "summary_zh": "评论",
-   "category": "开发者"
+   "category": "开发者",
+   "comments": 16
   },
   {
    "id": "b5031a069fde",
@@ -8623,5 +8624,5 @@
    "category": "电脑硬件"
   }
  ],
- "updated": "2027-01-02T16:30:06+08:00"
+ "updated": "2027-01-02T23:45:10+08:00"
 }

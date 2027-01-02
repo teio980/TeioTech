@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T16:30:06+08:00",
+ "updated": "2027-01-02T23:45:10+08:00",
  "dates": [
   {
    "date": "2027-01-02",
-   "count": 298
+   "count": 466
   },
   {
    "date": "2027-01-01",
@@ -112,8 +112,8 @@
    "error": null
   },
   "The Register": {
-   "count": 0,
-   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&content=node'\nFor more information check: https://developer.m"
+   "count": 40,
+   "error": null
   },
   "MIT Tech Review": {
    "count": 10,
@@ -216,7 +216,7 @@
    "error": null
   },
   "Hacker News": {
-   "count": 29,
+   "count": 30,
    "error": null
   },
   "GitHub Trending": {
